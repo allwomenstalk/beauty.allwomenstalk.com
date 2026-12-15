@@ -1,12 +1,12 @@
 ---
-title: "10 Foods 🥒🥑 That Will Work Magic on Your Eyes ..."
+title: "10 Foods That Will Work Magic on Your Eyes ..."
 description: "Papaya; Banana; Potatoes; Watermelon; Avocado"
 url: "https://beauty.allwomenstalk.com/foods-that-work-magic-on-your-eyes/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# 10 Foods 🥒🥑 That Will Work Magic on Your Eyes ...
+# 10 Foods That Will Work Magic on Your Eyes ...
 
 How many times have you read about or seen pictures of cucumber slices and teabags as being perfect to deal with dark circles and puffy eyes? But did you know there are other foods that work magic on your eyes. You might try reaching for these next time instead of slicing up cucumber or drying out teabags.
 

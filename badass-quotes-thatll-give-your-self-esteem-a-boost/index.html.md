@@ -1,5 +1,5 @@
 ---
-title: "10 Badass Quotes 🤘 to Give Your Self-Esteem a Major Boost ..."
+title: "10 Badass Quotes to Give Your Self-Esteem a Major Boost ..."
 description: "“No One Can Make You Inferior without Your Consent”; “Take Care How You Speak to Yourself Because You Are Listening”"
 url: "https://beauty.allwomenstalk.com/badass-quotes-thatll-give-your-self-esteem-a-boost/"
 category: "beauty"

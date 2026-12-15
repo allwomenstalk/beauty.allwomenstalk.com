@@ -1,12 +1,12 @@
 ---
-title: "7 Hottest Beauty Launches Every Makeup Lover Must Know about 🤗!!"
+title: "7 Hottest Beauty Launches Every Makeup Lover Must Know about!!"
 description: "Urban Decay Naked Ultimate Basics Palette; Old Navy Kindred Goods; MAC X Selena; Honest Beauty Hair Care; Flirt Cosmetics"
 url: "https://beauty.allwomenstalk.com/hottest-beauty-launches-every-makeup-lover-must-know-about/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# 7 Hottest Beauty Launches Every Makeup Lover Must Know about 🤗!!
+# 7 Hottest Beauty Launches Every Makeup Lover Must Know about!!
 
 Beauty brands are constantly coming out with new products so hearing about new items might not seem so exciting. But, I’d be lying if I said my heart didn’t do flips when I heard about some of the super-hot beauty launches premiering in the near future. Sometimes there are just certain brands, people, or products that are like a beauty dream come true and we just can’t wait to get our hands on it. Keep reading for beauty news you can use!
 

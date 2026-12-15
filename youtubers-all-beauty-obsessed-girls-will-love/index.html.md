@@ -1,12 +1,12 @@
 ---
-title: "10 YouTube Channels Beauty Fanatics 🤗 Need to Check out ASAP ⏰ ..."
+title: "10 YouTube Channels Beauty Fanatics Need to Check out ASAP ..."
 description: "Hannah Renee; Diana Saldana; Danielle Mansutti; Kathleen Lights; Jackie Wyers"
 url: "https://beauty.allwomenstalk.com/youtubers-all-beauty-obsessed-girls-will-love/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# 10 YouTube Channels Beauty Fanatics 🤗 Need to Check out ASAP ⏰ ...
+# 10 YouTube Channels Beauty Fanatics Need to Check out ASAP ...
 
 These days it's so easy to go on YouTube and learn a whole lot from just a few great tutorials! The names on this list are just a few of the most amazing beauty inspired YouTuber out there for us to watch! Who's your favourite beauty YouTuber?
 

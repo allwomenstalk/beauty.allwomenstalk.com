@@ -1,12 +1,12 @@
 ---
-title: "20 Words to Update ⏫ Your Beauty Vocab ..."
+title: "20 Words to Update Your Beauty Vocab ..."
 description: "Babylights; Baking; Balayage; Beach Hair; Berry"
 url: "https://beauty.allwomenstalk.com/words-to-update-your-beauty-vocab/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# 20 Words to Update ⏫ Your Beauty Vocab ...
+# 20 Words to Update Your Beauty Vocab ...
 
 Do you know your balayage from your undercut, your babylights from your lob? It seems like all the latest beauty trends need their own little glossary, so we know exactly we're asking for at the salon and Sephora. Here's a handy primer... how many of these hashtag-worthy beauty words do you know?
 

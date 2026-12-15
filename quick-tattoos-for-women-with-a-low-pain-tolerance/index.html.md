@@ -1,12 +1,12 @@
 ---
-title: "17 Quick ⏲ Yet Gorgeous Tattoos for Women with Low Pain Tolerances ..."
+title: "17 Quick Yet Gorgeous Tattoos for Women with Low Pain Tolerances ..."
 description: "Moon and Star; Triangle; Shell; Wave; Heart"
 url: "https://beauty.allwomenstalk.com/quick-tattoos-for-women-with-a-low-pain-tolerance/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# 17 Quick ⏲ Yet Gorgeous Tattoos for Women with Low Pain Tolerances ...
+# 17 Quick Yet Gorgeous Tattoos for Women with Low Pain Tolerances ...
 
 You don't have to get a huge tattoo that covers your entire arm. You don't even have to get a medium-sized tattoo that can be seen from across the room. If you have a low pain tolerance, then you can get a super small tattoo, like one of these:
 

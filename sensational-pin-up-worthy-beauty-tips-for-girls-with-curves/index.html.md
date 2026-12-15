@@ -1,5 +1,5 @@
 ---
-title: "Sensational 🤗 Pin-up Worthy Beauty Tips for Girls with Curves ..."
+title: "Sensational Pin-up Worthy Beauty Tips for Girls with Curves ..."
 description: "Work Your Contour; Bold Lipstick is a GO!; Dress for Your Body Shape; Make Sure to Show Your Eyelashes and Eyebrows Love; Take Care of Your Skin"
 url: "https://beauty.allwomenstalk.com/sensational-pin-up-worthy-beauty-tips-for-girls-with-curves/"
 category: "beauty"

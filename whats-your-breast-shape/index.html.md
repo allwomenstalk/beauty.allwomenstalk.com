@@ -1,12 +1,12 @@
 ---
-title: "What is Your Breast Shape 🤔?"
+title: "What is Your Breast Shape?"
 description: "Assymetric; Athletic; Bell; Relaxed; East West"
 url: "https://beauty.allwomenstalk.com/whats-your-breast-shape/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# What is Your Breast Shape 🤔?
+# What is Your Breast Shape?
 
 We know that breasts come in all shapes and sizes and every pair is unique. This uniqueness can make it difficult to buy underwear that fits you perfectly and looks fabulous. Lingerie manufacturer, [thirdlove.com](http://www.thirdlove.com?ref=allwomenstalk.com) has taken a great step to help us out. Despite the huge diversity, they have narrowed down breasts to nine basic shapes and have a handy guide to help you shop better for your shape.
 

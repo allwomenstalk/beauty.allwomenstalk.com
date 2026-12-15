@@ -1,5 +1,5 @@
 ---
-title: "15 Life-Changing Beauty Hacks You Must Start ⏳ for Perfect Skin ..."
+title: "15 Life-Changing Beauty Hacks You Must Start for Perfect Skin ..."
 description: "SLEEP on YOUR BACK; GIVE YOURSELF a FACIAL MASSAGE; HIDE FOUNDATION STAINS with SHAVING CREAM; ADD a LITTLE BIT of HEAT to YOUR PENCIL EYELINER"
 url: "https://beauty.allwomenstalk.com/life-changing-beauty-hacks/"
 category: "beauty"

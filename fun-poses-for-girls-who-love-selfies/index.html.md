@@ -1,12 +1,12 @@
 ---
-title: "57 Fun Poses to Spice up Your Pics for the Selfie 🤳 Queens of the World ..."
+title: "57 Fun Poses to Spice up Your Pics for the Selfie Queens of the World ..."
 description: "#1; #2; #3; #4; #5"
 url: "https://beauty.allwomenstalk.com/fun-poses-for-girls-who-love-selfies/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# 57 Fun Poses to Spice up Your Pics for the Selfie 🤳 Queens of the World ...
+# 57 Fun Poses to Spice up Your Pics for the Selfie Queens of the World ...
 
 How can you not love someone who calls herself, "one of those selfie bitches?" [@christinekerr](https://www.facebook.com/unsupportedbrowser) is all about the selfie as evidenced by her IG and honestly, she's got the best poses. If you love her makeup, she has has a tutorial on YouTube you've gotta check out. See more of this beautiful selfie queen below!
 

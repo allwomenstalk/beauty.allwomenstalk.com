@@ -1,12 +1,12 @@
 ---
-title: "10 \"100 Years of Beauty\" ⌛️ Videos from around the World ..."
+title: "10 \"100 Years of Beauty\" Videos from around the World ..."
 description: "Episode 1: USA with Nina; Episode 2: USA with Marshay; Episode 3: Iran with Sabrina; Episode 4: Korea with Tiffany; Episode 5: Mexico with Reyna"
 url: "https://beauty.allwomenstalk.com/100-years-of-beauty-videos-from-around-the-world/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# 10 "100 Years of Beauty" ⌛️ Videos from around the World ...
+# 10 "100 Years of Beauty" Videos from around the World ...
 
 If you haven't seen these videos, oh my gosh, you must watch them now! They're super-short but in each one, you get to see how the concept of "ideal" beauty's evolved in different parts of the world. They're just so amazing! Let's have a look...
 

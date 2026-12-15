@@ -1,12 +1,12 @@
 ---
-title: "7 Selfie Mistakes 🤳 That Are Ruining Your Pictures ..."
+title: "7 Selfie Mistakes That Are Ruining Your Pictures ..."
 description: "You're Not Playing to Your Angles; You're Taking Only One Selfie; You're Making a Weird Face; You're in the Dark; You're Not Using a Timer"
 url: "https://beauty.allwomenstalk.com/selfie-mistakes-that-are-ruining-your-pictures/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# 7 Selfie Mistakes 🤳 That Are Ruining Your Pictures ...
+# 7 Selfie Mistakes That Are Ruining Your Pictures ...
 
 You're beautiful. Your selfies will prove that, as long as you take them the right way. Of course, according to _Allure_, there are a few mistakes you've probably been making. If you want to look your best in the future, take these tips into consideration:
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Things That Can Trick You 🃏 into Feeling Ugly ..."
+title: "10 Things That Can Trick You into Feeling Ugly ..."
 description: "Not Getting Any Likes on Your Selfies; Staring in the Mirror for Too Long; Getting Turned down by Your Crush; Having a Bad Hair Day; Being in a Bad Mood"
 url: "https://beauty.allwomenstalk.com/things-that-can-fool-you-into-feeling-ugly/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# 10 Things That Can Trick You 🃏 into Feeling Ugly ...
+# 10 Things That Can Trick You into Feeling Ugly ...
 
 Unfortunately, way too many women hate what they see when they look in the mirror, and that shouldn't be the case. You're not ugly at all. However, it's normal to feel like you are. Here are a few things that can fool you into feeling ugly, even though you're absolutely beautiful:
 

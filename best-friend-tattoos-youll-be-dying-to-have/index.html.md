@@ -1,12 +1,12 @@
 ---
-title: "39 Brilliant Best Friend Tattoos You've Got to Get with Your BFF 🤗 ..."
+title: "39 Brilliant Best Friend Tattoos You've Got to Get with Your BFF ..."
 description: "Matching Butterfly on Your Forearm; Sun and Moon Thigh Tattoo; Super Simple Sun and Moon; Inspiration Tattoo; Initials Are Perfect for Best Friends"
 url: "https://beauty.allwomenstalk.com/best-friend-tattoos-youll-be-dying-to-have/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# 39 Brilliant Best Friend Tattoos You've Got to Get with Your BFF 🤗 ...
+# 39 Brilliant Best Friend Tattoos You've Got to Get with Your BFF ...
 
 You've got a BFF, right? Why not make what you have permanent by getting a tattoo that matches hers? This is such a fun way to tell the world that you are best friends, even if you can't always be together. It's also a super cool way to keep each other close at heart if you don't live close together. Here are some inspiring choices that I think you're going to love.
 

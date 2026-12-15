@@ -1,5 +1,5 @@
 ---
-title: "How to Tint Your Eyebrows - for Girls Who Need a Fuller Brow 🤔 ..."
+title: "How to Tint Your Eyebrows - for Girls Who Need a Fuller Brow ..."
 description: "For a Fail Proof Eyebrow Tinting - Go for Professional Eyebrow Shaping; You May Try Tinting Your Eyebrows at Home; Accidents Happen when Doing Your Eyebrows"
 url: "https://beauty.allwomenstalk.com/how-to-tint-your-eyebrows/"
 category: "beauty"

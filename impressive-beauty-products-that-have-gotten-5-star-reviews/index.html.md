@@ -1,5 +1,5 @@
 ---
-title: "10 Impressive Beauty Products with 5-Star ⭐️ Reviews ..."
+title: "10 Impressive Beauty Products with 5-Star Reviews ..."
 description: "Professional Vitamin C Serum; Majestic Pure Jojoba Oil; Thayers Alcohol-Free Rose Petal Witch Hazel; Italia Deluxe Eyeliner; It’s so Big Volumizing Mascara"
 url: "https://beauty.allwomenstalk.com/impressive-beauty-products-that-have-gotten-5-star-reviews/"
 category: "beauty"

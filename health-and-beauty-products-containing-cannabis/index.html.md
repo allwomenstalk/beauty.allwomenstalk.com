@@ -1,12 +1,12 @@
 ---
-title: "Health 🤒 and Beauty Products Containing Cannabis ..."
+title: "Health and Beauty Products Containing Cannabis ..."
 description: "Vertly Hemp Infused Lip Balm; Papa & Barkley Releaf Soak; Khus & Khus Copius Body Serum; Lord Jones Pure CBD Pain and Wellness Lotion; Cannuka Eye Balm"
 url: "https://beauty.allwomenstalk.com/health-and-beauty-products-containing-cannabis/"
 category: "beauty"
 last_updated: "2026-12-15"
 ---
 
-# Health 🤒 and Beauty Products Containing Cannabis ...
+# Health and Beauty Products Containing Cannabis ...
 
 There are more and more **health and beauty products containing cannabis** these days. Health and beauty products containing cannabis (marijuana) are becoming more and more popular. But what exactly is CBD? Also known as cannabidiol, CBD is a purified, non-psychoactive compound harvested from the cannabis plant. You can buy cannabis health and beauty products for anything from a relaxing bath to hydrating chapped lips. Due to varying state laws however, most cannabis beauty products are available mainly in states where marijuana is legal. And some of the products are available online. Are you interested in trying any of them? Here is my list of great **health and beauty products containing cannabis**.
 
