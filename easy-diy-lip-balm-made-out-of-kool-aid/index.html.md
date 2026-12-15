@@ -3,7 +3,7 @@ title: "Easy DIY Lip Balm Made out of KOOL-AID ..."
 description: "This DIY is so neat! All it takes is a KOOL-AID packet and some petroleum jelly to make shiny and luscious lips! As for shiny, of course the petroleum jelly…"
 url: "https://beauty.allwomenstalk.com/easy-diy-lip-balm-made-out-of-kool-aid/"
 category: "beauty"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # Easy DIY Lip Balm Made out of KOOL\-AID ...
@@ -24,16 +24,16 @@ Thank you!
 
 ## Related Posts
 
-- [whimsical snowman](https://diy.allwomenstalk.com/how-to-make-a-cute-snowman-wreath/)
 - [cupcake wrapper wreath](https://diy.allwomenstalk.com/adorable-diy-cupcake-liner-wreath/)
+- [diy christmas candy jar ideas](https://diy.allwomenstalk.com/how-to-make-a-festive-christmas-candy-jar/)
+- [whimsical snowman](https://diy.allwomenstalk.com/how-to-make-a-cute-snowman-wreath/)
 - [diy designer books](https://diy.allwomenstalk.com/designer-magazine-bookmarks-you-can-make-for-a-quick-diy-project/)
 - [diy christmas mugs](https://diy.allwomenstalk.com/diy-christmas-gift-mugs-on-the-cheap/)
-- [crate bench](https://diy.allwomenstalk.com/diy-furniture-making-a-crate-bench-on-a-budget/)
-- [color stylo blinged and brilliant](https://diy.allwomenstalk.com/video-tutorial-to-create-a-lemon-jar-centerpiece/)
-- [wreath bags](https://diy.allwomenstalk.com/easy-plastic-sandwich-bag-wreath-tutorial/)
-- [planting succulents in glass jars](https://gardening.allwomenstalk.com/diy-mason-jar-succulents-hgtv-handmade/)
-- [diy christmas candy jar ideas](https://diy.allwomenstalk.com/how-to-make-a-festive-christmas-candy-jar/)
 - [unbelievably gorgeous](https://diy.allwomenstalk.com/unbelievably-gorgeous-diy-flower-wreath/)
+- [wreath bags](https://diy.allwomenstalk.com/easy-plastic-sandwich-bag-wreath-tutorial/)
+- [crate bench](https://diy.allwomenstalk.com/diy-furniture-making-a-crate-bench-on-a-budget/)
+- [planting succulents in glass jars](https://gardening.allwomenstalk.com/diy-mason-jar-succulents-hgtv-handmade/)
+- [color stylo blinged and brilliant](https://diy.allwomenstalk.com/video-tutorial-to-create-a-lemon-jar-centerpiece/)
 - [7 Homemade Popsicles Your Kids Will Adore ...](https://cooking.allwomenstalk.com/homemade-popsicles-your-kids-will-adore/)
 - [7 Homemade Lip Balms to Try ...](https://makeup.allwomenstalk.com/homemade-lip-balms-to-try/)
 

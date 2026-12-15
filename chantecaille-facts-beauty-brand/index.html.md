@@ -3,7 +3,7 @@ title: "7 Surprising Facts About CHANTECAILLE Beauty Brand Every Makeup Enthusia
 description: "A Family Company; Pure Botanical Ingredients; Beauty With Impact; Results Through Scientific Innovation; Wild About Nature"
 url: "https://beauty.allwomenstalk.com/chantecaille-facts-beauty-brand/"
 category: "beauty"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # 7 Surprising Facts About CHANTECAILLE Beauty Brand Every Makeup Enthusiast Must Know …

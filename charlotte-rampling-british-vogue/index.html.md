@@ -3,7 +3,7 @@ title: "What Happens When Elegance and British Vogue Collide..."
 description: "Rediscovering Timeless Glamour; The Allure of the Unexpected; A Dance with Texture and Form; An Ode to Leather's Resilience"
 url: "https://beauty.allwomenstalk.com/charlotte-rampling-british-vogue/"
 category: "beauty"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # What Happens When Elegance and British Vogue Collide...

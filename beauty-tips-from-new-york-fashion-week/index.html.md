@@ -3,7 +3,7 @@ title: "8 Beauty Tips from New York Fashion Week ..."
 description: "Bronzed Eyes; Strong Brows; Electric Eyes; Neutral Nails; Textured Tresses"
 url: "https://beauty.allwomenstalk.com/beauty-tips-from-new-york-fashion-week/"
 category: "beauty"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # 8 Beauty Tips from New York Fashion Week ...
@@ -47,15 +47,15 @@ I love how we can get so much beauty inspiration from fashion week. Designers go
 ## Related Posts
 
 - [spring street style risk taking over](https://streetstyle.allwomenstalk.com/gorgeous-spring-street-style-looks/)
-- [best fashion and beauty websites](https://fashion.allwomenstalk.com/amazing-fashion-and-beauty-websites-you-have-to-check-out/)
-- [kids fashion designers](https://fashion.allwomenstalk.com/designer-collaborations-for-kids/)
-- [designer collaboration](https://fashion.allwomenstalk.com/current-designer-collaborations-worth-checking-out/)
-- [stockholm fashion week](https://inspiration.allwomenstalk.com/fashion-weeks-around-the-world-and-what-to-expect/)
-- [documentary fashion](https://movies.allwomenstalk.com/great-fashion-documentaries-to-watch/)
 - [fashion insiders](https://fashion.allwomenstalk.com/interesting-fashion-books-from-fashion-insiders/)
-- [trendy fashion house](https://fashion.allwomenstalk.com/top-fashion-houses-and-how-to-tell-them-apart/)
-- [this sporty](https://streetstyle.allwomenstalk.com/great-sporty-street-style-looks/)
 - [sf street style](https://streetstyle.allwomenstalk.com/most-fabulous-street-style-icons/)
+- [trendy fashion house](https://fashion.allwomenstalk.com/top-fashion-houses-and-how-to-tell-them-apart/)
+- [best fashion and beauty websites](https://fashion.allwomenstalk.com/amazing-fashion-and-beauty-websites-you-have-to-check-out/)
+- [this sporty](https://streetstyle.allwomenstalk.com/great-sporty-street-style-looks/)
+- [stockholm fashion week](https://inspiration.allwomenstalk.com/fashion-weeks-around-the-world-and-what-to-expect/)
+- [designer collaboration](https://fashion.allwomenstalk.com/current-designer-collaborations-worth-checking-out/)
+- [documentary fashion](https://movies.allwomenstalk.com/great-fashion-documentaries-to-watch/)
+- [kids fashion designers](https://fashion.allwomenstalk.com/designer-collaborations-for-kids/)
 - [Fall Fashion Trends ...](https://allwomenstalk.com/fall-fashion-trends/)
 - [9 New Fashion Trends to Try ...](https://fashion.allwomenstalk.com/new-fashion-trends-to-try/)
 
