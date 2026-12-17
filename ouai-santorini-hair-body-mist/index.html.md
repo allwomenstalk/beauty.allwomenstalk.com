@@ -3,7 +3,7 @@ title: "OUAI Santorini Hair & Body Mist Is the Peach Fragrance of Summer"
 description: "Peach is having a moment. Not the syrupy, candy-coated peach of fragrance trends past, but something brighter, breezier, and infinitely more wearable. This…"
 url: "https://beauty.allwomenstalk.com/ouai-santorini-hair-body-mist/"
 category: "beauty"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # OUAI Santorini Hair & Body Mist Is the Peach Fragrance of Summer

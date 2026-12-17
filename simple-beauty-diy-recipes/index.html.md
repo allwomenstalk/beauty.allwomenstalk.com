@@ -3,7 +3,7 @@ title: "4 Super Simple Beauty DIY Recipes ..."
 description: "Dry Shampoo; Bath Soaks; Makeup Remover; Sugar Scrub"
 url: "https://beauty.allwomenstalk.com/simple-beauty-diy-recipes/"
 category: "beauty"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 4 Super Simple Beauty DIY Recipes ...
@@ -30,14 +30,14 @@ To make the very best DIY sugar scrub, all you need to do is combine some leftov
 
 - [The Best Beauty Secrets Revealed ...](https://beauty.allwomenstalk.com/the-best-beauty-secrets-revealed/)
 - [how to clean makeup brushes with baking soda](https://beauty.allwomenstalk.com/genius-bicarbonate-of-soda-beauty-hacks/)
+- [loreal paris color riche shadow garnet](https://beauty.allwomenstalk.com/the-absolute-most-important-beauty-routines-to-start-before-you-turn-18/)
+- [Pumpkin Beauty Tips We All Need ...](https://beauty.allwomenstalk.com/pumpkin-beauty-tips-we-all-need/)
 - [Video Guide for the Best Beauty Secrets Using Coco...](https://beauty.allwomenstalk.com/video-guide-for-the-best-beauty-secrets-using-coconut-oil/)
+- [5 Genius Ways to Use Leftover Pumpkin in Your Beau...](https://beauty.allwomenstalk.com/genius-ways-to-use-leftover-pumpkin-in-your-beauty-routine/)
 - [loreal color riche stylo smoky neon skirt](https://beauty.allwomenstalk.com/secrets-the-beauty-industry-doesnt-want-you-to-know/)
 - [Super Easy Ways to Use Olive Oil in Your Beauty Ro...](https://beauty.allwomenstalk.com/super-easy-ways-to-use-olive-oil-in-your-beauty-routine/)
-- [5 Genius Ways to Use Leftover Pumpkin in Your Beau...](https://beauty.allwomenstalk.com/genius-ways-to-use-leftover-pumpkin-in-your-beauty-routine/)
 - [color le smoky hollywood icon](https://beauty.allwomenstalk.com/simple-beauty-hacks-2/)
-- [loreal paris color riche shadow garnet](https://beauty.allwomenstalk.com/the-absolute-most-important-beauty-routines-to-start-before-you-turn-18/)
 - [5 Extraordinary Beauty Hacks Every Woman Should Kn...](https://beauty.allwomenstalk.com/extraordinary-beauty-hacks-every-woman-should-know/)
-- [Pumpkin Beauty Tips We All Need ...](https://beauty.allwomenstalk.com/pumpkin-beauty-tips-we-all-need/)
 - [7 Recipes for Natural Homemade Facials ...](https://skincare.allwomenstalk.com/7-recipes-for-natural-homemade-facials/)
 - [7 Homemade Revitalizing Masks ...](https://skincare.allwomenstalk.com/homemade-revitalizing-masks/)
 

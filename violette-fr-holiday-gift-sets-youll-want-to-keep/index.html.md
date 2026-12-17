@@ -3,7 +3,7 @@ title: "4 VIOLETTE_FR Holiday 2025 Gift Sets You’ll Actually Want to Keep"
 description: "Here's a closer look at each of the four irresistible offerings:"
 url: "https://beauty.allwomenstalk.com/violette-fr-holiday-gift-sets-youll-want-to-keep/"
 category: "beauty"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 4 VIOLETTE\_FR Holiday 2025 Gift Sets You’ll Actually Want to Keep

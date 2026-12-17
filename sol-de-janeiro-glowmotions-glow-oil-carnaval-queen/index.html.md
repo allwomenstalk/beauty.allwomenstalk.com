@@ -3,7 +3,7 @@ title: "Sol de Janeiro’s Limited-Edition Glowmotions Glow Oil in Carnaval Quee
 description: "A Shimmering Tribute to Joy; A Formula Rich with Brazilian Treasures; A Scent as Irresistible as the Glow; Your Summer Glow Essential"
 url: "https://beauty.allwomenstalk.com/sol-de-janeiro-glowmotions-glow-oil-carnaval-queen/"
 category: "beauty"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Sol de Janeiro’s Limited\-Edition Glowmotions Glow Oil in Carnaval Queen Is Everything Your Skin Needs This Summer …

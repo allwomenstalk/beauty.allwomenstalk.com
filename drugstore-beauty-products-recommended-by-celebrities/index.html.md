@@ -3,7 +3,7 @@ title: "7 Drugstore Beauty Products Recommended by Celebrities ..."
 description: "Vaseline and Preparation H; Visine and Neosporin; Cetaphil Daily Facial Cleanser; Aquaphor and Cerave Moisturizer and Cleanser; Epsom Salt"
 url: "https://beauty.allwomenstalk.com/drugstore-beauty-products-recommended-by-celebrities/"
 category: "beauty"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 7 Drugstore Beauty Products Recommended by Celebrities ...
@@ -44,16 +44,16 @@ So don't feel down about not being able to afford high-end beauty products. Who 
 
 ## Related Posts
 
-- [feather eyelashes sephora](https://makeup.allwomenstalk.com/fun-pairs-of-false-lashes-youll-love-to-wear/)
-- [tarte picture perfect duo picture perfect duo](https://makeup.allwomenstalk.com/top-rated-eyelash-curlers-for-almost-every-budget/)
-- [loreal stylo smoky eye timeless spark](https://makeup.allwomenstalk.com/best-eye-shadow-primers-youve-gotta-try/)
-- [ped egg pink](https://beauty.allwomenstalk.com/egg-shaped-beauty-products-for-easter-and-spring/)
-- [best drugstore brush for liquid foundation](https://makeup.allwomenstalk.com/must-have-makeup-brushes-for-beginners/)
-- [paris riche le stylo smoky silver couture](https://makeup.allwomenstalk.com/pastel-eyeshadows-to-wear-this-spring/)
-- [diorshow blackout mascara discontinued](https://makeup.allwomenstalk.com/awesome-mascaras-to-test-out-now/)
 - [womens blush brushes](https://makeup.allwomenstalk.com/excellent-brands-of-makeup-brushes-youll-wonder-how-you-lived-without/)
-- [great drugstore makeup](https://makeup.allwomenstalk.com/great-drugstore-duplicates-for-high-end-makeup/)
 - [overrated makeup brands](https://makeup.allwomenstalk.com/overrated-makeup-items-i-was-so-disappointed-with/)
+- [paris riche le stylo smoky silver couture](https://makeup.allwomenstalk.com/pastel-eyeshadows-to-wear-this-spring/)
+- [feather eyelashes sephora](https://makeup.allwomenstalk.com/fun-pairs-of-false-lashes-youll-love-to-wear/)
+- [best drugstore brush for liquid foundation](https://makeup.allwomenstalk.com/must-have-makeup-brushes-for-beginners/)
+- [loreal stylo smoky eye timeless spark](https://makeup.allwomenstalk.com/best-eye-shadow-primers-youve-gotta-try/)
+- [diorshow blackout mascara discontinued](https://makeup.allwomenstalk.com/awesome-mascaras-to-test-out-now/)
+- [great drugstore makeup](https://makeup.allwomenstalk.com/great-drugstore-duplicates-for-high-end-makeup/)
+- [tarte picture perfect duo picture perfect duo](https://makeup.allwomenstalk.com/top-rated-eyelash-curlers-for-almost-every-budget/)
+- [ped egg pink](https://beauty.allwomenstalk.com/egg-shaped-beauty-products-for-easter-and-spring/)
 - [8 Best Drugstore Beauty Products ...](https://makeup.allwomenstalk.com/best-drugstore-beauty-products-3/)
 - [7 Hair Products Celebs Love ...](https://allwomenstalk.com/7-hair-products-celebs-love/)
 

@@ -3,7 +3,7 @@ title: "10 Hero Products from OURSELF to Give You Great Skin without Needles, Dr
 description: "Complexion Brightening Serum — $189 (30ml); THE CLEANSER THAT DOESN’T BELIEVE IN OVER-CLEANING; Daily Purifying Cleanser — $45 (150ml)"
 url: "https://beauty.allwomenstalk.com/hero-products-ourselves-great-skin-without-needles/"
 category: "skincare"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 10 Hero Products from OURSELF to Give You Great Skin without Needles, Drama, or a Single Appointment …

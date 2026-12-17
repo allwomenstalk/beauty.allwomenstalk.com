@@ -3,7 +3,7 @@ title: "8 Lush Natura Holiday Gift Sets for Every Woman on Your List"
 description: "Tropical Holiday Advent Calendar Set – $58; Hand Cream Trio Holiday Set – $29; Tukumã Anti-Signs of Aging Ritual Holiday Set – $29"
 url: "https://beauty.allwomenstalk.com/lush-natura-holiday-gift-sets-for-every-woman/"
 category: "gifts"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 8 Lush Natura Holiday Gift Sets for Every Woman on Your List

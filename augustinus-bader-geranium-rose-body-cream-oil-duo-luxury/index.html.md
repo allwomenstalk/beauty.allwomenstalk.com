@@ -3,7 +3,7 @@ title: "Augustinus Bader’s New Geranium Rose Body Cream and Geranium Rose Body
 description: "A New Era of Luxury Body Care - Science Meets Sensory Pleasure; The Ritual - Why Pairing Body Oil and Body Cream Matters"
 url: "https://beauty.allwomenstalk.com/augustinus-bader-geranium-rose-body-cream-oil-duo-luxury/"
 category: "beauty"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Augustinus Bader’s New Geranium Rose Body Cream and Geranium Rose Body Oil Redefine Luxury Body Care …
