@@ -3,7 +3,7 @@ title: "L’OBJET’s New Sublime Kérylos Bath & Body Collection Elevates Daily
 description: "The Poetry of Scent, the Alchemy of Collaboration; A Myth Reimagined: The Spirit of the Kingfisher; Kérylos Hand + Body Lotion: A Whisper of Sunlight"
 url: "https://beauty.allwomenstalk.com/l-objet-kerylos-bath-body-collection/"
 category: "beauty"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # L’OBJET’s New Sublime Kérylos Bath & Body Collection Elevates Daily Ritual into Reverie …

@@ -3,7 +3,7 @@ title: "DECORTE’s Five Must-Have Beauty Essentials for Radiant Skin and Eyes"
 description: "Liposome Advanced Repair Serum - $75; Liposome Advanced Repair Cream - $95; Liposome Advanced Repair Eye Serum - $70"
 url: "https://beauty.allwomenstalk.com/decortes-five-must-have-beauty-essentials-radiant-skin-eyes/"
 category: "beauty"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # DECORTE’s Five Must\-Have Beauty Essentials for Radiant Skin and Eyes

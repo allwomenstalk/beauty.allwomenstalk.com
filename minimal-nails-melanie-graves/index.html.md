@@ -3,7 +3,7 @@ title: "Unlock the Secrets of Minimal Nails with Melanie..."
 description: "The Allure of Minimal Nails; Melting into Neutral; Why We Adore Soap Nails; Behind the Scenes of Clean Girl Nails"
 url: "https://beauty.allwomenstalk.com/minimal-nails-melanie-graves/"
 category: "beauty"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Unlock the Secrets of Minimal Nails with Melanie...

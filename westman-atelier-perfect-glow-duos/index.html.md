@@ -3,7 +3,7 @@ title: "Curious About the Perfect Glow? Westman Atelier Might Have the Answer...
 description: "A Symphony of Color: Baby Cheeks + Face Trace Sculpting Powder Duos; The Bold and the Beautiful with Poppet/Ganache"
 url: "https://beauty.allwomenstalk.com/westman-atelier-perfect-glow-duos/"
 category: "beauty"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Curious About the Perfect Glow? Westman Atelier Might Have the Answer...

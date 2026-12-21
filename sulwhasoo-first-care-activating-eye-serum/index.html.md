@@ -3,7 +3,7 @@ title: "Sulwhasoo First Care Activating Eye Serum Is the Miracle Product Your Un
 description: "In the world of luxury skincare, few franchises have achieved the enduring status of Sulwhasoo’s First Care collection. Revered for its fusion of Korean…"
 url: "https://beauty.allwomenstalk.com/sulwhasoo-first-care-activating-eye-serum/"
 category: "beauty"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Sulwhasoo First Care Activating Eye Serum Is the Miracle Product Your Under Eye Area Wanted
