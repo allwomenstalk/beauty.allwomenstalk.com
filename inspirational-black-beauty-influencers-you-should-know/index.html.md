@@ -1,12 +1,12 @@
 ---
-title: "8 Inspirational Black Beauty Influencers You Should Know ..."
-description: "Patricia Bright (@thepatriciabright); Jackie Aina (@jackieaina); Raye Boyce (@itsmyrayeraye); Alissa Ashley (@alissa.ashley); Teaira Walker (@teairawalker)"
+title: "8 Inspirational Black Beauty Influencers You Should Know"
+description: "I don’t know about you, but I have always found the world of online beauty a space that has been way too white for way too long."
 url: "https://beauty.allwomenstalk.com/inspirational-black-beauty-influencers-you-should-know/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 8 Inspirational Black Beauty Influencers You Should Know ...
+# 8 Inspirational Black Beauty Influencers You Should Know
 
 I don’t know about you, but I have always found the world of online beauty a space that has been way too white for way too long. All of the gurus that seem to be the most followed and most famous are all of similar look and race, and I think that it is about time we changed that! There are so many amazing women of colour out there doing their thing, that I think they need to be just as well known and regarded as the likes of Zoella etc. Here are eight **inspirational black beauty influencers** you should know about!
 
@@ -61,17 +61,17 @@ Whitney is one of the original Instagrammers who went on a campaign to popularis
 ## Related Posts
 
 - [nick jonas ig](https://celebs.allwomenstalk.com/cute-priyanka-chopra-and-nick-jonas-instagram-posts-that-will-make-you-jealous/)
-- [holland photo](https://allwomenstalk.com/holland-photo-arts/)
+- [celeb pics](https://celebs.allwomenstalk.com/cute-celeb-couples-to-stalk-on-insta/)
 - [lifestyle insta](https://lifestyle.allwomenstalk.com/instagram-lifestyle-accounts-that-will-give-you-fomo/)
+- [bryony gordon topless](https://inspiration.allwomenstalk.com/forget-fomo-women-to-follow-on-instagram-who-will-inspire-you/)
+- [caption for tinder](https://love.allwomenstalk.com/funny-tinder-bios/)
 - [how to take pics for instagram](https://allwomenstalk.com/tips-for-taking-instagram-worthy-couple-pics/)
+- [buy. instagram. likes. uk.](https://cooking.allwomenstalk.com/guide-buying-instagram-likes/)
+- [holland photo](https://allwomenstalk.com/holland-photo-arts/)
 - [Photography for Everyone else!](https://allwomenstalk.com/photography-for-everyone-else/)
 - [paris stylo blinged](https://allwomenstalk.com/5-ridiculous-photo-retouching/)
-- [caption for tinder](https://love.allwomenstalk.com/funny-tinder-bios/)
-- [celeb pics](https://celebs.allwomenstalk.com/cute-celeb-couples-to-stalk-on-insta/)
-- [buy. instagram. likes. uk.](https://cooking.allwomenstalk.com/guide-buying-instagram-likes/)
-- [bryony gordon topless](https://inspiration.allwomenstalk.com/forget-fomo-women-to-follow-on-instagram-who-will-inspire-you/)
-- [8 Summer Beauty Tips ...](https://skincare.allwomenstalk.com/summer-beauty-tips/)
-- [8 Haircare Tips for African American Women ...](https://hair.allwomenstalk.com/8-haircare-tips-for-african-american-women/)
+- [8 Summer Beauty Tips](https://skincare.allwomenstalk.com/summer-beauty-tips/)
+- [8 Haircare Tips for African American Women](https://hair.allwomenstalk.com/8-haircare-tips-for-african-american-women/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Shockingly Cheap Drugstore Beauty Products Celebrities Use ..."
-description: "Neutrogena Rainbath Refreshing Shower and Bath Gel; Smooth 'n Shine Instant Edge Smoothing Pomade; Revlon Cream Blush; L'oréal Paris Voluminous Mascara"
+title: "Shockingly Cheap Drugstore Beauty Products Celebrities Use"
+description: "Celebrities typically have their personal glam squad to help them look their best, but that doesn’t mean they don’t love a good bargain!"
 url: "https://beauty.allwomenstalk.com/shockingly-cheap-drugstore-beauty-products-celebrities-use/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# Shockingly Cheap Drugstore Beauty Products Celebrities Use ...
+# Shockingly Cheap Drugstore Beauty Products Celebrities Use
 
 Celebrities typically have their personal glam squad to help them look their best, but that doesn’t mean they don’t love a good bargain! Turns out there are some tried and true products that celebs and their makeup artists turn to regardless of the many high-end products they have at their disposal. So just because your bank account isn’t at Rihanna status, that doesn’t mean you can’t get the celebrity look way less! Keep reading to see if some of your favorites made the list and discover some new items while you’re at it!
 
@@ -64,17 +64,17 @@ As you can see, it’s not all about a high price tag that makes an item high qu
 ## Related Posts
 
 - [ladies makeup products](https://makeup.allwomenstalk.com/all-the-best-makeup-products-for-lazy-ladies/)
-- [loreal paris color stylo timeless blue spark](https://makeup.allwomenstalk.com/beyond-gorg-fall-eyeshadow-palettes-for-girls-with-brown-eyes/)
-- [ombryolisse](https://beauty.allwomenstalk.com/remarkable-french-beauty-products-for-women-with-serious-french-vibes/)
 - [what shampoo does kylie jenner use](https://makeup.allwomenstalk.com/the-makeup-products-kylie-jenner-uses-for-her-daily-beauty-routine/)
 - [best inexpensive makeup brushes](https://makeup.allwomenstalk.com/top-affordable-makeup-tools-for-girls-on-a-budget/)
-- [is it ok to share mascara](https://makeup.allwomenstalk.com/makeup-products-to-never-ever-share-even-with-your-bff/)
 - [psl meaning beauty](https://makeup.allwomenstalk.com/from-your-lattes-to-your-face-pumpkin-spice-makeup-is-now-a-thing/)
-- [loreal color riche stylo primped](https://makeup.allwomenstalk.com/awesome-and-affordable-brands-for-makeup-lovers-on-a-budget/)
-- [makeup tools list](https://makeup.allwomenstalk.com/must-have-makeup-tools-as-recommended-by-beauty-bloggers/)
 - [suave keratin heat defense leave in conditioner](https://beauty.allwomenstalk.com/the-essential-beauty-kit-for-college-for-25/)
-- [The Makeup Show: Product Finds ...](https://allwomenstalk.com/the-makeup-show-product-finds/)
-- [8 Best Drugstore Beauty Products under $15 ...](https://beauty.allwomenstalk.com/best-drugstore-beauty-products-under-15/)
+- [ombryolisse](https://beauty.allwomenstalk.com/remarkable-french-beauty-products-for-women-with-serious-french-vibes/)
+- [loreal color riche stylo primped](https://makeup.allwomenstalk.com/awesome-and-affordable-brands-for-makeup-lovers-on-a-budget/)
+- [loreal paris color stylo timeless blue spark](https://makeup.allwomenstalk.com/beyond-gorg-fall-eyeshadow-palettes-for-girls-with-brown-eyes/)
+- [is it ok to share mascara](https://makeup.allwomenstalk.com/makeup-products-to-never-ever-share-even-with-your-bff/)
+- [makeup tools list](https://makeup.allwomenstalk.com/must-have-makeup-tools-as-recommended-by-beauty-bloggers/)
+- [The Makeup Show: Product Finds](https://allwomenstalk.com/the-makeup-show-product-finds/)
+- [8 Best Drugstore Beauty Products under $15](https://beauty.allwomenstalk.com/best-drugstore-beauty-products-under-15/)
 
 ## Site Information
 

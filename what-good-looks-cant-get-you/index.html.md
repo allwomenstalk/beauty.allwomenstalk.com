@@ -1,12 +1,12 @@
 ---
-title: "Proof Positive That Looks Aren't Everything ..."
-description: "A Job You'll Keep; Respect; A Real Relationship; Genuine Friends; A Long Life"
+title: "Proof Positive That Looks Aren't Everything"
+description: "There are many reasons why looks don't matter but a lot of us assume that beautiful people have easy lives, because they can flirt their way to the top."
 url: "https://beauty.allwomenstalk.com/what-good-looks-cant-get-you/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2023-07-09"
 ---
 
-# Proof Positive That Looks Aren't Everything ...
+# Proof Positive That Looks Aren't Everything
 
 There are many **reasons why looks don't matter** but a lot of us assume that beautiful people have easy lives, because they can flirt their way to the top. While there are definitely perks to being pretty, it can't actually get you everything you want. There are plenty of things that you have to work hard for in life in order to achieve. The world isn't that unfair, because there are **reasons why looks don't matter** and here are a few things that good looks could never get you:
 
@@ -56,17 +56,17 @@ Your looks aren't a one way ticket to paradise. Of course, there's nothing wrong
 
 ## Related Posts
 
+- [how can i be more photogenic](https://beauty.allwomenstalk.com/hate-your-selfies-heres-how-to-become-100-more-photogenic/)
+- [which part of your body are you not happy about](https://beauty.allwomenstalk.com/what-part-of-your-body-do-you-hate-here-is-how-you-change-your-outlook/)
 - [how to move gracefully](https://beauty.allwomenstalk.com/how-to-appear-as-graceful-as-a-ballerina/)
-- [breakfast at tiffany's cat](https://movies.allwomenstalk.com/so-you-want-to-be-holly-golightly-heres-how/)
-- [unclassy](https://love.allwomenstalk.com/unclassy-things-that-are-actually-attractive/)
-- [mirror reflection quotes](https://beauty.allwomenstalk.com/how-to-be-happy-with-your-reflection/)
 - [charming personalities](https://inspiration.allwomenstalk.com/the-secrets-of-how-to-be-charming/)
 - [how to fix resting b face](https://beauty.allwomenstalk.com/how-to-make-your-resting-bitch-face-more-appealing/)
-- [which part of your body are you not happy about](https://beauty.allwomenstalk.com/what-part-of-your-body-do-you-hate-here-is-how-you-change-your-outlook/)
+- [unclassy](https://love.allwomenstalk.com/unclassy-things-that-are-actually-attractive/)
+- [breakfast at tiffany's cat](https://movies.allwomenstalk.com/so-you-want-to-be-holly-golightly-heres-how/)
 - [how to naturally look prettier](https://beauty.allwomenstalk.com/how-to-look-prettier-in-only-one-minute/)
-- [how can i be more photogenic](https://beauty.allwomenstalk.com/hate-your-selfies-heres-how-to-become-100-more-photogenic/)
 - [i want to be prettier](https://beauty.allwomenstalk.com/how-to-feel-prettier-in-under-five-minutes/)
-- [Beauty News ...](https://allwomenstalk.com/beauty-news/)
+- [mirror reflection quotes](https://beauty.allwomenstalk.com/how-to-be-happy-with-your-reflection/)
+- [Beauty News](https://allwomenstalk.com/beauty-news/)
 - ["Beauty Takes Work"](https://allwomenstalk.com/beauty-takes-work/)
 
 ## Site Information

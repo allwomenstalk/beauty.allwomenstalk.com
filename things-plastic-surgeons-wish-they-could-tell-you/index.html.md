@@ -1,12 +1,12 @@
 ---
-title: "7 Things Plastic Surgeons Wish They Could Tell You ..."
-description: "You Can’t Expect Perfection; You Might Not Be a Candidate; Your Life Won’t Change; You Can Get Addicted; You Should See a Therapist"
+title: "7 Things Plastic Surgeons Wish They Could Tell You"
+description: "If you’ve ever considered plastic surgery, you should know that there are things your surgeon wishes he could tell you."
 url: "https://beauty.allwomenstalk.com/things-plastic-surgeons-wish-they-could-tell-you/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things Plastic Surgeons Wish They Could Tell You ...
+# 7 Things Plastic Surgeons Wish They Could Tell You
 
 If you’ve ever considered plastic surgery, you should know that there are things your surgeon wishes he could tell you. Plastic surgeons have all sorts of insider information that they want to clue you in on, but usually don’t, due to the process and business of plastic surgery. Luckily for you, I have gathered some of the top things that plastic surgeons want you to know. That way you can go into it with eyes wide open and expectations appropriate.
 
@@ -42,18 +42,18 @@ Ever considered plastic surgery? Botox is as far as I’m willing to go, I think
 
 ## Related Posts
 
-- [cancerian qualities](https://inspiration.allwomenstalk.com/challenging-cancer-traits-and-how-to-overcome-them/)
-- [bloodhair](https://lifestyle.allwomenstalk.com/give-back-by-donating-blood-hair-and-these-x-other-things/)
-- [lady garden meaning](https://health.allwomenstalk.com/this-could-be-causing-your-vaginal-itching/)
-- [internet challenges list](https://lifestyle.allwomenstalk.com/watch-out-these-stupid-internet-challenges-can-harm-your-body/)
-- [what to get for a first tattoo](https://beauty.allwomenstalk.com/ready-for-your-first-tattoo-do-these-things-before-getting-inked/)
-- [girls with outies](https://health.allwomenstalk.com/innies-vs-outies-the-answers-to-common-questions-from-girls-with-inverted-nipples/)
 - [things that cause body odor](https://beauty.allwomenstalk.com/things-that-can-cause-body-odor/)
 - [what are some political issues](https://lifestyle.allwomenstalk.com/political-issues-you-should-be-concerned-about/)
+- [cancerian qualities](https://inspiration.allwomenstalk.com/challenging-cancer-traits-and-how-to-overcome-them/)
 - [ice spice cellulite](https://skincare.allwomenstalk.com/sad-about-your-cellulite-here-are-things-you-should-know-about-it/)
-- [Let's Talk Pink Nipples and Other Breast Facts for...](https://health.allwomenstalk.com/what-every-girl-should-know-about-her-nipples/)
-- [9 Things to Ask Your Doctor ...](https://health.allwomenstalk.com/9-things-to-ask-your-doctor/)
-- [10 Things You Should Never Lie to Your Doctor abou...](https://allwomenstalk.com/10-things-you-should-never-lie-to-your-doctor-about/)
+- [what to get for a first tattoo](https://beauty.allwomenstalk.com/ready-for-your-first-tattoo-do-these-things-before-getting-inked/)
+- [Let's Talk Pink Nipples and Other Breast Facts for Women to Know](https://health.allwomenstalk.com/what-every-girl-should-know-about-her-nipples/)
+- [girls with outies](https://health.allwomenstalk.com/innies-vs-outies-the-answers-to-common-questions-from-girls-with-inverted-nipples/)
+- [bloodhair](https://lifestyle.allwomenstalk.com/give-back-by-donating-blood-hair-and-these-x-other-things/)
+- [internet challenges list](https://lifestyle.allwomenstalk.com/watch-out-these-stupid-internet-challenges-can-harm-your-body/)
+- [lady garden meaning](https://health.allwomenstalk.com/this-could-be-causing-your-vaginal-itching/)
+- [9 Things to Ask Your Doctor](https://health.allwomenstalk.com/9-things-to-ask-your-doctor/)
+- [10 Things You Should Never Lie to Your Doctor about](https://allwomenstalk.com/10-things-you-should-never-lie-to-your-doctor-about/)
 
 ## Site Information
 

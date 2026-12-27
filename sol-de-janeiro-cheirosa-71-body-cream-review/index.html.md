@@ -1,9 +1,9 @@
 ---
 title: "SOL DE JANEIRO CHEIROSA 71 BODY CREAM Is This Fall’s Ultimate Beauty Must-Have"
-description: "About Sol de Janeiro; Product Launch Details; Key Ingredients and Benefits; The Sensory Experience; Product Performance"
+description: "Do you remember that first perfect, crisp autumn morning, where the air felt just a bit fresher and the leaves were starting to turn golden?"
 url: "https://beauty.allwomenstalk.com/sol-de-janeiro-cheirosa-71-body-cream-review/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2025-01-10"
 ---
 
 # SOL DE JANEIRO CHEIROSA 71 BODY CREAM Is This Fall’s Ultimate Beauty Must\-Have

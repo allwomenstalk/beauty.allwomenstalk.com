@@ -1,12 +1,12 @@
 ---
-title: "9 Mood-boosting Beauty Products to Beat the Winter Blues ..."
-description: "Sonia Kashuk Purple Seductia Shower Gel; E.l.f. Essential Super Glossy Lip Shine; Bonne Bell Lip Smacker Lip Gloss"
+title: "9 Mood-boosting Beauty Products to Beat the Winter Blues"
+description: "You might not know it, but you probably have some mood-boosting beauty products in your purse, makeup bag or bathroom counter."
 url: "https://beauty.allwomenstalk.com/mood-boosting-beauty-products-to-beat-the-winter-blues/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 9 Mood\-boosting Beauty Products to Beat the Winter Blues ...
+# 9 Mood\-boosting Beauty Products to Beat the Winter Blues
 
 You might not know it, but you probably have some mood-boosting beauty products in your purse, makeup bag or bathroom counter. That’s because mood-boosting beauty products can come in all sorts of shapes, sizes, colors and brands. It doesn’t have to be some magical formula that’s laced with happy serum; it’s any beauty product that makes you happy when you apply it or brings a smile to your face when you wear it. Since this time of year is colder and the days are shorter, I thought it was the perfect time to introduce to you some of the freakishly great mood-boosting beauty products you can find under $11 today.
 
@@ -68,18 +68,18 @@ Are you ready to give your mood a big boost with the help of some budget-friendl
 
 ## Related Posts
 
-- [9 Sugar Inspired Beauty Products That You Can Enjo...](https://beauty.allwomenstalk.com/sugar-inspired-beauty-products-that-you-can-enjoy-calorie-free/)
+- [7 Must-have Multi-tasking Beauty Products for the Busy Holiday Season](https://makeup.allwomenstalk.com/must-have-multi-tasking-beauty-products-for-the-busy-holiday-season/)
+- [7 Beauty Products for Lazy Girls Looking for Shortcuts](https://beauty.allwomenstalk.com/beauty-products-for-lazy-girls-looking-for-shortcuts/)
+- [9 Cult Beauty Buys under $10 You've Got to Try out](https://beauty.allwomenstalk.com/cult-beauty-buys-under-10-youve-got-to-try-out/)
 - [smashbox my digits](https://makeup.allwomenstalk.com/holiday-beauty-collections-that-are-to-die-for/)
-- [7 Best Eye Shadow Colors for 2014 ...](https://makeup.allwomenstalk.com/best-eye-shadow-colors-for/)
-- [7 of My Favorite Youtube Beauty Gurus ...](https://beauty.allwomenstalk.com/of-my-favorite-youtube-beauty-gurus/)
-- [7 Best Drugstore Beauty Products to Try ...](https://beauty.allwomenstalk.com/best-drugstore-beauty-products-to-try/)
+- [7 Best Drugstore Beauty Products to Try](https://beauty.allwomenstalk.com/best-drugstore-beauty-products-to-try/)
+- [11 Great Lush Products to Try This Winter](https://beauty.allwomenstalk.com/great-lush-products-to-try-this-winter/)
+- [7 Best Eye Shadow Colors for 2014](https://makeup.allwomenstalk.com/best-eye-shadow-colors-for/)
+- [9 Sugar Inspired Beauty Products That You Can Enjoy Calorie-free](https://beauty.allwomenstalk.com/sugar-inspired-beauty-products-that-you-can-enjoy-calorie-free/)
 - [toiletries items for home](https://travel.allwomenstalk.com/essential-toiletry-items-to-never-leave-home-without/)
-- [11 Great Lush Products to Try This Winter ...](https://beauty.allwomenstalk.com/great-lush-products-to-try-this-winter/)
-- [9 Cult Beauty Buys under $10 You've Got to Try out...](https://beauty.allwomenstalk.com/cult-beauty-buys-under-10-youve-got-to-try-out/)
-- [7 Beauty Products for Lazy Girls Looking for Short...](https://beauty.allwomenstalk.com/beauty-products-for-lazy-girls-looking-for-shortcuts/)
-- [7 Must-have Multi-tasking Beauty Products for the ...](https://makeup.allwomenstalk.com/must-have-multi-tasking-beauty-products-for-the-busy-holiday-season/)
-- [7 Amazing Skin Care Products You Simply Need for W...](https://skincare.allwomenstalk.com/amazing-skin-care-products-you-simply-need-for-winter/)
-- [8 Amazing Makeup Must-Haves for Winter You Simply ...](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
+- [7 of My Favorite Youtube Beauty Gurus](https://beauty.allwomenstalk.com/of-my-favorite-youtube-beauty-gurus/)
+- [7 Amazing Skin Care Products You Simply Need for Winter](https://skincare.allwomenstalk.com/amazing-skin-care-products-you-simply-need-for-winter/)
+- [8 Amazing Makeup Must-Haves for Winter You Simply Need to Try](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
 
 ## Site Information
 

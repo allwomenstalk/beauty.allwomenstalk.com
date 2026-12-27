@@ -1,12 +1,12 @@
 ---
-title: "15 Tattoo Quotes from Classic Literature for Your First Tattoo ..."
-description: "A Midsummer Night’s Dream; Fahrenheit 451; The Catcher in the Rye; The Tempest; Alice in Wonderland"
+title: "15 Tattoo Quotes from Classic Literature for Your First Tattoo"
+description: "I recently got my first tattoo, and I'm completely in love!"
 url: "https://beauty.allwomenstalk.com/tattoo-quotes-from-classic-literature-for-your-first-tattoo/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 15 Tattoo Quotes from Classic Literature for Your First Tattoo ...
+# 15 Tattoo Quotes from Classic Literature for Your First Tattoo
 
 I recently got my first tattoo, and I'm completely in love! I encourage everyone to get a tattoo, but before you sit down in front of the needle, it's important to find a quote that you love. These quotes from classic literature look great as tattoos! Plus, since they are small, they make great first tattoos to test out how you like it.
 
@@ -107,18 +107,18 @@ There you have it! Fifteen beautiful quotes that make an excellent choice for yo
 
 ## Related Posts
 
-- [positive dont worry quotes](https://inspiration.allwomenstalk.com/dont-worry-be-happy-best-quotes-in-the-world-thatll-help-you-stop-worrying/)
 - [things are getting worse please send chocolate](https://funny.allwomenstalk.com/the-truth-is-out-quotes-about-chocolate-we-can-all-relate-to/)
+- [i love shopping images](https://funny.allwomenstalk.com/love-shopping-these-funny-shopping-quotes-are-perfect-for-you/)
 - [dressing room quotes](https://inspiration.allwomenstalk.com/motivational-words-you-need-on-your-dressing-room-mirror/)
 - [stop body shaming quotes](https://inspiration.allwomenstalk.com/stop-body-shaming-quotes-about-loving-your-size/)
 - [jennifer lawrence quotes](https://celebs.allwomenstalk.com/inspirational-quotes-about-body-image-from-your-favorite-celebrities/)
-- [Carpe Vinum! These Quotes about Wine Will Make You...](https://funny.allwomenstalk.com/carpe-vinum-these-quotes-about-wine-will-make-you-laugh/)
-- [soulmates that can't be together quotes](https://love.allwomenstalk.com/the-sweetest-quotes-about-soulmates/)
-- [i love shopping images](https://funny.allwomenstalk.com/love-shopping-these-funny-shopping-quotes-are-perfect-for-you/)
 - [quotes on miracles](https://inspiration.allwomenstalk.com/comforting-quotes-about-miracles-to-help-you-become-a-more-positive-person/)
+- [positive dont worry quotes](https://inspiration.allwomenstalk.com/dont-worry-be-happy-best-quotes-in-the-world-thatll-help-you-stop-worrying/)
+- [soulmates that can't be together quotes](https://love.allwomenstalk.com/the-sweetest-quotes-about-soulmates/)
+- [Carpe Vinum! These Quotes about Wine Will Make You Laugh](https://funny.allwomenstalk.com/carpe-vinum-these-quotes-about-wine-will-make-you-laugh/)
 - [nutritional quotes](https://fitness.allwomenstalk.com/these-quotes-about-fitness-nutrition-will-keep-you-motivated/)
-- [9 Friendship Quotes ...](https://lifestyle.allwomenstalk.com/friendship-quotes/)
-- [8 Inspirational Sayings ...](https://allwomenstalk.com/8-inspirational-sayings/)
+- [9 Friendship Quotes](https://lifestyle.allwomenstalk.com/friendship-quotes/)
+- [8 Inspirational Sayings](https://allwomenstalk.com/8-inspirational-sayings/)
 
 ## Site Information
 

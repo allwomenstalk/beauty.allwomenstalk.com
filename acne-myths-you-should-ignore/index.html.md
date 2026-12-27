@@ -1,12 +1,12 @@
 ---
-title: "7 Acne Myths You Should Ignore ..."
-description: "It’s a Teenage Problem…; It’ll Heal Itself…; Washing More Will Cure Acne…; Acne is Caused by Dirt…; Make-up Makes It Worse…"
+title: "7 Acne Myths You Should Ignore"
+description: "How many acne myths do you believe?!"
 url: "https://beauty.allwomenstalk.com/acne-myths-you-should-ignore/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Acne Myths You Should Ignore ...
+# 7 Acne Myths You Should Ignore
 
 How many acne myths do you believe?! That sounds like a silly question, but at a recent skin show, I was utterly shocked by how many people really believed some crazy myths – and how many I’d been taken in by, too. Having acne is tough enough without all the misinformation, so here are the top seven acne myths, debunked.
 
@@ -42,18 +42,18 @@ If your skin is letting you down, make an effort to try a new treatment, or book
 
 ## Related Posts
 
-- [8 Incredible Skin Care Tips from Dermatologists .....](https://skincare.allwomenstalk.com/incredible-skin-care-tips-from-dermatologists/)
-- [10 Foods to Eat Daily for Great Skin ...](https://skincare.allwomenstalk.com/foods-to-eat-daily-for-great-skin/)
-- [7 Scary Ways Sugar Totally Ruins Your Skin ...](https://skincare.allwomenstalk.com/ways-sugar-ruins-your-skin/)
-- [17 Tremendous Tips on Improving Acne That You've G...](https://skincare.allwomenstalk.com/tremendous-tips-on-improving-acne-that-youve-got-to-try/)
-- [8 Helpful Hints of Shopping for Skin Care Products...](https://skincare.allwomenstalk.com/helpful-hints-of-shopping-for-skin-care-products/)
-- [8 Pointers on Getting PH Balanced Skin ...](https://skincare.allwomenstalk.com/pointers-on-getting-ph-balanced-skin/)
-- [7 Steps to Healthy Skin ...](https://beauty.allwomenstalk.com/steps-to-healthy-skin/)
-- [7 Helpful Hints on Building a Skin Care Routine .....](https://skincare.allwomenstalk.com/helpful-hints-on-building-a-skin-care-routine/)
-- [7 Terrific Travel Skin Care Tips You Should Follow...](https://skincare.allwomenstalk.com/terrific-travel-skin-care-tips-you-should-follow/)
-- [7 Ways Alcohol Can Affect Your Skin ...](https://health.allwomenstalk.com/ways-alcohol-can-affect-your-skin/)
-- [7 Acne Myths You Should Know ...](https://skincare.allwomenstalk.com/acne-myths-you-should-know/)
-- [12 Facts about Acne You Didn't Know ...](https://allwomenstalk.com/12-facts-about-acne-you-didnt-know/)
+- [7 Ways Alcohol Can Affect Your Skin](https://health.allwomenstalk.com/ways-alcohol-can-affect-your-skin/)
+- [7 Steps to Healthy Skin](https://beauty.allwomenstalk.com/steps-to-healthy-skin/)
+- [10 Foods to Eat Daily for Great Skin](https://skincare.allwomenstalk.com/foods-to-eat-daily-for-great-skin/)
+- [8 Helpful Hints of Shopping for Skin Care Products](https://skincare.allwomenstalk.com/helpful-hints-of-shopping-for-skin-care-products/)
+- [8 Incredible Skin Care Tips from Dermatologists](https://skincare.allwomenstalk.com/incredible-skin-care-tips-from-dermatologists/)
+- [8 Pointers on Getting PH Balanced Skin](https://skincare.allwomenstalk.com/pointers-on-getting-ph-balanced-skin/)
+- [7 Scary Ways Sugar Totally Ruins Your Skin](https://skincare.allwomenstalk.com/ways-sugar-ruins-your-skin/)
+- [17 Tremendous Tips on Improving Acne That You've Got to Try](https://skincare.allwomenstalk.com/tremendous-tips-on-improving-acne-that-youve-got-to-try/)
+- [7 Terrific Travel Skin Care Tips You Should Follow](https://skincare.allwomenstalk.com/terrific-travel-skin-care-tips-you-should-follow/)
+- [7 Helpful Hints on Building a Skin Care Routine](https://skincare.allwomenstalk.com/helpful-hints-on-building-a-skin-care-routine/)
+- [7 Acne Myths You Should Know](https://skincare.allwomenstalk.com/acne-myths-you-should-know/)
+- [12 Facts about Acne You Didn't Know](https://allwomenstalk.com/12-facts-about-acne-you-didnt-know/)
 
 ## Site Information
 

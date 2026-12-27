@@ -1,12 +1,12 @@
 ---
-title: "Why You Should Not Be Ashamed of Your Scars ..."
-description: "They Show You've Survived; They're Probably Not as Obvious as You Think; Nice People Won't Judge You; Scars Shouldn't Stop You from Wearing a Bikini"
+title: "Why You Should Not Be Ashamed of Your Scars"
+description: "If you've been left with scars from surgery or acne, you may feel very self-conscious about them and hate anyone seeing them."
 url: "https://beauty.allwomenstalk.com/why-you-should-not-be-ashamed-of-your-scars/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Why You Should Not Be Ashamed of Your Scars ...
+# Why You Should Not Be Ashamed of Your Scars
 
 If you've been left with scars from surgery or acne, you may feel very self-conscious about them and hate anyone seeing them. You might be too embarrassed to let anyone see your body, even your partner. But you shouldn't feel ashamed of your scars or think that they make you ugly. Here's why you should never feel ashamed of your scars …
 
@@ -42,18 +42,18 @@ So you mustn't be ashamed of your scars. It's a sign of healing and shows that y
 
 ## Related Posts
 
-- [free thinker examples](https://inspiration.allwomenstalk.com/are-you-a-free-thinker/)
-- [7 signs you're charming](https://inspiration.allwomenstalk.com/habits-of-genuinely-charming-people/)
-- [mary lou coffee flavors](https://lifestyle.allwomenstalk.com/what-your-coffee-says-about-you/)
-- [does popularity matter](https://teen.allwomenstalk.com/things-to-remember-if-youre-not-a-popular-kid/)
-- [anagepis meaning](https://lifestyle.allwomenstalk.com/emotions-we-feel-but-cant-explain/)
-- [put up a front for others](https://inspiration.allwomenstalk.com/masks-you-should-stop-putting-on-in-front-of-others/)
 - [never make a decision when you are angry](https://lifestyle.allwomenstalk.com/never-make-these-decisions-when-youre-angry/)
-- [exercise habits](https://fitness.allwomenstalk.com/habits-of-highly-effective-exercisers/)
+- [put up a front for others](https://inspiration.allwomenstalk.com/masks-you-should-stop-putting-on-in-front-of-others/)
+- [anagepis meaning](https://lifestyle.allwomenstalk.com/emotions-we-feel-but-cant-explain/)
+- [mary lou coffee flavors](https://lifestyle.allwomenstalk.com/what-your-coffee-says-about-you/)
+- [7 signs you're charming](https://inspiration.allwomenstalk.com/habits-of-genuinely-charming-people/)
+- [free thinker examples](https://inspiration.allwomenstalk.com/are-you-a-free-thinker/)
 - [why you should talk to strangers](https://lifestyle.allwomenstalk.com/heres-why-talking-to-strangers-can-actually-be-good-for-you/)
+- [does popularity matter](https://teen.allwomenstalk.com/things-to-remember-if-youre-not-a-popular-kid/)
 - [types of vices and virtues](https://lifestyle.allwomenstalk.com/the-deadly-vices-and-how-to-overcome-them-with-7-virtues/)
-- [Jessica Faces Her Fears...and so Should You ...](https://allwomenstalk.com/jessica-faces-her-fearsand-so-should-you/)
-- [Why You Should Embrace Your Imperfections ...](https://beauty.allwomenstalk.com/reasons-to-love-your-imperfections/)
+- [exercise habits](https://fitness.allwomenstalk.com/habits-of-highly-effective-exercisers/)
+- [Jessica Faces Her Fears...and so Should You](https://allwomenstalk.com/jessica-faces-her-fearsand-so-should-you/)
+- [Why You Should Embrace Your Imperfections](https://beauty.allwomenstalk.com/reasons-to-love-your-imperfections/)
 
 ## Site Information
 

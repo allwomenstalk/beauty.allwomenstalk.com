@@ -1,9 +1,9 @@
 ---
 title: "Penhaligon’s Portraits Collection - A Fragrant Aristocratic Drama Where British Heritage Meets Bold Character Perfumes"
-description: "The Tragedy of Lord George - The Gentleman with a Past; Changing Constance - The Woman Who Refuses Convention; Fortuitous Finley - The Charming Disruptor"
+description: "There are fragrance houses, and then there is Penhaligon’s - a name that does not simply perfume the skin, but scripts a narrative upon it."
 url: "https://beauty.allwomenstalk.com/penhaligons-portraits-collection-a-fragrant-aristocratic-drama-where-british-heritage-meets-bold-character-perfumes/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-04-30"
 ---
 
 # Penhaligon’s Portraits Collection \- A Fragrant Aristocratic Drama Where British Heritage Meets Bold Character Perfumes

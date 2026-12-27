@@ -1,9 +1,9 @@
 ---
 title: "Would You Ever Get a Mystery Tattoo?"
-description: "According to BuzzFeed , a tattoo artist named Scott Campbell recently gave 25 different people free tattoos--but they had no idea what they would be getting…"
+description: "According to BuzzFeed , a tattoo artist named Scott Campbell recently gave 25 different people free tattoos--but they had no idea what they would be…"
 url: "https://beauty.allwomenstalk.com/would-you-ever-get-a-mystery-tattoo/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
 # Would You Ever Get a Mystery Tattoo?
@@ -34,13 +34,13 @@ Most people prefer for their tattoos to be planned out, so that it holds special
 
 - [time in jeddah](https://love.allwomenstalk.com/what-do-his-touches-mean/)
 - [tinder blank profile picture](https://celebs.allwomenstalk.com/what-if-your-favorite-fictional-characters-had-tinder/)
-- [what is an optimist](https://funny.allwomenstalk.com/are-you-an-optimist-or-a-pessimist/)
 - [what kind of lover are you quiz](https://love.allwomenstalk.com/what-kind-of-lover-are-you/)
 - [what to do when your crush doesn't like you back](https://love.allwomenstalk.com/is-this-why-your-crush-doesnt-like-you-back/)
 - [where do you put deodorant](https://beauty.allwomenstalk.com/where-should-you-actually-be-applying-deodorant/)
-- [is it better to sleep with clothes on](https://health.allwomenstalk.com/ever-wondered-if-it-is-better-to-sleep-naked/)
 - [what your favorite christmas movie says about you](https://movies.allwomenstalk.com/what-does-your-favorite-christmas-movie-say-about-you/)
 - [the first year of marriage](https://love.allwomenstalk.com/what-will-your-first-year-of-marriage-really-be-like/)
+- [is it better to sleep with clothes on](https://health.allwomenstalk.com/ever-wondered-if-it-is-better-to-sleep-naked/)
+- [what is an optimist](https://funny.allwomenstalk.com/are-you-an-optimist-or-a-pessimist/)
 - [paris color stylo smoky eye shadow pearly pink](https://hair.allwomenstalk.com/are-you-really-ready-for-rainbow-hair/)
 - [Would You Trust a Mirror for Fashion Advice?](https://allwomenstalk.com/would-you-trust-a-mirror-for-fashion-advice/)
 - [See Anything You like?](https://allwomenstalk.com/see-anything-you-like/)

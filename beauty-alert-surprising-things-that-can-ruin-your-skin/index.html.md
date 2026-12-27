@@ -1,9 +1,9 @@
 ---
 title: "Did You Know That These Can Ruin Your Skin?"
-description: "Watch out for Windows; On Your Guard for Glasses; Careful of Your Cellphone; Pillowcases; Sugar Overdose"
+description: "We all know that you shouldn't smoke if you want healthy-looking skin, and that you should protect your skin from the sun."
 url: "https://beauty.allwomenstalk.com/beauty-alert-surprising-things-that-can-ruin-your-skin/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
 # Did You Know That These Can Ruin Your Skin?
@@ -42,18 +42,18 @@ So if you're suffering from breakouts, dry skin, or another skin problem, look a
 
 ## Related Posts
 
-- [7 Ways to Drastically Improve Your Skin ...](https://skincare.allwomenstalk.com/ways-to-drastically-improve-your-skin-from-the-inside-out/)
-- [7 Skincare Musts if You Want to Have Amazing Skin ...](https://skincare.allwomenstalk.com/skincare-musts-if-you-want-to-have-amazing-skin-this-summer/)
-- [The Absolute Top 10 Ways to Give Your Skin a Healt...](https://skincare.allwomenstalk.com/the-absolute-top-ways-to-make-sure-your-skin-has-a-healthy-glow/)
-- [Skip the Sun - How to Get a Fabulous Fake Tan ...](https://beauty.allwomenstalk.com/skip-the-sun-how-to-get-a-fabulous-fake-tan/)
-- [Let's Go Low-Tech with These Natural Ways to Care ...](https://skincare.allwomenstalk.com/lets-go-low-tech-with-these-natural-ways-to-care-for-your-skin/)
-- [Did You Know Your Makeup Could Be Harming Your Ski...](https://makeup.allwomenstalk.com/did-you-know-your-makeup-could-be-harming-your-skin-instead-of-helping-it/)
-- [Get Golden Skin without Tanning Beds ...](https://skincare.allwomenstalk.com/get-golden-skin-without-harming-your-health-safer-alternatives-to-tanning-beds/)
-- [Don't Let Zits Zap Your Confidence: How to Hold Yo...](https://skincare.allwomenstalk.com/dont-let-zits-zap-your-confidence-how-to-hold-your-head-up-while-fighting-acne/)
-- [Burn, Baby, Burn – What You're Doing Wrong with Su...](https://skincare.allwomenstalk.com/burn-baby-burn-what-youre-doing-wrong-with-sunscreen-that-could-ruin-your-skin/)
-- [Dust Away Your Dead Skin – 9 Different Remedies fo...](https://hair.allwomenstalk.com/dust-away-your-dead-skin-different-remedies-for-dandruff/)
-- [8 Things That Are Good for Your Skin ...](https://skincare.allwomenstalk.com/things-that-are-good-for-your-skin/)
-- [7 Bad Habits That Affect Your Skin ...](https://allwomenstalk.com/7-bad-habits-that-affect-your-skin/)
+- [Don't Let Zits Zap Your Confidence: How to Hold Your Head up While Fighting Acne](https://skincare.allwomenstalk.com/dont-let-zits-zap-your-confidence-how-to-hold-your-head-up-while-fighting-acne/)
+- [Get Golden Skin without Tanning Beds](https://skincare.allwomenstalk.com/get-golden-skin-without-harming-your-health-safer-alternatives-to-tanning-beds/)
+- [7 Ways to Drastically Improve Your Skin](https://skincare.allwomenstalk.com/ways-to-drastically-improve-your-skin-from-the-inside-out/)
+- [The Absolute Top 10 Ways to Give Your Skin a Healthy Glow](https://skincare.allwomenstalk.com/the-absolute-top-ways-to-make-sure-your-skin-has-a-healthy-glow/)
+- [Dust Away Your Dead Skin – 9 Different Remedies for Dandruff](https://hair.allwomenstalk.com/dust-away-your-dead-skin-different-remedies-for-dandruff/)
+- [Did You Know Your Makeup Could Be Harming Your Skin Instead of Helping It?](https://makeup.allwomenstalk.com/did-you-know-your-makeup-could-be-harming-your-skin-instead-of-helping-it/)
+- [Skip the Sun - How to Get a Fabulous Fake Tan](https://beauty.allwomenstalk.com/skip-the-sun-how-to-get-a-fabulous-fake-tan/)
+- [7 Skincare Musts if You Want to Have Amazing Skin This Summer](https://skincare.allwomenstalk.com/skincare-musts-if-you-want-to-have-amazing-skin-this-summer/)
+- [Burn, Baby, Burn – What You're Doing Wrong with Sunscreen That Could Ruin Your Skin](https://skincare.allwomenstalk.com/burn-baby-burn-what-youre-doing-wrong-with-sunscreen-that-could-ruin-your-skin/)
+- [Let's Go Low-Tech with These Natural Ways to Care for Your Skin](https://skincare.allwomenstalk.com/lets-go-low-tech-with-these-natural-ways-to-care-for-your-skin/)
+- [8 Things That Are Good for Your Skin](https://skincare.allwomenstalk.com/things-that-are-good-for-your-skin/)
+- [7 Bad Habits That Affect Your Skin](https://allwomenstalk.com/7-bad-habits-that-affect-your-skin/)
 
 ## Site Information
 

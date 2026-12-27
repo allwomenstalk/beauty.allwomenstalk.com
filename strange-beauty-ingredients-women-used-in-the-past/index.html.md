@@ -1,12 +1,12 @@
 ---
-title: "7 Seriously Weird Beauty Ingredients Women Used in the past ..."
-description: "Lead; Arsenic; Animal Fat; False Teeth; Blood"
+title: "7 Seriously Weird Beauty Ingredients Women Used in the past"
+description: "There were certainly some strange beauty ingredients used in the past!"
 url: "https://beauty.allwomenstalk.com/strange-beauty-ingredients-women-used-in-the-past/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Seriously Weird Beauty Ingredients Women Used in the past ...
+# 7 Seriously Weird Beauty Ingredients Women Used in the past
 
 There were certainly some strange beauty ingredients used in the past! Cosmetics have been used since ancient times, but people had to make use of a limited range of ingredients. And some of the things they used were pretty odd by modern standards! But it's amazing how creative ancient and medieval people were in creating cosmetics - although we now know that some of their ingredients were actually a health hazard. Here are some strange beauty ingredients that were once used to make up cosmetics …
 
@@ -42,18 +42,18 @@ During the war years, cosmetics were scarce, so women had to be resourceful. Our
 
 ## Related Posts
 
-- [model with thick eyebrows cara](https://beauty.allwomenstalk.com/timeless-beauty-looks-thatll-always-be-in-style/)
 - [superstar make up](https://beauty.allwomenstalk.com/top-beauty-tips-to-make-you-look-like-a-superstar/)
-- [women with beautiful hair](https://beauty.allwomenstalk.com/beauty-tips-for-women-with-dark-hair/)
-- [skincare infographics](https://beauty.allwomenstalk.com/helpful-beauty-infographics-to-pore-over/)
 - [marilyn monroe makeup quotes](https://beauty.allwomenstalk.com/inspiring-bits-of-beauty-advice-from-marilyn-monroe/)
+- [model with thick eyebrows cara](https://beauty.allwomenstalk.com/timeless-beauty-looks-thatll-always-be-in-style/)
 - [eco friendly beauty tips](https://beauty.allwomenstalk.com/amazing-eco-friendly-beauty-tips/)
+- [splendid beauty salon](https://beauty.allwomenstalk.com/splendid-beauty-tips-for-redheads/)
+- [skincare infographics](https://beauty.allwomenstalk.com/helpful-beauty-infographics-to-pore-over/)
+- [uses of wax](https://beauty.allwomenstalk.com/uses-for-wax-in-the-beauty-industry/)
+- [women with beautiful hair](https://beauty.allwomenstalk.com/beauty-tips-for-women-with-dark-hair/)
 - [aerosmith fashion](https://beauty.allwomenstalk.com/beauty-secrets-from-aerosmiths-steven-tyler/)
 - [melissa mccarthy ginger](https://beauty.allwomenstalk.com/beauty-lessons-we-can-learn-from-melissa-mccarthy/)
-- [uses of wax](https://beauty.allwomenstalk.com/uses-for-wax-in-the-beauty-industry/)
-- [splendid beauty salon](https://beauty.allwomenstalk.com/splendid-beauty-tips-for-redheads/)
-- [7 Cult-Classic Beauty Products ...](https://allwomenstalk.com/7-cult-classic-beauty-products/)
-- [7 Weird and Wonderful Beauty Treatments ...](https://allwomenstalk.com/7-weird-and-wonderful-beauty-treatments/)
+- [7 Cult-Classic Beauty Products](https://allwomenstalk.com/7-cult-classic-beauty-products/)
+- [7 Weird and Wonderful Beauty Treatments](https://allwomenstalk.com/7-weird-and-wonderful-beauty-treatments/)
 
 ## Site Information
 

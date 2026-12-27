@@ -1,12 +1,12 @@
 ---
-title: "7 Great Beauty Trends for Fall 2012 ..."
-description: "Burgundy Lips; Statement Eye Makeup; Full Fringe; Fresh & Clean; Earthy Colors"
+title: "7 Great Beauty Trends for Fall 2012"
+description: "Beauty trends fall 2012 are great, new and interesting and are what I look forward this season!"
 url: "https://beauty.allwomenstalk.com/great-beauty-trends-for-fall/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Great Beauty Trends for Fall 2012 ...
+# 7 Great Beauty Trends for Fall 2012
 
 Beauty trends fall 2012 are great, new and interesting and are what I look forward this season! Not so much because I like and want to try all of them, but more because I really love changes and think this season’s fall makeup and hair are exactly what we need in order to find our way out of the rut. But, wait? Let’s take it from the top, shall we? Check out the list below and find the best fall 2012 beauty trend for yourself!
 
@@ -54,22 +54,20 @@ Next on my list of beauty trends for fall 2012 is going to be great for is somet
 
 Fall and winter are alive with new, fab beauty trends. Are there any other fall 2012 beauty trends worth mentioning? If yes, which of them are THE beauty trends fall 2012 is cool and different about? Do tell!
 
-Top Image Source:[blogspot.in](http://iliveforit.blogspot.com/2010/06/model-girl-crush-frida-gustavsson.html)
-
 ## Related Posts
 
-- [7 Best Hair Trends in This Fall ...](https://hair.allwomenstalk.com/best-hair-trends-in-this-fall/)
-- [7 2013 Decorating Trends You Should Look out for ....](https://diy.allwomenstalk.com/decorating-trends-you-should-look-out-for/)
-- [7 Spring Beauty Trends to Get Excited for ...](https://beauty.allwomenstalk.com/spring-beauty-trends-to-get-excited-for/)
-- [9 Trends to Look out for in 2013 ...](https://fashion.allwomenstalk.com/trends-to-look-out-for-in/)
-- [20 Style Tips for Winter 2013 ...](https://fashion.allwomenstalk.com/style-tips-for-winter/)
-- [7 New-Season Trends for 2013 ...](https://fashion.allwomenstalk.com/new-season-trends-for/)
-- [8 Sex and Dating Trends That Will Rock 2013 ...](https://love.allwomenstalk.com/sex-and-dating-trends-that-will-rock/)
-- [10 Fashion Dos and Don'ts for 2013 ...](https://fashion.allwomenstalk.com/fashion-dos-and-donts-for/)
-- [7 Trendy Colors for 2013 ...](https://fashion.allwomenstalk.com/trendy-colors-for/)
-- [7 Ways to Change Your Look in 2013 ...](https://fashion.allwomenstalk.com/ways-to-change-your-look-in/)
-- [8 Hair Trends for the Fall 2011 ...](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
-- [7 Fall Beauty Updates ...](https://allwomenstalk.com/7-fall-beauty-updates/)
+- [20 Style Tips for Winter 2013](https://fashion.allwomenstalk.com/style-tips-for-winter/)
+- [9 Trends to Look out for in 2013](https://fashion.allwomenstalk.com/trends-to-look-out-for-in/)
+- [7 Best Hair Trends in This Fall](https://hair.allwomenstalk.com/best-hair-trends-in-this-fall/)
+- [8 Sex and Dating Trends That Will Rock 2013](https://love.allwomenstalk.com/sex-and-dating-trends-that-will-rock/)
+- [7 New-Season Trends for 2013](https://fashion.allwomenstalk.com/new-season-trends-for/)
+- [10 Fashion Dos and Don'ts for 2013](https://fashion.allwomenstalk.com/fashion-dos-and-donts-for/)
+- [7 2013 Decorating Trends You Should Look out for](https://diy.allwomenstalk.com/decorating-trends-you-should-look-out-for/)
+- [7 Spring Beauty Trends to Get Excited for](https://beauty.allwomenstalk.com/spring-beauty-trends-to-get-excited-for/)
+- [7 Trendy Colors for 2013](https://fashion.allwomenstalk.com/trendy-colors-for/)
+- [7 Ways to Change Your Look in 2013](https://fashion.allwomenstalk.com/ways-to-change-your-look-in/)
+- [8 Hair Trends for the Fall 2011](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
+- [7 Fall Beauty Updates](https://allwomenstalk.com/7-fall-beauty-updates/)
 
 ## Site Information
 

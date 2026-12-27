@@ -1,12 +1,12 @@
 ---
-title: "Why You Should Embrace Your Imperfections ..."
-description: "Unique; Part of Your History; Character; Perfection is Unachievable; Appeal to Others"
+title: "Why You Should Embrace Your Imperfections"
+description: "There are many reasons to love your imperfections, instead of criticising yourself for not being perfect."
 url: "https://beauty.allwomenstalk.com/reasons-to-love-your-imperfections/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Why You Should Embrace Your Imperfections ...
+# Why You Should Embrace Your Imperfections
 
 There are many reasons to love your imperfections, instead of criticising yourself for not being perfect. We often complain about the things we see as being wrong with our appearance. But the only thing that's wrong is being so hard on ourselves. Nobody's perfect and it's unrealistic and unhealthy to aspire to perfection. Here are some reasons to love your imperfections and even celebrate them …
 
@@ -42,18 +42,18 @@ So love your imperfections - you wouldn't be who you are without them. They make
 
 ## Related Posts
 
-- [7 Tips for Looking as Good as You Feel ...](https://beauty.allwomenstalk.com/tips-for-looking-as-good-as-you-feel/)
-- [7 Ways to Get Ready in a Rush, but Still Look Grea...](https://fashion.allwomenstalk.com/ways-to-get-ready-in-a-rush-but-still-look-great/)
-- [while analyzing sonia's features, you noticed that...](https://inspiration.allwomenstalk.com/tips-for-being-more-beautiful-on-the-inside/)
-- [7 Ways to Look Absolutely Fabulous 🤗 on New Year'...](https://beauty.allwomenstalk.com/ways-to-look-fabulous-on-new-years-eve/)
-- [These Nonphysical Things Can Make You Seem More At...](https://beauty.allwomenstalk.com/these-nonphysical-things-can-make-you-seem-more-attractive/)
-- [Give Yourself a Fresh New Look without Splurging ....](https://fashion.allwomenstalk.com/ways-to-give-yourself-a-fresh-new-look-without-splurging/)
-- [9 Ways to Achieve That Festive Glow ...](https://health.allwomenstalk.com/ways-to-achieve-that-festive-glow/)
+- [while analyzing sonia's features, you noticed that she has a double chin. how can you use makeup to reduce the appearance of her double chin?](https://inspiration.allwomenstalk.com/tips-for-being-more-beautiful-on-the-inside/)
+- [Give Yourself a Fresh New Look without Splurging](https://fashion.allwomenstalk.com/ways-to-give-yourself-a-fresh-new-look-without-splurging/)
+- [These Nonphysical Things Can Make You Seem More Attractive](https://beauty.allwomenstalk.com/these-nonphysical-things-can-make-you-seem-more-attractive/)
+- [7 Ways to Get Ready in a Rush, but Still Look Great](https://fashion.allwomenstalk.com/ways-to-get-ready-in-a-rush-but-still-look-great/)
+- [9 Ways to Achieve That Festive Glow](https://health.allwomenstalk.com/ways-to-achieve-that-festive-glow/)
+- [7 Ways to Look Absolutely Fabulous 🤗 on New Year's Eve](https://beauty.allwomenstalk.com/ways-to-look-fabulous-on-new-years-eve/)
+- [7 Tips for Looking as Good as You Feel](https://beauty.allwomenstalk.com/tips-for-looking-as-good-as-you-feel/)
+- [7 Ways to Subtly Encourage Your Mom to Rejuvenate Her Image](https://parenting.allwomenstalk.com/ways-to-subtly-encourage-your-mom-to-rejuvenate-her-image/)
+- [7 Ways to Act Confident when You Hate Your Looks](https://beauty.allwomenstalk.com/ways-to-act-confident-when-you-hate-your-looks/)
 - [how to look good without makeup](https://skincare.allwomenstalk.com/yes-you-can-look-good-without-makeup-heres-how/)
-- [7 Ways to Subtly Encourage Your Mom to Rejuvenate ...](https://parenting.allwomenstalk.com/ways-to-subtly-encourage-your-mom-to-rejuvenate-her-image/)
-- [7 Ways to Act Confident when You Hate Your Looks ....](https://beauty.allwomenstalk.com/ways-to-act-confident-when-you-hate-your-looks/)
-- [7 Reasons to Feel Good about Yourself ...](https://health.allwomenstalk.com/reasons-to-feel-good-about-yourself/)
-- [7 Reasons You Should Embrace Who You Are and Smile...](https://inspiration.allwomenstalk.com/reasons-you-should-embrace-who-you-are-and-smile/)
+- [7 Reasons to Feel Good about Yourself](https://health.allwomenstalk.com/reasons-to-feel-good-about-yourself/)
+- [7 Reasons You Should Embrace Who You Are and Smile](https://inspiration.allwomenstalk.com/reasons-you-should-embrace-who-you-are-and-smile/)
 
 ## Site Information
 

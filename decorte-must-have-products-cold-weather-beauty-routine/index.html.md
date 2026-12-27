@@ -1,12 +1,12 @@
 ---
-title: "7 DECORTÉ Must-Have Products to Transform Your Cold Weather Beauty Routine …"
+title: "7 DECORTÉ Must-Have Products to Transform Your Cold Weather Beauty Routine"
 description: "Seven DECORTÉ essentials for winter: four Liposome skincare treatments for hydration, plus an eye shadow, setting mist and lipstick that finish the look."
 url: "https://beauty.allwomenstalk.com/decorte-must-have-products-cold-weather-beauty-routine/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-11-23"
 ---
 
-# 7 DECORTÉ Must\-Have Products to Transform Your Cold Weather Beauty Routine …
+# 7 DECORTÉ Must\-Have Products to Transform Your Cold Weather Beauty Routine
 
 **There is a particular moment in the beauty calendar** when one’s complexion begins to register a formal objection to the weather. The air turns crisp, indoor heating becomes an unfortunate necessity, and the skin that looked perfectly content in November suddenly seems determined to remind us that **winter is coming**. Foundation settles where it once glided, lips develop opinions of their own, and the delicate area around the eyes appears to have taken on the responsibilities of an additional decade. **Even the most devoted beauty enthusiast may find herself reconsidering her entire morning routine.**
 

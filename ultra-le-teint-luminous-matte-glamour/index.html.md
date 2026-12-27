@@ -1,9 +1,9 @@
 ---
 title: "Redefining Matte: The ULTRA LE TEINT Allure"
-description: "ULTRA LE TEINT: Matte, But Make It Radiant; The Power of Effortless Sophistication; Why Luminous Matte Is the Look of Now; The Details That Make a Difference"
+description: "There’s something so fascinating about the perfect complexion—when your skin glows with a subtle radiance, matte but never flat, luminous yet never oily."
 url: "https://beauty.allwomenstalk.com/ultra-le-teint-luminous-matte-glamour/"
 category: "beauty.allwomenstalk.com"
-last_updated: "2026-12-21"
+last_updated: "2025-09-20"
 ---
 
 # Redefining Matte: The ULTRA LE TEINT Allure

@@ -1,12 +1,12 @@
 ---
-title: "23 Gorge Spirit Animal Tattoos to Help You Unleash Your Inner Wild ..."
-description: "The Owl; Take Flight; Lion's Mane; Dreamcatcher; Another Bird"
+title: "23 Gorge Spirit Animal Tattoos to Help You Unleash Your Inner Wild"
+description: "Illustrator and tattoo artist Cheyenne may live in France, but her gorgeous geometric designs are obviously inspired by Native American art, each work an…"
 url: "https://beauty.allwomenstalk.com/find-your-inner-wild-with-these-gorgeous-spirit-animal-tattoos/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2021-02-02"
 ---
 
-# 23 Gorge Spirit Animal Tattoos to Help You Unleash Your Inner Wild ...
+# 23 Gorge Spirit Animal Tattoos to Help You Unleash Your Inner Wild
 
 Illustrator and tattoo artist Cheyenne may live in France, but her gorgeous geometric designs are obviously inspired by Native American art, each work an appreciation, an homage. Would it be silly to travel to France, just for a tattoo? I don't think so...
 
@@ -112,18 +112,18 @@ To see more of her work, follow Cheyenne on Instagram at @cheyenneillus.
 
 ## Related Posts
 
-- [kitty collector rare cats](https://apps.allwomenstalk.com/how-to-get-the-rarest-kitties-in-neko-atsume/)
-- [cool pet to have](https://lifestyle.allwomenstalk.com/reasons-to-have-a-lizard-as-a-pet/)
-- [what is the most misunderstood animal](https://lifestyle.allwomenstalk.com/animals-that-are-underrated/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/our-world-endangered-animals/)
-- [minimalist tabby cat tattoo](https://beauty.allwomenstalk.com/anyone-with-a-cat-will-love-these-cat-tattoos/)
 - [cutest cat you've ever seen](https://lifestyle.allwomenstalk.com/the-cutest-cat-youll-ever-see/)
+- [minimalist tabby cat tattoo](https://beauty.allwomenstalk.com/anyone-with-a-cat-will-love-these-cat-tattoos/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/our-world-endangered-animals/)
+- [kitty collector rare cats](https://apps.allwomenstalk.com/how-to-get-the-rarest-kitties-in-neko-atsume/)
 - [what does your pet say about you](https://lifestyle.allwomenstalk.com/what-does-your-type-of-pet-say-about-you/)
 - [subtle harry potter names](https://lifestyle.allwomenstalk.com/harry-potter-inspired-names-for-your-pet/)
 - [what are cats afraid of](https://lifestyle.allwomenstalk.com/ways-your-cat-shows-you-love/)
 - [advice for dog owners](https://lifestyle.allwomenstalk.com/essential-tips-every-dog-owner-should-know/)
-- [41 Inspiring and Mostly Black and White Tattoos to...](https://inspiration.allwomenstalk.com/inspiring-and-mostly-black-and-white-tattoos-to-inspire-your-next-ink-session/)
-- [45 Incredible Watercolor Tattoos ...](https://beauty.allwomenstalk.com/incredible-watercolor-tattoos/)
+- [cool pet to have](https://lifestyle.allwomenstalk.com/reasons-to-have-a-lizard-as-a-pet/)
+- [what is the most misunderstood animal](https://lifestyle.allwomenstalk.com/animals-that-are-underrated/)
+- [41 Inspiring and Mostly Black and White Tattoos to Inspire Your Next Ink Session](https://inspiration.allwomenstalk.com/inspiring-and-mostly-black-and-white-tattoos-to-inspire-your-next-ink-session/)
+- [45 Incredible Watercolor Tattoos](https://beauty.allwomenstalk.com/incredible-watercolor-tattoos/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Hot New Ways to Make Your Lashes Look Pretty ..."
-description: "Intentionally Clumpy Mascara; Bright Lashes; Mascara Only on the Outer Edges; Drawn on Lashes; Feather Lashes"
+title: "Hot New Ways to Make Your Lashes Look Pretty"
+description: "If you're bored of applying your mascara in the same old way every single day, Glamour has some new ideas for you."
 url: "https://beauty.allwomenstalk.com/hot-new-ways-to-make-your-lashes-look-pretty/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Hot New Ways to Make Your Lashes Look Pretty ...
+# Hot New Ways to Make Your Lashes Look Pretty
 
 If you're bored of applying your mascara in the same old way every single day, [Glamour](https://www.glamour.com/story/lash-art-spring-2016-fashion-week) has some new ideas for you. All of them are taken from recent fashion shows that were meant to show off Spring 2016 style. That means all of these hot new ways to do your lashes will become trendy soon:
 
@@ -44,18 +44,18 @@ Will you try any of these styles, or do you think they look ridiculous?
 
 ## Related Posts
 
-- [21 Eye Shadows You Need for the Fall Season ...](https://beauty.allwomenstalk.com/eye-shadows-you-need-for-the-fall-season/)
-- [where to put concealer for beginners](https://makeup.allwomenstalk.com/concealer-for-beginners/)
-- [Everything There is Know about under Eye Masks ...](https://skincare.allwomenstalk.com/everything-there-is-know-about-under-eye-masks/)
-- [5-Minute Makeup Routine for Girls with Glasses ...](https://love.allwomenstalk.com/5-minute-makeup-routine-for-girls-with-glasses/)
-- [Makeup Tips for Women Who Wear Contacts ...](https://makeup.allwomenstalk.com/makeup-tips-for-women-who-wear-contacts/)
-- [riche stylo eye shadow violet amour](https://makeup.allwomenstalk.com/how-to-deal-with-the-most-common-makeup-malfunctions/)
-- [How to Fake Freckles for an Adorable New Look ...](https://skincare.allwomenstalk.com/how-to-fake-freckles-for-an-adorable-new-look/)
-- [Make It Your Mission to Learn These Makeup Tricks ...](https://makeup.allwomenstalk.com/make-it-your-mission-to-learn-these-makeup-tricks-in/)
-- [How to Use Gel Liner for Flawless Eyes ...](https://makeup.allwomenstalk.com/how-to-use-gel-liner-for-flawless-eyes/)
+- [5-Minute Makeup Routine for Girls with Glasses](https://love.allwomenstalk.com/5-minute-makeup-routine-for-girls-with-glasses/)
+- [How to Use Gel Liner for Flawless Eyes](https://makeup.allwomenstalk.com/how-to-use-gel-liner-for-flawless-eyes/)
 - [riche le stylo smoky eye smoldering](https://makeup.allwomenstalk.com/makeup-tips-for-pale-ladies/)
-- [7 Tips for Long, Lush Lashes ...](https://allwomenstalk.com/7-tips-for-long-lush-lashes/)
-- [7 Tips for Longer Lashes ...](https://allwomenstalk.com/7-tips-for-longer-lashes/)
+- [21 Eye Shadows You Need for the Fall Season](https://beauty.allwomenstalk.com/eye-shadows-you-need-for-the-fall-season/)
+- [where to put concealer for beginners](https://makeup.allwomenstalk.com/concealer-for-beginners/)
+- [How to Fake Freckles for an Adorable New Look](https://skincare.allwomenstalk.com/how-to-fake-freckles-for-an-adorable-new-look/)
+- [Makeup Tips for Women Who Wear Contacts](https://makeup.allwomenstalk.com/makeup-tips-for-women-who-wear-contacts/)
+- [riche stylo eye shadow violet amour](https://makeup.allwomenstalk.com/how-to-deal-with-the-most-common-makeup-malfunctions/)
+- [Everything There is Know about under Eye Masks](https://skincare.allwomenstalk.com/everything-there-is-know-about-under-eye-masks/)
+- [Make It Your Mission to Learn These Makeup Tricks in 2016](https://makeup.allwomenstalk.com/make-it-your-mission-to-learn-these-makeup-tricks-in/)
+- [7 Tips for Long, Lush Lashes](https://allwomenstalk.com/7-tips-for-long-lush-lashes/)
+- [7 Tips for Longer Lashes](https://allwomenstalk.com/7-tips-for-longer-lashes/)
 
 ## Site Information
 

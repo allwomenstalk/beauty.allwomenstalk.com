@@ -1,9 +1,9 @@
 ---
 title: "Sulwhasoo UV Wise On-the-Go Sun Cushion Is Set to Redefine Summer Skincare"
-description: "A New Era of Sun Protection; Where Skincare Meets Sun Care; The Power of Hybrid Protection; Designed for Life on the Move; A Refreshing Sensory Experience"
+description: "As the days grow longer and weekends begin to fill with beach escapes, city strolls, rooftop gatherings, and long-haul flights, one beauty essential…"
 url: "https://beauty.allwomenstalk.com/sulwhasoo-uv-wise-sun-cushion/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-06-11"
 ---
 
 # Sulwhasoo UV Wise On\-the\-Go Sun Cushion Is Set to Redefine Summer Skincare

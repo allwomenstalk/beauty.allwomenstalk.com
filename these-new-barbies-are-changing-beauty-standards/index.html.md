@@ -1,12 +1,12 @@
 ---
-title: "These New Barbies Are Changing Beauty Standards ..."
-description: "Have you seen the new line of Barbies that are being released? According to Mental Floss, they come in curvy, petite, and tall! That means Barbie is no longer…"
+title: "These New Barbies Are Changing Beauty Standards"
+description: "Have you seen the new line of Barbies that are being released? According to Mental Floss, they come in curvy, petite, and tall!"
 url: "https://beauty.allwomenstalk.com/these-new-barbies-are-changing-beauty-standards/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# These New Barbies Are Changing Beauty Standards ...
+# These New Barbies Are Changing Beauty Standards
 
 Have you seen the new line of Barbies that are being released? According to [Mental Floss,](https://www.mentalfloss.com/article/74592/mattels-new-barbie-comes-variety-skin-tones-and-body-types) they come in curvy, petite, and tall! That means Barbie is no longer a stick-thin girl with unobtainable proportions.
 
@@ -22,18 +22,18 @@ Do you think that this is a great idea?
 
 ## Related Posts
 
-- [usa pen pals](https://lifestyle.allwomenstalk.com/pen-pal-sites-to-connect-with-fabulous-women-all-over-the-world/)
-- [unicorn hairstyle for girl](https://hair.allwomenstalk.com/beautiful-photographs-of-women-with-unicorn-hair/)
-- [woman subscription boxes](https://beauty.allwomenstalk.com/the-best-subscription-boxes-for-beautiful-black-women/)
-- [movies with lessons](https://movies.allwomenstalk.com/true-life-lessons-from-movies-young-and-unexperienced-women-can-learn/)
-- [does wednesday addams smile](https://movies.allwomenstalk.com/proof-that-wednesday-addams-is-all-of-us/)
-- [state the gender of painter](https://lifestyle.allwomenstalk.com/hottest-women-painters-in-the-history-of-art-until-now/)
-- [rainbow face freckles](https://beauty.allwomenstalk.com/women-are-now-wearing-rainbow-freckles-on-their-faces/)
-- [tattoo on back](https://beauty.allwomenstalk.com/feminine-back-tattoos-that-ladies-will-love/)
 - [infographic essay writing](https://books.allwomenstalk.com/infographics-for-women-who-write/)
+- [rainbow face freckles](https://beauty.allwomenstalk.com/women-are-now-wearing-rainbow-freckles-on-their-faces/)
+- [unicorn hairstyle for girl](https://hair.allwomenstalk.com/beautiful-photographs-of-women-with-unicorn-hair/)
+- [tattoo on back](https://beauty.allwomenstalk.com/feminine-back-tattoos-that-ladies-will-love/)
 - [best hairstyle for hijab](https://makeup.allwomenstalk.com/saraswatis-stunning-hijab-style-slays-the-transformation-game/)
-- [Beauty News ...](https://allwomenstalk.com/beauty-news/)
-- [10 Chic Celebrities to Get Beauty Inspiration from...](https://beauty.allwomenstalk.com/chic-celebrities-to-get-beauty-inspiration-from/)
+- [does wednesday addams smile](https://movies.allwomenstalk.com/proof-that-wednesday-addams-is-all-of-us/)
+- [usa pen pals](https://lifestyle.allwomenstalk.com/pen-pal-sites-to-connect-with-fabulous-women-all-over-the-world/)
+- [movies with lessons](https://movies.allwomenstalk.com/true-life-lessons-from-movies-young-and-unexperienced-women-can-learn/)
+- [state the gender of painter](https://lifestyle.allwomenstalk.com/hottest-women-painters-in-the-history-of-art-until-now/)
+- [woman subscription boxes](https://beauty.allwomenstalk.com/the-best-subscription-boxes-for-beautiful-black-women/)
+- [Beauty News](https://allwomenstalk.com/beauty-news/)
+- [10 Chic Celebrities to Get Beauty Inspiration from](https://beauty.allwomenstalk.com/chic-celebrities-to-get-beauty-inspiration-from/)
 
 ## Site Information
 

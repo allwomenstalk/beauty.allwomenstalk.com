@@ -1,12 +1,12 @@
 ---
-title: "DIY Facial Cleanser using 2 Natural Ingredients ..."
-description: "Lemon; Honey; Combining Honey and Lemon"
+title: "DIY Facial Cleanser using 2 Natural Ingredients"
+description: "A beauty routine is not always about buying expensive cosmetics. Nature has given us countless ingredients to make beauty products."
 url: "https://beauty.allwomenstalk.com/diy-facial-cleanser-using-natural-ingredients/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-09-17"
 ---
 
-# DIY Facial Cleanser using 2 Natural Ingredients ...
+# DIY Facial Cleanser using 2 Natural Ingredients
 
 A beauty routine is not always about buying expensive cosmetics. Nature has given us countless ingredients to make beauty products. Besides, several expensive beauty products are based on natural ingredients. Today’s DIY recipe is a cleansing gel for oily or acne prone skin. It is based on lemon and honey. Before I give you some advice about the application of this cleansing gel let me tell you a few things so as to understand why I chose these two ingredients and how beneficial can be for your skin.
 
@@ -39,18 +39,18 @@ Extra tip: Always test your cosmetics, even homemade with a patch test.
 
 ## Related Posts
 
-- [face wipes instead of washing face](https://skincare.allwomenstalk.com/face-wipes-vs-washing/)
+- [The Best Reasons to Use Coconut Oil on Your Skin](https://skincare.allwomenstalk.com/the-best-reasons-to-use-coconut-oil-on-your-skin/)
 - [korean skincare hacks](https://skincare.allwomenstalk.com/korean-skincare-hacks-for-gorgeous-skin/)
-- [The Best Reasons to Use Coconut Oil on Your Skin ....](https://skincare.allwomenstalk.com/the-best-reasons-to-use-coconut-oil-on-your-skin/)
-- [The Best Essential Oils for Your Face ...](https://skincare.allwomenstalk.com/the-best-essential-oils-for-your-face/)
-- [The Benefits of Including CBD Oil as Part of Your ...](https://skincare.allwomenstalk.com/the-benefits-of-including-cbd-oil-as-part-of-your-skincare-routine/)
-- [10 Pampering DIY Foot Scrubs ...](https://skincare.allwomenstalk.com/pampering-diy-foot-scrubs/)
-- [7 Face Masks You Can Make from Ingredients in Your...](https://skincare.allwomenstalk.com/face-masks-to-make-from-ingredients-in-your-pantry/)
+- [face wipes instead of washing face](https://skincare.allwomenstalk.com/face-wipes-vs-washing/)
 - [homemade face mask for dull tired skin](https://skincare.allwomenstalk.com/sensational-natural-repairing-homemade-face-mask-recipes/)
+- [The Benefits of Including CBD Oil as Part of Your Skincare Routine](https://skincare.allwomenstalk.com/the-benefits-of-including-cbd-oil-as-part-of-your-skincare-routine/)
+- [The Best Essential Oils for Your Face](https://skincare.allwomenstalk.com/the-best-essential-oils-for-your-face/)
 - [la maximalist eyeshadow neon skirt](https://beauty.allwomenstalk.com/reasons-you-should-have-shea-butter-in-your-beauty-routine/)
-- [Are There Any Real Benefits behind CBD Beauty Prod...](https://allwomenstalk.com/benefits-behind-cbd-beauty-products/)
-- [8 All-Natural Home Made Face Masks ...](https://skincare.allwomenstalk.com/8-all-natural-home-made-face-masks/)
-- [7 Homemade Revitalizing Masks ...](https://skincare.allwomenstalk.com/homemade-revitalizing-masks/)
+- [7 Face Masks You Can Make from Ingredients in Your Pantry](https://skincare.allwomenstalk.com/face-masks-to-make-from-ingredients-in-your-pantry/)
+- [10 Pampering DIY Foot Scrubs](https://skincare.allwomenstalk.com/pampering-diy-foot-scrubs/)
+- [Are There Any Real Benefits behind CBD Beauty Products?](https://allwomenstalk.com/benefits-behind-cbd-beauty-products/)
+- [8 All-Natural Home Made Face Masks](https://skincare.allwomenstalk.com/8-all-natural-home-made-face-masks/)
+- [7 Homemade Revitalizing Masks](https://skincare.allwomenstalk.com/homemade-revitalizing-masks/)
 
 ## Site Information
 

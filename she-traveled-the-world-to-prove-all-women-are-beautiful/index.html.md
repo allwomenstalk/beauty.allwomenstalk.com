@@ -1,12 +1,12 @@
 ---
-title: "She Traveled the World to Prove ALL Women Are Beautiful ..."
-description: "El Paico, Chile; Riga, Latvia; Omo Valley, Ethiopia; Plantou Tibetan, China; San Francisco, USA"
+title: "She Traveled the World to Prove ALL Women Are Beautiful"
+description: "It wasn't easy - she caught some nasty viruses and dealt with less-than-ideal accommodations - but Romanian photographer Mihaela Noroc traveled to 37…"
 url: "https://beauty.allwomenstalk.com/she-traveled-the-world-to-prove-all-women-are-beautiful/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# She Traveled the World to Prove ALL Women Are Beautiful ...
+# She Traveled the World to Prove ALL Women Are Beautiful
 
 It wasn't easy - she caught some nasty viruses and dealt with less-than-ideal accommodations - but Romanian photographer Mihaela Noroc traveled to 37 countries in less than a year and a half to prove that all women, around the world, are beautiful. Here are some of her images - and they are stunning! What do you think of her "Atlas of Beauty"?
 
@@ -62,18 +62,18 @@ Learn more about the project at [theatlasofbeauty.com](https://goo.gl/MTmKV0)
 
 ## Related Posts
 
-- [7 Ways to Support Women around the World ...](https://inspiration.allwomenstalk.com/ways-to-support-women-around-the-world/)
-- [Powerful Women Who Don't Sacrifice Style to Be Str...](https://fashion.allwomenstalk.com/powerful-women-who-dont-sacrifice-style-to-be-strong/)
-- [Meet a Few of the Glam Girls of the Soccer World C...](https://celebs.allwomenstalk.com/meet-a-few-of-the-glam-girls-of-the-soccer-world-cup/)
-- [loreal color riche blinged](https://inspiration.allwomenstalk.com/too-young-to-vote-what-woman-under-can-do-to-change-the-world/)
-- [Talk about Girl Power! 8 Amazing Things Invented b...](https://lifestyle.allwomenstalk.com/talk-about-girl-power-amazing-things-invented-by-women/)
-- [Women Fought for the Right to Vote: Why You Should...](https://lifestyle.allwomenstalk.com/women-fought-for-the-right-to-vote-why-you-should-never-waste-yours/)
-- [What Successful Women Are Doing to Get Ahead ...](https://inspiration.allwomenstalk.com/the-key-to-success-what-more-women-should-be-doing-to-get-ahead/)
+- [7 Ways to Support Women around the World](https://inspiration.allwomenstalk.com/ways-to-support-women-around-the-world/)
 - [lizzy californication](https://fashion.allwomenstalk.com/ooh-la-la-check-out-these-women-in-marsala/)
-- [Fascinating and Adventurous Women Travelers ...](https://travel.allwomenstalk.com/fascinating-and-adventurous-women-travelers/)
 - [artsy girls](https://love.allwomenstalk.com/advantages-artistic-women-have-in-the-dating-world/)
+- [Fascinating and Adventurous Women Travelers](https://travel.allwomenstalk.com/fascinating-and-adventurous-women-travelers/)
+- [loreal color riche blinged](https://inspiration.allwomenstalk.com/too-young-to-vote-what-woman-under-can-do-to-change-the-world/)
+- [Talk about Girl Power! 8 Amazing Things Invented by Women](https://lifestyle.allwomenstalk.com/talk-about-girl-power-amazing-things-invented-by-women/)
+- [Women Fought for the Right to Vote: Why You Should Never Waste Yours](https://lifestyle.allwomenstalk.com/women-fought-for-the-right-to-vote-why-you-should-never-waste-yours/)
+- [Powerful Women Who Don't Sacrifice Style to Be Strong](https://fashion.allwomenstalk.com/powerful-women-who-dont-sacrifice-style-to-be-strong/)
+- [What Successful Women Are Doing to Get Ahead](https://inspiration.allwomenstalk.com/the-key-to-success-what-more-women-should-be-doing-to-get-ahead/)
+- [Meet a Few of the Glam Girls of the Soccer World Cup](https://celebs.allwomenstalk.com/meet-a-few-of-the-glam-girls-of-the-soccer-world-cup/)
 - ["Beauty Takes Work"](https://allwomenstalk.com/beauty-takes-work/)
-- [Women Who Inspire ...](https://allwomenstalk.com/women-who-inspire/)
+- [Women Who Inspire](https://allwomenstalk.com/women-who-inspire/)
 
 ## Site Information
 

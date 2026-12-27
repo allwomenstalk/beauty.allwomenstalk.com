@@ -1,12 +1,12 @@
 ---
-title: "This Short Story Will Make You Feel Beautiful ..."
-description: "I watched Angela, the most gorgeous girl who had ever glided across my college campus, swipe crimson red lipstick over her full lips. She used a napkin to…"
+title: "This Short Story Will Make You Feel Beautiful"
+description: "I watched Angela, the most gorgeous girl who had ever glided across my college campus, swipe crimson red lipstick over her full lips."
 url: "https://beauty.allwomenstalk.com/this-short-story-will-make-you-feel-beautiful/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2019-02-02"
 ---
 
-# This Short Story Will Make You Feel Beautiful ...
+# This Short Story Will Make You Feel Beautiful
 
 I watched Angela, the most gorgeous girl who had ever glided across my college campus, swipe crimson red lipstick over her full lips. She used a napkin to blot away the excess product, but before she finished the deed, she leaned over to press her mouth against her boyfriend's cheek, leaving a perfect mark on it. She belonged on makeup commercials.
 
@@ -68,18 +68,18 @@ Mom was the beautiful one.
 
 ## Related Posts
 
-- [quarter life crisis instagram captions](https://inspiration.allwomenstalk.com/quotes-to-help-you-survive-your-quarter-life-crisis/)
-- [thankful thursday quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-thatll-help-you-stay-thankful/)
-- [being busy doesn't mean being productive quotes](https://inspiration.allwomenstalk.com/quotes-that-will-push-you-to-be-productive-today/)
-- [create the highest grandest vision possible](https://inspiration.allwomenstalk.com/empowering-quotes-from-oprah-herself/)
-- [quotes to help with a breakup](https://love.allwomenstalk.com/pinterest-quotes-to-help-you-through-your-breakup/)
-- [roald dahl famous quote](https://inspiration.allwomenstalk.com/quotes-from-roald-dahl-to-inspire-you-today/)
-- [never hesitate quotes](https://inspiration.allwomenstalk.com/the-shortest-inspirational-quotes-youll-ever-hear/)
-- [julia roberts personality type](https://inspiration.allwomenstalk.com/empowering-quotes-from-julia-roberts/)
 - [mirror lies quotes](https://beauty.allwomenstalk.com/kick-ass-quotes-about-body-image/)
+- [roald dahl famous quote](https://inspiration.allwomenstalk.com/quotes-from-roald-dahl-to-inspire-you-today/)
+- [quarter life crisis instagram captions](https://inspiration.allwomenstalk.com/quotes-to-help-you-survive-your-quarter-life-crisis/)
 - [quotes about overwork](https://parenting.allwomenstalk.com/encouraging-quotes-for-overworked-parents/)
+- [julia roberts personality type](https://inspiration.allwomenstalk.com/empowering-quotes-from-julia-roberts/)
+- [create the highest grandest vision possible](https://inspiration.allwomenstalk.com/empowering-quotes-from-oprah-herself/)
+- [being busy doesn't mean being productive quotes](https://inspiration.allwomenstalk.com/quotes-that-will-push-you-to-be-productive-today/)
+- [thankful thursday quotes](https://inspiration.allwomenstalk.com/inspirational-quotes-thatll-help-you-stay-thankful/)
+- [never hesitate quotes](https://inspiration.allwomenstalk.com/the-shortest-inspirational-quotes-youll-ever-hear/)
+- [quotes to help with a breakup](https://love.allwomenstalk.com/pinterest-quotes-to-help-you-through-your-breakup/)
 - [Beauty Lies within You](https://allwomenstalk.com/beauty-lies-within-you/)
-- [You Are Beautiful, Even on Your Worst Day ...](https://beauty.allwomenstalk.com/ways-to-feel-beautiful-even-on-your-worst-day/)
+- [You Are Beautiful, Even on Your Worst Day](https://beauty.allwomenstalk.com/ways-to-feel-beautiful-even-on-your-worst-day/)
 
 ## Site Information
 

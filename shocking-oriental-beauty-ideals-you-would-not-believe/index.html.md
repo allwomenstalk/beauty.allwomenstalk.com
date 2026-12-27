@@ -1,12 +1,12 @@
 ---
-title: "7 Shocking Oriental Beauty Ideals You Would Not Believe ..."
-description: "Face Shrinking; Teeth Molds; Double Eyelid; Young Looking Cheeks; High Nose"
+title: "7 Shocking Oriental Beauty Ideals You Would Not Believe"
+description: "Oriental culture is fascinating, don’t you think? The architecture and way of life is interesting and the food is to die for."
 url: "https://beauty.allwomenstalk.com/shocking-oriental-beauty-ideals-you-would-not-believe/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Shocking Oriental Beauty Ideals You Would Not Believe ...
+# 7 Shocking Oriental Beauty Ideals You Would Not Believe
 
 Oriental culture is fascinating, don’t you think? The architecture and way of life is interesting and the food is to die for. As with any culture, the people who live in Oriental regions have their own set of beauty ideals that may differ greatly from other parts of the world. While we might not understand them, the Oriental population have some shocking beauty ideals that you might not believe. Who are we to judge though? Here are some that you might understand and others that are probably going to blow your mind.
 
@@ -42,18 +42,18 @@ Are you shocked? Would you do any of these things?
 
 ## Related Posts
 
-- [how to wake up prettier](https://beauty.allwomenstalk.com/overnight-beauty-tips-to-wake-up-pretty-as-a-princess/)
-- [ice cube beauty tips](https://beauty.allwomenstalk.com/amazing-ways-to-use-ice-in-your-beauty-routine/)
-- [cleopatra beauty secret](https://beauty.allwomenstalk.com/the-beauty-secrets-cleopatra-would-have-shared-with-you/)
-- [long lasting shave](https://beauty.allwomenstalk.com/smooth-is-sexy-a-girls-guide-to-getting-the-longest-lasting-shave-possible/)
-- [red carpet beauty](https://beauty.allwomenstalk.com/here-are-incredible-red-carpet-beauty-tips-you-can-use-for-your-big-events/)
-- [riche le stylo smoky eye primped and previous](https://beauty.allwomenstalk.com/debunking-beauty-what-the-last-generation-got-wrong-about-it-all/)
-- [how to contour blush](https://makeup.allwomenstalk.com/contouring-highlights-and-blush-inspos-and-infographics-that-will-make-you-10-times-more-beautiful/)
-- [scarlett johansson makeup](https://beauty.allwomenstalk.com/avengers-assemble-your-ensemble-beauty-tips-to-steal-from-scarlett-johansson/)
 - [flight glow that](https://skincare.allwomenstalk.com/in-flight-beauty-how-to-make-your-skin-glow-when-on-a-plane/)
+- [how to contour blush](https://makeup.allwomenstalk.com/contouring-highlights-and-blush-inspos-and-infographics-that-will-make-you-10-times-more-beautiful/)
+- [how to wake up prettier](https://beauty.allwomenstalk.com/overnight-beauty-tips-to-wake-up-pretty-as-a-princess/)
+- [red carpet beauty](https://beauty.allwomenstalk.com/here-are-incredible-red-carpet-beauty-tips-you-can-use-for-your-big-events/)
+- [ice cube beauty tips](https://beauty.allwomenstalk.com/amazing-ways-to-use-ice-in-your-beauty-routine/)
+- [long lasting shave](https://beauty.allwomenstalk.com/smooth-is-sexy-a-girls-guide-to-getting-the-longest-lasting-shave-possible/)
+- [scarlett johansson makeup](https://beauty.allwomenstalk.com/avengers-assemble-your-ensemble-beauty-tips-to-steal-from-scarlett-johansson/)
+- [cleopatra beauty secret](https://beauty.allwomenstalk.com/the-beauty-secrets-cleopatra-would-have-shared-with-you/)
 - [beauty tip](https://apps.allwomenstalk.com/beauty-tip-apps-thatll-help-you-achieve-the-looks-you-love/)
-- [7 Women Models That I Love ...](https://fashion.allwomenstalk.com/women-models-that-i-love/)
-- [7 Types of Glamour ...](https://fashion.allwomenstalk.com/types-of-glamour/)
+- [riche le stylo smoky eye primped and previous](https://beauty.allwomenstalk.com/debunking-beauty-what-the-last-generation-got-wrong-about-it-all/)
+- [7 Women Models That I Love](https://fashion.allwomenstalk.com/women-models-that-i-love/)
+- [7 Types of Glamour](https://fashion.allwomenstalk.com/types-of-glamour/)
 
 ## Site Information
 

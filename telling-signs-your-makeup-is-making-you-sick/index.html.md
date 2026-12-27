@@ -1,12 +1,12 @@
 ---
-title: "8 Telling Signs Your Makeup is Making You Sick ..."
-description: "Skin Deep; Eye Spy; Ill Will; Emotional Roller Coaster; Hairy Situation"
+title: "8 Telling Signs Your Makeup is Making You Sick"
+description: "Ever wonder if you’re wearing the wrong makeup and your mind or body is trying to tell you something’s up?"
 url: "https://beauty.allwomenstalk.com/telling-signs-your-makeup-is-making-you-sick/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Telling Signs Your Makeup is Making You Sick ...
+# 8 Telling Signs Your Makeup is Making You Sick
 
 Ever wonder if you’re wearing the wrong makeup and your mind or body is trying to tell you something’s up? Yup, you can get some serious symptoms from using infected or contaminated makeup. Bad makeup can wreak serious havoc on your body, and it can really make you sick. There are lots of jokes about how we have to suffer for beauty, but you shouldn't mess around with old makeup. So, I wanted share these 8 telling signs your makeup is making you sick so you can keep a look out for symptoms of makeup gone bad!
 
@@ -44,22 +44,20 @@ The last sign of using the wrong makeup is developing symptoms of anxiety and de
 
 I hope you never recognize any of the symptoms of using the wrong makeup! Metals and contaminated makeup are scary and not as uncommon as we’d like to think! Research the beauty products you buy and be aware of any changes in your skin, hair or emotional well-being. You can never be too cautious or careful when it comes to your body! Have you ever experienced any problems with certain brands of makeup?
 
-Top Image Source: [bloomorganicbody.com](http://www.bloomorganicbody.com/mineral-makeup-by-mineralogie/)
-
 ## Related Posts
 
 - [im too much for you](https://love.allwomenstalk.com/signs-you-are-reading-too-much-into-things/)
-- [7 Ways to Tell if You Are Gay ...](https://love.allwomenstalk.com/ways-to-tell-if-you-are-gay/)
-- [signs of love addiction](https://love.allwomenstalk.com/signs-youre-a-love-addict/)
-- [how to compliment new haircut](https://hair.allwomenstalk.com/signs-you-need-a-new-haircut/)
-- [taking a break from.facebook](https://health.allwomenstalk.com/signs-that-you-should-take-a-break-from-facebook/)
 - [how to know if you need help](https://health.allwomenstalk.com/telling-signs-your-friend-needs-help/)
-- [signs someone is living beyond their means](https://money.allwomenstalk.com/signs-that-youre-living-beyond-your-means/)
 - [5 symptoms of workplace bullying](https://lifestyle.allwomenstalk.com/telltale-signs-of-a-bully-boss/)
 - [make up signs](https://makeup.allwomenstalk.com/telling-signs-you-could-be-addicted-to-makeup/)
+- [taking a break from.facebook](https://health.allwomenstalk.com/signs-that-you-should-take-a-break-from-facebook/)
 - [am i spending too much money](https://money.allwomenstalk.com/indications-that-you-are-spending-too-much-money/)
-- [7 Dangerous Chemicals Found in Your Makeup Bag ...](https://makeup.allwomenstalk.com/7-dangerous-chemicals-found-in-your-makeup-bag/)
-- [7 Ways to Tell if You Have Too Much Makeup on ...](https://makeup.allwomenstalk.com/ways-to-tell-if-you-have-too-much-makeup-on/)
+- [how to compliment new haircut](https://hair.allwomenstalk.com/signs-you-need-a-new-haircut/)
+- [signs someone is living beyond their means](https://money.allwomenstalk.com/signs-that-youre-living-beyond-your-means/)
+- [signs of love addiction](https://love.allwomenstalk.com/signs-youre-a-love-addict/)
+- [7 Ways to Tell if You Are Gay](https://love.allwomenstalk.com/ways-to-tell-if-you-are-gay/)
+- [7 Dangerous Chemicals Found in Your Makeup Bag](https://makeup.allwomenstalk.com/7-dangerous-chemicals-found-in-your-makeup-bag/)
+- [7 Ways to Tell if You Have Too Much Makeup on](https://makeup.allwomenstalk.com/ways-to-tell-if-you-have-too-much-makeup-on/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "5 Trending REFY Gift Sets Every Woman in Your Life Will Love"
-description: "REFY Hero Collection; REFY Lip Taster Collection; REFY Lip Buff and Gloss Collection; REFY Brow Collection; REFY Sculpt Duo Collection"
+description: "Every holiday season, I find myself in the same spot-nervously scrolling through endless gift guides for the perfect presents."
 url: "https://beauty.allwomenstalk.com/trending-refy-gift-sets/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2024-10-08"
 ---
 
 # 5 Trending REFY Gift Sets Every Woman in Your Life Will Love

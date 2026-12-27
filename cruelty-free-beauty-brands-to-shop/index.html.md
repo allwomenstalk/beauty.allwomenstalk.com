@@ -1,12 +1,12 @@
 ---
-title: "8 Cruelty Free Beauty Brands to Shop ..."
-description: "Lush; Body Shop; NYX; Charlotte Tilbury; Urban Decay"
+title: "8 Cruelty Free Beauty Brands to Shop"
+description: "You'd think with the technology we have today, all businesses would choose to go the animal cruelty free route but sadly many of our favourite beauty…"
 url: "https://beauty.allwomenstalk.com/cruelty-free-beauty-brands-to-shop/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 8 Cruelty Free Beauty Brands to Shop ...
+# 8 Cruelty Free Beauty Brands to Shop
 
 You'd think with the technology we have today, all businesses would choose to go the animal cruelty free route but sadly many of our favourite beauty brands actually still practise animal testing! Luckily for you, we did our homework and selected eight animal cruelty skincare and makeup products that you can enjoy guilt free.
 
@@ -52,18 +52,18 @@ Too Faced is known for their high quality makeup products with a ultra-girly des
 
 ## Related Posts
 
-- [mn eyeshadow palette](https://makeup.allwomenstalk.com/iconic-luxury-eyeshadow-palettes/)
-- [loreal riche le stylo shadow bottomless](https://makeup.allwomenstalk.com/awesome-places-to-buy-makeup-that-arent-sephora/)
-- [everyday look makeup](https://makeup.allwomenstalk.com/must-have-makeup-items-for-that-everyday-look/)
 - [can you wear makeup in middle school](https://makeup.allwomenstalk.com/makeup-products-for-middle-school-girls-to-wear/)
-- [Beauty Beat:  Mascara Madness!](https://allwomenstalk.com/beauty-beat-mascara-madness/)
-- [Makeup for Darker Skins, Catwalk Catastrophe, Matt...](https://allwomenstalk.com/makeup-for-darker-skins-catwalk-catastrophe-matthew-williamson-perfumes/)
-- [dominique mandonnaud](https://allwomenstalk.com/sephora-business-model-before-and-after-transformation/)
-- [fresh beauty headquarters](https://lifestyle.allwomenstalk.com/beauty-brand-headquarters-with-exquisite-interior-designs/)
 - [truly beauty sets](https://beauty.allwomenstalk.com/truly-fabulous-beauty-stocking-stuffers-under-25-for-the-girl-on-your-christmas-list/)
+- [loreal riche le stylo shadow bottomless](https://makeup.allwomenstalk.com/awesome-places-to-buy-makeup-that-arent-sephora/)
 - [best cbd beauty products](https://beauty.allwomenstalk.com/cbd-beauty-products-worth-your-attention/)
-- [8 Best Drugstore Beauty Products ...](https://makeup.allwomenstalk.com/best-drugstore-beauty-products-3/)
-- [7 Top Beauty Brands at Sephora ...](https://allwomenstalk.com/7-top-beauty-brands-at-sephora/)
+- [fresh beauty headquarters](https://lifestyle.allwomenstalk.com/beauty-brand-headquarters-with-exquisite-interior-designs/)
+- [everyday look makeup](https://makeup.allwomenstalk.com/must-have-makeup-items-for-that-everyday-look/)
+- [dominique mandonnaud](https://allwomenstalk.com/sephora-business-model-before-and-after-transformation/)
+- [mn eyeshadow palette](https://makeup.allwomenstalk.com/iconic-luxury-eyeshadow-palettes/)
+- [Makeup for Darker Skins, Catwalk Catastrophe, Matthew Williamson Perfumes](https://allwomenstalk.com/makeup-for-darker-skins-catwalk-catastrophe-matthew-williamson-perfumes/)
+- [Beauty Beat:  Mascara Madness!](https://allwomenstalk.com/beauty-beat-mascara-madness/)
+- [8 Best Drugstore Beauty Products](https://makeup.allwomenstalk.com/best-drugstore-beauty-products-3/)
+- [7 Top Beauty Brands at Sephora](https://allwomenstalk.com/7-top-beauty-brands-at-sephora/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Embarrassing Things Women do for Beauty ..."
-description: "Shaving in Other Places; Using Vaseline for Everything; Preparation H for under Eye Circles; Keeping Incredibly Old Makeup"
+title: "9 Embarrassing Things Women do for Beauty"
+description: "Things Women Do for Beauty run the gamut from the sublime to the ridiculous, and some of them are a little embarrassing."
 url: "https://beauty.allwomenstalk.com/embarrassing-things-women-do-for-beauty/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Embarrassing Things Women do for Beauty ...
+# 9 Embarrassing Things Women do for Beauty
 
 Things Women Do for Beauty run the gamut from the sublime to the ridiculous, and some of them are a little embarrassing. By that I don't mean that they're necessarily embarrassing to do (although some of them are!), I mean that there are some things that women do – myself included, trust me – but we don't really want to talk about them. I mean, there are things women do for beauty that we just don't want anyone to talk about – but many of us do them, all the same. That's what this post is about: standing up in solidarity for all those embarrassing, down-low things women do for beauty. Stand up and be proud! Or at least be comforted by the fact that you're not alone!
 
@@ -68,18 +68,18 @@ There are lots of things women do for beauty that they don't really want to disc
 
 ## Related Posts
 
-- [9 Vital Wintertime Beauty Routines ...](https://beauty.allwomenstalk.com/vital-wintertime-beauty-routines/)
-- [beauty yoga tips](https://allwomenstalk.com/beauty-tips-yoga/)
-- [Beauty Care - Beauty Tips ...](https://allwomenstalk.com/beauty-care-beauty-tips/)
-- [deelightful beauty](https://beauty.allwomenstalk.com/charmingly-delightful-beauty-techniques-from-all-over-the-world/)
-- [Beauty News ...](https://allwomenstalk.com/beauty-news/)
-- [8 Beauty Routines to Get into ...](https://beauty.allwomenstalk.com/beauty-routines-to-get-into/)
-- [10 Smart and Budget Conscious Beauty Tips ...](https://beauty.allwomenstalk.com/smart-and-budget-conscious-beauty-tips/)
-- [charming hair st ives](https://beauty.allwomenstalk.com/divinely-traditional-beauty-treatments-from-7-different-but-charming-corners-of/)
 - [loreal palette maximalist eyeshadow neon skirt](https://beauty.allwomenstalk.com/natural-beauty-tips-for-prettier-you/)
-- [Beauty Tips: Being Thinner, Healthier, and Fit ...](https://allwomenstalk.com/beauty-tips-being-thinner-healthier-and-fit/)
-- [9 Fool Proof Celebrity Beauty Tricks ...](https://beauty.allwomenstalk.com/fool-proof-celebrity-beauty-tricks/)
-- [10 Great Beauty Tricks to Transform Your Look ...](https://allwomenstalk.com/10-great-beauty-tricks-to-transform-your-look/)
+- [charming hair st ives](https://beauty.allwomenstalk.com/divinely-traditional-beauty-treatments-from-7-different-but-charming-corners-of/)
+- [deelightful beauty](https://beauty.allwomenstalk.com/charmingly-delightful-beauty-techniques-from-all-over-the-world/)
+- [9 Vital Wintertime Beauty Routines](https://beauty.allwomenstalk.com/vital-wintertime-beauty-routines/)
+- [10 Smart and Budget Conscious Beauty Tips](https://beauty.allwomenstalk.com/smart-and-budget-conscious-beauty-tips/)
+- [8 Beauty Routines to Get into](https://beauty.allwomenstalk.com/beauty-routines-to-get-into/)
+- [Beauty Tips: Being Thinner, Healthier, and Fit](https://allwomenstalk.com/beauty-tips-being-thinner-healthier-and-fit/)
+- [beauty yoga tips](https://allwomenstalk.com/beauty-tips-yoga/)
+- [Beauty News](https://allwomenstalk.com/beauty-news/)
+- [Beauty Care - Beauty Tips](https://allwomenstalk.com/beauty-care-beauty-tips/)
+- [9 Fool Proof Celebrity Beauty Tricks](https://beauty.allwomenstalk.com/fool-proof-celebrity-beauty-tricks/)
+- [10 Great Beauty Tricks to Transform Your Look](https://allwomenstalk.com/10-great-beauty-tricks-to-transform-your-look/)
 
 ## Site Information
 

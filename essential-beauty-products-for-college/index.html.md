@@ -1,12 +1,12 @@
 ---
-title: "7 Essential Beauty Products for College ..."
-description: "Basic Make-up; Lotion; Body Wash; Hair Accessories; Acne Products"
+title: "7 Essential Beauty Products for College"
+description: "If you recently graduated high school and are getting ready to head out into the world, you might be wondering which beauty products for college are your…"
 url: "https://beauty.allwomenstalk.com/essential-beauty-products-for-college/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Essential Beauty Products for College ...
+# 7 Essential Beauty Products for College
 
 If you recently graduated high school and are getting ready to head out into the world, you might be wondering which beauty products for college are your best choices. Dorm rooms are tiny and you aren’t going to have the space to collect an entire drug store's worth of cosmetics and other products. You will need to pare down your routine and collection so you have what you need the most, but aren’t taking up all the extra space in your dorm. Check out this list of beauty products for college and you’ll be well on your way to being ready.
 
@@ -54,18 +54,18 @@ What do you plan to take to college? This list is by no means comprehensive, but
 
 ## Related Posts
 
-- [7 Ways Sephora is Stepping up the Beauty Game ...](https://beauty.allwomenstalk.com/ways-sephora-is-stepping-up-the-beauty-game/)
-- [christmas themed beauty products](https://beauty.allwomenstalk.com/stores-that-sell-holiday-themed-beauty-products/)
+- [7 Cheap Beauty Products to Buy when You're Broke but Want to Look Great Fast](https://beauty.allwomenstalk.com/cheap-beauty-products-to-buy-when-youre-broke-but-want-to-look-great-fast/)
+- [Bring in the Fall Season with These Pumpkin Scented Beauty Products](https://beauty.allwomenstalk.com/bring-in-the-fall-season-with-these-pumpkin-scented-beauty-products/)
 - [lots of makeup](https://makeup.allwomenstalk.com/makeup-items-you-dont-need-to-spend-a-lot-on/)
 - [is dollar store makeup good](https://makeup.allwomenstalk.com/reasons-to-try-dollar-store-make-up/)
-- [The Unbelievable Evolution of Beauty Products ...](https://beauty.allwomenstalk.com/ways-beauty-products-have-improved-over-the-years/)
-- [7 Safe Uses for Expired Cosmetics ...](https://makeup.allwomenstalk.com/safe-uses-for-expired-cosmetics/)
-- [7 Lovely Beauty Products for Christmas ...](https://beauty.allwomenstalk.com/lovely-beauty-products-for-christmas/)
-- [7 Cheap Beauty Products to Buy when You're Broke b...](https://beauty.allwomenstalk.com/cheap-beauty-products-to-buy-when-youre-broke-but-want-to-look-great-fast/)
-- [Bring in the Fall Season with These Pumpkin Scente...](https://beauty.allwomenstalk.com/bring-in-the-fall-season-with-these-pumpkin-scented-beauty-products/)
-- [7 Switches to Make in Your Beauty Products for Fal...](https://beauty.allwomenstalk.com/switches-to-make-in-your-beauty-products-for-fall/)
-- [8 Essential Beauty Products All Girls Should Own ....](https://allwomenstalk.com/8-essential-beauty-products-all-girls-should-own/)
-- [7 Cheap Household Products You Can Use for Beauty ...](https://beauty.allwomenstalk.com/cheap-household-products-you-can-use-for-beauty/)
+- [7 Switches to Make in Your Beauty Products for Fall](https://beauty.allwomenstalk.com/switches-to-make-in-your-beauty-products-for-fall/)
+- [7 Ways Sephora is Stepping up the Beauty Game](https://beauty.allwomenstalk.com/ways-sephora-is-stepping-up-the-beauty-game/)
+- [7 Lovely Beauty Products for Christmas](https://beauty.allwomenstalk.com/lovely-beauty-products-for-christmas/)
+- [christmas themed beauty products](https://beauty.allwomenstalk.com/stores-that-sell-holiday-themed-beauty-products/)
+- [The Unbelievable Evolution of Beauty Products](https://beauty.allwomenstalk.com/ways-beauty-products-have-improved-over-the-years/)
+- [7 Safe Uses for Expired Cosmetics](https://makeup.allwomenstalk.com/safe-uses-for-expired-cosmetics/)
+- [8 Essential Beauty Products All Girls Should Own](https://allwomenstalk.com/8-essential-beauty-products-all-girls-should-own/)
+- [7 Cheap Household Products You Can Use for Beauty](https://beauty.allwomenstalk.com/cheap-household-products-you-can-use-for-beauty/)
 
 ## Site Information
 

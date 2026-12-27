@@ -1,12 +1,12 @@
 ---
-title: "7 Ways Beauty Has Changed Throughout History ..."
-description: "Tans Were a Faux-pas; High Foreheads Were in; Make-up Was Sinful; Lots of Blush Was Acceptable; Lead Was an Asset"
+title: "7 Ways Beauty Has Changed Throughout History"
+description: "The ways beauty has changed throughout history is quite astounding."
 url: "https://beauty.allwomenstalk.com/ways-beauty-has-changed-throughout-history/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways Beauty Has Changed Throughout History ...
+# 7 Ways Beauty Has Changed Throughout History
 
 The ways beauty has changed throughout history is quite astounding. Many of the trends we fall over ourselves to achieve today were no-nos less than a century ago. In contrast, there was a point in time where we engaged in THE weirdest practices. I am sort of grateful for the ways beauty has changed throughout history, but I do wish other trends would make a return...
 
@@ -42,18 +42,18 @@ Historic beauty trends (hopefully with the exception of lead), are bound to make
 
 ## Related Posts
 
-- [9 Instant Beauty Boosts to Take You from Drab to F...](https://beauty.allwomenstalk.com/instant-beauty-boosts-to-take-you-from-drab-to-fab/)
-- [Beauty Tricks That Will Keep You Ahead of the Game...](https://beauty.allwomenstalk.com/beauty-tricks-to-keep-you-ahead-of-the-game/)
-- [9 Beauty Tips and Tricks to Hide the Nastiest Hang...](https://beauty.allwomenstalk.com/beauty-tips-and-tricks-to-hide-the-nastiest-hangover/)
-- [7 Glorious anti-Aging Secrets for Your Most Beauti...](https://beauty.allwomenstalk.com/glorious-anti-aging-secrets-for-your-most-beautiful-self/)
+- [9 Instant Beauty Boosts to Take You from Drab to Fab](https://beauty.allwomenstalk.com/instant-beauty-boosts-to-take-you-from-drab-to-fab/)
+- [7 Next-level Winter Beauty Tips to Try](https://beauty.allwomenstalk.com/next-level-winter-beauty-tips-to-try/)
+- [9 Beauty Tips and Tricks to Hide the Nastiest Hangover](https://beauty.allwomenstalk.com/beauty-tips-and-tricks-to-hide-the-nastiest-hangover/)
+- [9 Beautifying Practices Every Woman Can Engage in Daily](https://beauty.allwomenstalk.com/beautifying-practices-every-woman-can-engage-in-daily/)
 - [paris la primped previous](https://beauty.allwomenstalk.com/harmful-beauty-and-hygiene-products-women-used-in-the-past/)
-- [7 Next-level Winter Beauty Tips to Try ...](https://beauty.allwomenstalk.com/next-level-winter-beauty-tips-to-try/)
-- [9 Beautifying Practices Every Woman Can Engage in ...](https://beauty.allwomenstalk.com/beautifying-practices-every-woman-can-engage-in-daily/)
 - [riche le smoky bottomless](https://beauty.allwomenstalk.com/tricks-to-simplifying-your-beauty-routine-this-year/)
-- [7 Great Beauty Tips You Can't Live without ...](https://beauty.allwomenstalk.com/great-beauty-tips-you-cant-live-without/)
-- [Important Things to Incorporate in to Your Spring ...](https://beauty.allwomenstalk.com/important-things-to-incorporate-in-to-your-spring-beauty-regime/)
-- [7 Summer Beauty Tips ...](https://makeup.allwomenstalk.com/summer-beauty-tips-2/)
-- [7 Rejuvenating Beauty Tricks ...](https://beauty.allwomenstalk.com/rejuvenating-beauty-tricks/)
+- [7 Great Beauty Tips You Can't Live without](https://beauty.allwomenstalk.com/great-beauty-tips-you-cant-live-without/)
+- [7 Glorious anti-Aging Secrets for Your Most Beautiful Self](https://beauty.allwomenstalk.com/glorious-anti-aging-secrets-for-your-most-beautiful-self/)
+- [Beauty Tricks That Will Keep You Ahead of the Game](https://beauty.allwomenstalk.com/beauty-tricks-to-keep-you-ahead-of-the-game/)
+- [Important Things to Incorporate in to Your Spring Beauty Regime](https://beauty.allwomenstalk.com/important-things-to-incorporate-in-to-your-spring-beauty-regime/)
+- [7 Summer Beauty Tips](https://makeup.allwomenstalk.com/summer-beauty-tips-2/)
+- [7 Rejuvenating Beauty Tricks](https://beauty.allwomenstalk.com/rejuvenating-beauty-tricks/)
 
 ## Site Information
 

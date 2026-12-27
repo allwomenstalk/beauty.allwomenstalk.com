@@ -1,12 +1,12 @@
 ---
-title: "7 Beauty Products for Lazy Girls Looking for Shortcuts ..."
-description: "Pond's Luminous Finish BB+ Cream with Tone Perfecting Complex; CoverGirl LashBlast Clump Crusher Mascara; California Olive Ranch Extra Virgin Olive Oil"
+title: "7 Beauty Products for Lazy Girls Looking for Shortcuts"
+description: "Beauty products for lazy girls can be real lifesavers on those days when that morning cup of coffee just isn't doing its job."
 url: "https://beauty.allwomenstalk.com/beauty-products-for-lazy-girls-looking-for-shortcuts/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2022-08-07"
 ---
 
-# 7 Beauty Products for Lazy Girls Looking for Shortcuts ...
+# 7 Beauty Products for Lazy Girls Looking for Shortcuts
 
 Beauty products for lazy girls can be real lifesavers on those days when that morning cup of coffee just isn't doing its job. Sometimes feeling a little too tired or lazy can make you late for school or work, so you need some beauty shortcuts to help you get out the door ASAP. Luckily, getting beautified doesn't have to take up so much time that it feels like a second job. Here are a few beauty products for lazy girls that will give you a little more time to lounge around in your jammies or catch up on your beauty sleep:
 
@@ -56,18 +56,18 @@ There's definitely nothing wrong with being a little lazy, but it's probably not
 
 ## Related Posts
 
-- [11 Great Lush Products to Try This Winter ...](https://beauty.allwomenstalk.com/great-lush-products-to-try-this-winter/)
-- [7 Best Drugstore Beauty Products to Try ...](https://beauty.allwomenstalk.com/best-drugstore-beauty-products-to-try/)
-- [7 Ultimate Items for a Well Prepped Cosmetic Bag ....](https://makeup.allwomenstalk.com/ultimate-items-for-a-well-prepped-cosmetic-bag/)
-- [toiletries items for home](https://travel.allwomenstalk.com/essential-toiletry-items-to-never-leave-home-without/)
-- [9 Sugar Inspired Beauty Products That You Can Enjo...](https://beauty.allwomenstalk.com/sugar-inspired-beauty-products-that-you-can-enjoy-calorie-free/)
+- [9 Cult Beauty Buys under $10 You've Got to Try out](https://beauty.allwomenstalk.com/cult-beauty-buys-under-10-youve-got-to-try-out/)
 - [smashbox my digits](https://makeup.allwomenstalk.com/holiday-beauty-collections-that-are-to-die-for/)
-- [9 Cult Beauty Buys under $10 You've Got to Try out...](https://beauty.allwomenstalk.com/cult-beauty-buys-under-10-youve-got-to-try-out/)
-- [7 of My Favorite Youtube Beauty Gurus ...](https://beauty.allwomenstalk.com/of-my-favorite-youtube-beauty-gurus/)
-- [7 Awesome Beauty Boxes to Try out ...](https://beauty.allwomenstalk.com/awesome-beauty-boxes-to-try-out/)
-- [7 Best Eye Shadow Colors for 2014 ...](https://makeup.allwomenstalk.com/best-eye-shadow-colors-for/)
-- [7 Cheap Household Products You Can Use for Beauty ...](https://beauty.allwomenstalk.com/cheap-household-products-you-can-use-for-beauty/)
-- [7 Versatile Beauty Products for Your Daily Beauty ...](https://beauty.allwomenstalk.com/versatile-beauty-products-for-your-daily-beauty-routine/)
+- [7 Best Drugstore Beauty Products to Try](https://beauty.allwomenstalk.com/best-drugstore-beauty-products-to-try/)
+- [11 Great Lush Products to Try This Winter](https://beauty.allwomenstalk.com/great-lush-products-to-try-this-winter/)
+- [7 Best Eye Shadow Colors for 2014](https://makeup.allwomenstalk.com/best-eye-shadow-colors-for/)
+- [9 Sugar Inspired Beauty Products That You Can Enjoy Calorie-free](https://beauty.allwomenstalk.com/sugar-inspired-beauty-products-that-you-can-enjoy-calorie-free/)
+- [toiletries items for home](https://travel.allwomenstalk.com/essential-toiletry-items-to-never-leave-home-without/)
+- [7 of My Favorite Youtube Beauty Gurus](https://beauty.allwomenstalk.com/of-my-favorite-youtube-beauty-gurus/)
+- [7 Ultimate Items for a Well Prepped Cosmetic Bag](https://makeup.allwomenstalk.com/ultimate-items-for-a-well-prepped-cosmetic-bag/)
+- [7 Awesome Beauty Boxes to Try out](https://beauty.allwomenstalk.com/awesome-beauty-boxes-to-try-out/)
+- [7 Cheap Household Products You Can Use for Beauty](https://beauty.allwomenstalk.com/cheap-household-products-you-can-use-for-beauty/)
+- [7 Versatile Beauty Products for Your Daily Beauty Routine](https://beauty.allwomenstalk.com/versatile-beauty-products-for-your-daily-beauty-routine/)
 
 ## Site Information
 

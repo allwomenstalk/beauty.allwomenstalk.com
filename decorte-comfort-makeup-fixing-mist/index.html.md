@@ -1,9 +1,9 @@
 ---
 title: "DECORTÉ’s New Comfort Makeup Fixing Mist Might Be the Smartest Beauty Launch of the Year"
-description: "Why Setting Sprays Have Become Beauty Essentials; A Setting Spray Inspired by Skincare; The Science Behind Crystal Veil Fix Technology"
+description: "There are two kinds of makeup days."
 url: "https://beauty.allwomenstalk.com/decorte-comfort-makeup-fixing-mist/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-06-05"
 ---
 
 # DECORTÉ’s New Comfort Makeup Fixing Mist Might Be the Smartest Beauty Launch of the Year

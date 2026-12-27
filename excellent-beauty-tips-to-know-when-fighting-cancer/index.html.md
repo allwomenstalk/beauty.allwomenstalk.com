@@ -1,12 +1,12 @@
 ---
-title: "10 Excellent Beauty Tips to Know when Fighting Cancer ..."
-description: "Prepare Ahead of Time; Happy Skin is Hydrated Skin; Go Gentle; Go Short; Be Bold"
+title: "10 Excellent Beauty Tips to Know when Fighting Cancer"
+description: "You already know all too well the havoc cancer can wreak on your body and your mind and your spirit, especially while you’re undergoing treatment, like…"
 url: "https://beauty.allwomenstalk.com/excellent-beauty-tips-to-know-when-fighting-cancer/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Excellent Beauty Tips to Know when Fighting Cancer ...
+# 10 Excellent Beauty Tips to Know when Fighting Cancer
 
 You already know all too well the havoc cancer can wreak on your body and your mind and your spirit, especially while you’re undergoing treatment, like radiation and chemo. Your list of worries is lengthy and diverse, and you might feel guilty that near the top of the list are concerns about your appearance. Oh, sweetie, don’t feel guilty, or silly. It’s natural to want to look your best, even under the worst of circumstances, and I can help. First of all, the cucumber-on-the-eyes trick really does help perk you up… and next, ginger ale might just help calm your tummy… and I have lots of beauty tips for fighting cancer. Here are 10 excellent, and simple, beauty tips for during chemo (and beyond).
 
@@ -52,22 +52,20 @@ You’re scared. You’re tired. You’re probably nauseous. But even under thes
 
 You are a warrior, a beauty inside and out. You’re inspiring and brave - and later, when your cancer is gone and you’re healthy again, I hope you’ll let me know which of these beauty tips for during chemo helped… and what new tips and ideas you have to share with women who are fighting the same battle. Thank you!
 
-Top Image Source: [thesilverpen.com](https://goo.gl/FLptz7)
-
 ## Related Posts
 
-- [10 Dreadful Beauty Mishaps to Avoid ...](https://beauty.allwomenstalk.com/dreadful-beauty-mishaps-to-avoid/)
-- [8 Seemingly Harmless Habits That Can Affect Your B...](https://beauty.allwomenstalk.com/seemingly-harmless-habits-that-can-affect-your-beauty/)
-- [10 Beauty Commandments to Follow ...](https://beauty.allwomenstalk.com/beauty-commandments-to-follow/)
-- [beauty rehab salon](https://beauty.allwomenstalk.com/end-of-summer-beauty-rehab-solutions/)
-- [9 Beauty Techniques You Can do in Your Sleep ...](https://beauty.allwomenstalk.com/beauty-techniques-you-can-do-in-your-sleep/)
-- [korean ladylike makeup](https://makeup.allwomenstalk.com/beauty-problems-and-how-to-solve-them/)
+- [7 Tips to Keep Your Natural Beauty without Makeup](https://makeup.allwomenstalk.com/tips-to-keep-your-natural-beauty-without-makeup/)
+- [9 Beauty Techniques You Can do in Your Sleep](https://beauty.allwomenstalk.com/beauty-techniques-you-can-do-in-your-sleep/)
+- [10 Dreadful Beauty Mishaps to Avoid](https://beauty.allwomenstalk.com/dreadful-beauty-mishaps-to-avoid/)
+- [10 Beauty Commandments to Follow](https://beauty.allwomenstalk.com/beauty-commandments-to-follow/)
+- [7 Celebrity Beauty Secrets You Need to Know](https://beauty.allwomenstalk.com/celebrity-beauty-secrets-you-need-to-know/)
 - [make up tips for men](https://beauty.allwomenstalk.com/real-beauty-tips-for-women-by-men/)
-- [7 Tips to Keep Your Natural Beauty without Makeup ...](https://makeup.allwomenstalk.com/tips-to-keep-your-natural-beauty-without-makeup/)
-- [7 Celebrity Beauty Secrets You Need to Know ...](https://beauty.allwomenstalk.com/celebrity-beauty-secrets-you-need-to-know/)
-- [10 5-minute Beauty Tips to Keep You Looking Gorgeo...](https://beauty.allwomenstalk.com/minute-beauty-tips-to-keep-you-looking-gorgeous-every-day/)
-- [8 Summer Beauty Tips ...](https://skincare.allwomenstalk.com/summer-beauty-tips/)
-- [10 Tips for a Lifetime of Beautiful Skin ...](https://skincare.allwomenstalk.com/tips-for-a-lifetime-of-beautiful-skin/)
+- [beauty rehab salon](https://beauty.allwomenstalk.com/end-of-summer-beauty-rehab-solutions/)
+- [8 Seemingly Harmless Habits That Can Affect Your Beauty](https://beauty.allwomenstalk.com/seemingly-harmless-habits-that-can-affect-your-beauty/)
+- [korean ladylike makeup](https://makeup.allwomenstalk.com/beauty-problems-and-how-to-solve-them/)
+- [10 5-minute Beauty Tips to Keep You Looking Gorgeous Every Day](https://beauty.allwomenstalk.com/minute-beauty-tips-to-keep-you-looking-gorgeous-every-day/)
+- [8 Summer Beauty Tips](https://skincare.allwomenstalk.com/summer-beauty-tips/)
+- [10 Tips for a Lifetime of Beautiful Skin](https://skincare.allwomenstalk.com/tips-for-a-lifetime-of-beautiful-skin/)
 
 ## Site Information
 

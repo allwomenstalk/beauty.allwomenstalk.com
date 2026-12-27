@@ -1,12 +1,12 @@
 ---
-title: "7 Biggest Beauty Trends of 2016 According to Pinterest ..."
-description: "Coffin Nails; Mermaid Hair Coloring; Vintage Hair Brooches; Natural Hair; Androgynous Makeup"
+title: "7 Biggest Beauty Trends of 2016 According to Pinterest"
+description: "It seems these days that if something appears a few times on Pinterest it is automatically elevated to trend status."
 url: "https://beauty.allwomenstalk.com/biggest-beauty-trends-of-according-to-pinterest/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Biggest Beauty Trends of 2016 According to Pinterest ...
+# 7 Biggest Beauty Trends of 2016 According to Pinterest
 
 It seems these days that if something appears a few times on Pinterest it is automatically elevated to trend status. No matter of the efficacy of this, you can’t argue with the power of Pinterest in forming opinion. And here’s what Pinterest says are going to be some of the biggest beauty and hair trends for 2016
 
@@ -56,18 +56,18 @@ Are you already on board with these trends? Which ones are not for you?
 
 ## Related Posts
 
-- [most popular colors](https://fashion.allwomenstalk.com/the-hottest-fashion-colors-for-countries-around-the-world/)
-- [makeup 2017](https://beauty.allwomenstalk.com/biggest-beauty-trends-of-according-to-instagram/)
-- [coachella outfit for girls](https://fashion.allwomenstalk.com/coachella-fashion-trends-all-the-cool-girls-are-wearing/)
-- [hot male calendar](https://lifestyle.allwomenstalk.com/sexiest-calendars-for/)
-- [best music festival outfits](https://fashion.allwomenstalk.com/the-trendiest-outfits-to-wear-to-your-next-music-festival/)
-- [beauty trends 2016](https://beauty.allwomenstalk.com/freshest-beauty-trends-for-fall/)
 - [tasteful dress](https://fashion.allwomenstalk.com/tasteful-dress-trends-we-want-to-see-in/)
-- [paris riche stylo smoky neon](https://makeup.allwomenstalk.com/this-easy-eyeliner-trend-is-about-to-be-huge-this-year/)
-- [2017 makeup](https://makeup.allwomenstalk.com/hottest-makeup-trends-for-springsummer-fresh-from-fashion-week/)
 - [most popular styles of clothing](https://fashion.allwomenstalk.com/whats-the-most-popular-fashion-trend-in-your-state/)
-- [8 Nail Trends for 2011 ...](https://fashion.allwomenstalk.com/nail-trends-for/)
-- [7 Fall Beauty Updates ...](https://allwomenstalk.com/7-fall-beauty-updates/)
+- [best music festival outfits](https://fashion.allwomenstalk.com/the-trendiest-outfits-to-wear-to-your-next-music-festival/)
+- [paris riche stylo smoky neon](https://makeup.allwomenstalk.com/this-easy-eyeliner-trend-is-about-to-be-huge-this-year/)
+- [beauty trends 2016](https://beauty.allwomenstalk.com/freshest-beauty-trends-for-fall/)
+- [most popular colors](https://fashion.allwomenstalk.com/the-hottest-fashion-colors-for-countries-around-the-world/)
+- [hot male calendar](https://lifestyle.allwomenstalk.com/sexiest-calendars-for/)
+- [coachella outfit for girls](https://fashion.allwomenstalk.com/coachella-fashion-trends-all-the-cool-girls-are-wearing/)
+- [makeup 2017](https://beauty.allwomenstalk.com/biggest-beauty-trends-of-according-to-instagram/)
+- [2017 makeup](https://makeup.allwomenstalk.com/hottest-makeup-trends-for-springsummer-fresh-from-fashion-week/)
+- [8 Nail Trends for 2011](https://fashion.allwomenstalk.com/nail-trends-for/)
+- [7 Fall Beauty Updates](https://allwomenstalk.com/7-fall-beauty-updates/)
 
 ## Site Information
 

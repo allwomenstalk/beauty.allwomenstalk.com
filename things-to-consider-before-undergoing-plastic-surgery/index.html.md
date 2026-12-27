@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Consider before Undergoing Plastic Surgery ..."
-description: "Expense; Certification; Before and after Photos; Your Life Situation; Risks"
+title: "7 Things to Consider before Undergoing Plastic Surgery"
+description: "Before undergoing plastic surgery, it’s important to take some things into consideration."
 url: "https://beauty.allwomenstalk.com/things-to-consider-before-undergoing-plastic-surgery/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Things to Consider before Undergoing Plastic Surgery ...
+# 7 Things to Consider before Undergoing Plastic Surgery
 
 Before undergoing plastic surgery, it’s important to take some things into consideration. Going under the knife is proven by many psychology experts as a way for people to improve their self-esteem. However, many of the procedures are pretty major and deserve some thought before you hop up on the operating table. I’m not telling anyone not to go for it if they want to, but I would recommend not making it a spur of the moment decision. Read through these things to take into account before undergoing plastic surgery so you’re ready for the big step you’re about to take.
 
@@ -46,18 +46,18 @@ _womenshealth.gov_
 
 ## Related Posts
 
-- [autoimmune skin bumps](https://skincare.allwomenstalk.com/autoimmune-skin-conditions-youve-probably-never-heard-of/)
-- [7 Reasons You Don't Need Breast Implants ...](https://health.allwomenstalk.com/reasons-you-dont-need-breast-implants/)
+- [things to know before going vegan](https://food.allwomenstalk.com/things-you-should-know-before-going-vegan/)
+- [does rubbing alcohol help ingrown hairs](https://skincare.allwomenstalk.com/facts-about-ingrown-hair-that-you-need-to-know/)
+- [what is the difference between indoor and outdoor cat food](https://food.allwomenstalk.com/differences-between-various-types-of-maca-you-should-know/)
+- [crusts make your hair curly](https://lifestyle.allwomenstalk.com/old-wives-tales-you-shouldnt-pay-attention-to/)
 - [mythbusters toothbrush](https://health.allwomenstalk.com/icky-things-that-may-be-on-your-toothbrush/)
 - [food intolerance facts](https://health.allwomenstalk.com/important-facts-everyone-should-know-about-food-intolerances/)
+- [7 Reasons You Don't Need Breast Implants](https://health.allwomenstalk.com/reasons-you-dont-need-breast-implants/)
 - [detoxing side effects](https://food.allwomenstalk.com/dangerous-detox-symptoms-you-should-watch-out-for/)
-- [crusts make your hair curly](https://lifestyle.allwomenstalk.com/old-wives-tales-you-shouldnt-pay-attention-to/)
-- [things to know before going vegan](https://food.allwomenstalk.com/things-you-should-know-before-going-vegan/)
-- [what is the difference between indoor and outdoor ...](https://food.allwomenstalk.com/differences-between-various-types-of-maca-you-should-know/)
-- [does rubbing alcohol help ingrown hairs](https://skincare.allwomenstalk.com/facts-about-ingrown-hair-that-you-need-to-know/)
+- [autoimmune skin bumps](https://skincare.allwomenstalk.com/autoimmune-skin-conditions-youve-probably-never-heard-of/)
 - [things cosmetic surgeon wants to know](https://beauty.allwomenstalk.com/things-plastic-surgeons-wish-they-could-tell-you/)
-- [7 Things You Need to Know before a Brazilian Wax ....](https://skincare.allwomenstalk.com/7-things-you-need-to-know-before-a-brazilian-wax/)
-- [7 Things You Should Know before Getting Hair Exten...](https://hair.allwomenstalk.com/7-things-you-should-know-before-getting-hair-extensions/)
+- [7 Things You Need to Know before a Brazilian Wax](https://skincare.allwomenstalk.com/7-things-you-need-to-know-before-a-brazilian-wax/)
+- [7 Things You Should Know before Getting Hair Extensions](https://hair.allwomenstalk.com/7-things-you-should-know-before-getting-hair-extensions/)
 
 ## Site Information
 

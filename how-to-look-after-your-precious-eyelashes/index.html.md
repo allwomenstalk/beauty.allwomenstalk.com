@@ -1,12 +1,12 @@
 ---
-title: "How to Look after Your Precious Eyelashes ..."
-description: "Condition Them; Growth Serum; Take B-Vitamins; Curl before Mascara; Heat the Curler"
+title: "How to Look after Your Precious Eyelashes"
+description: "Not everyone is blessed with Bambi-like lashes but whether lush and long or sparse and spidery, it’s important to look after them."
 url: "https://beauty.allwomenstalk.com/how-to-look-after-your-precious-eyelashes/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# How to Look after Your Precious Eyelashes ...
+# How to Look after Your Precious Eyelashes
 
 Not everyone is blessed with Bambi-like lashes but whether lush and long or sparse and spidery, it’s important to look after them. As well as being carriers of mascara to make you look extra gorgeous, they protect your eyes. This is how to look after your eyelashes.
 
@@ -56,18 +56,18 @@ Have you ever thought that you should pay special attention to your eyelashes? W
 
 ## Related Posts
 
-- [make up colorful](https://makeup.allwomenstalk.com/gorgeous-ways-to-add-some-color-to-your-face/)
+- [tyra banks beauty](https://makeup.allwomenstalk.com/tyra-banks-two-minute-makeup-tutorial/)
+- [make up inspos](https://makeup.allwomenstalk.com/sexy-smokey-eye-makeup-inspos-to-rock-in/)
 - [loreal paris color shadow blinged](https://makeup.allwomenstalk.com/how-to-get-an-intense-smokey-eye/)
-- [why do i look wide in photos](https://beauty.allwomenstalk.com/all-you-need-to-do-to-make-your-eyes-look-wide-awake/)
-- [eye shape makeup](https://makeup.allwomenstalk.com/the-best-makeup-routine-for-your-eye-shape/)
+- [looking good with glasses](https://beauty.allwomenstalk.com/tweaks-thatll-make-your-glasses-look-more-stylish/)
 - [lauren conrad makeup](https://makeup.allwomenstalk.com/steal-lauren-conrads-5-minute-makeup-routine/)
+- [eye shape makeup](https://makeup.allwomenstalk.com/the-best-makeup-routine-for-your-eye-shape/)
+- [why do i look wide in photos](https://beauty.allwomenstalk.com/all-you-need-to-do-to-make-your-eyes-look-wide-awake/)
 - [riche stylo always pearly](https://makeup.allwomenstalk.com/secrets-girls-with-gorgeous-makeup-wont-tell-you/)
 - [nose lashes](https://beauty.allwomenstalk.com/things-you-need-to-do-for-long-lashes/)
-- [make up inspos](https://makeup.allwomenstalk.com/sexy-smokey-eye-makeup-inspos-to-rock-in/)
-- [tyra banks beauty](https://makeup.allwomenstalk.com/tyra-banks-two-minute-makeup-tutorial/)
-- [looking good with glasses](https://beauty.allwomenstalk.com/tweaks-thatll-make-your-glasses-look-more-stylish/)
-- [8 Easy Steps to Natural Looking False Eyelashes .....](https://beauty.allwomenstalk.com/easy-steps-to-natural-looking-false-eyelashes/)
-- [8 Mascara Tips for Short Eyelashes ...](https://makeup.allwomenstalk.com/mascara-tips-for-short-eyelashes/)
+- [make up colorful](https://makeup.allwomenstalk.com/gorgeous-ways-to-add-some-color-to-your-face/)
+- [8 Easy Steps to Natural Looking False Eyelashes](https://beauty.allwomenstalk.com/easy-steps-to-natural-looking-false-eyelashes/)
+- [8 Mascara Tips for Short Eyelashes](https://makeup.allwomenstalk.com/mascara-tips-for-short-eyelashes/)
 
 ## Site Information
 

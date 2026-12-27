@@ -1,12 +1,12 @@
 ---
-title: "7 Biggest Beauty Trends of 2017 According to Instagram ..."
-description: "No Makeup; Glossy Eyelids; Chrome Nails; Cut Crease; Microblading"
+title: "7 Biggest Beauty Trends of 2017 According to Instagram"
+description: "Now that 2017 has arrived, I bet you're curious as to what's going to be super hot in beauty this year."
 url: "https://beauty.allwomenstalk.com/biggest-beauty-trends-of-according-to-instagram/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 7 Biggest Beauty Trends of 2017 According to Instagram ...
+# 7 Biggest Beauty Trends of 2017 According to Instagram
 
 Now that 2017 has arrived, I bet you're curious as to what's going to be super hot in beauty this year. Will your favorite beauty trend of 2016 continue to trend or will you have to trade in your highlighting kit for something new? I'm usually not big on change, but when it comes to anything beauty-related, I'm pretty much on board with moving onward and upward. If you're as excited as I am to see what the upcoming makeup trends you'll be seeing all over your socials will be, keep on scrolling!
 
@@ -56,18 +56,18 @@ Are you ready to embrace the new makeup trends that are set to blow up in the ne
 
 ## Related Posts
 
-- [fall 2017 fashion trends](https://fashion.allwomenstalk.com/fashion-trends-fall-2017/)
 - [2017 makeup](https://makeup.allwomenstalk.com/hottest-makeup-trends-for-springsummer-fresh-from-fashion-week/)
-- [hair color magenta-red](https://hair.allwomenstalk.com/sangria-is-the-falls-hottest-hair-color/)
 - [fashion trend 2017](https://fashion.allwomenstalk.com/hottest-fashion-trends-of-according-to-fashion-influencers/)
 - [coachella boho style](https://fashion.allwomenstalk.com/best-boho-fashion-looks-at-coachella/)
 - [anthony starr lip](https://beauty.allwomenstalk.com/the-rise-of-the-unicorn-trend-in-beauty-and-why-we-all-love-it/)
-- [gothic trend](https://fashion.allwomenstalk.com/gothic-fashion-trends-making-a-comeback/)
 - [fashion trends for 2017](https://fashion.allwomenstalk.com/worst-fashion-trends/)
 - [mahogany salon](https://hair.allwomenstalk.com/trending-hair-colors-summer/)
 - [2017 hair trends](https://hair.allwomenstalk.com/top-hairstyle-trends-summer-london/)
-- [7 Best Beauty Blogs ...](https://allwomenstalk.com/7-best-beauty-blogs/)
-- [7 Great Beauty Blogs ...](https://allwomenstalk.com/7-great-beauty-blogs/)
+- [fall 2017 fashion trends](https://fashion.allwomenstalk.com/fashion-trends-fall-2017/)
+- [gothic trend](https://fashion.allwomenstalk.com/gothic-fashion-trends-making-a-comeback/)
+- [hair color magenta-red](https://hair.allwomenstalk.com/sangria-is-the-falls-hottest-hair-color/)
+- [7 Best Beauty Blogs](https://allwomenstalk.com/7-best-beauty-blogs/)
+- [7 Great Beauty Blogs](https://allwomenstalk.com/7-great-beauty-blogs/)
 
 ## Site Information
 

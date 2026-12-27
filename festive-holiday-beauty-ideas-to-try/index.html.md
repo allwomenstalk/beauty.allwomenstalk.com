@@ -1,12 +1,12 @@
 ---
-title: "7 Festive Holiday Beauty Ideas to Try ..."
-description: "Bright Lips; Exaggerate Eyes; Sparkly Nails; Bright Lids; Themed Nails"
+title: "7 Festive Holiday Beauty Ideas to Try"
+description: "Try out these easy yet eye-catching holiday beauty ideas to add some oomph to your everyday beauty routine or wear out to a special occasion."
 url: "https://beauty.allwomenstalk.com/festive-holiday-beauty-ideas-to-try/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Festive Holiday Beauty Ideas to Try ...
+# 7 Festive Holiday Beauty Ideas to Try
 
 Try out these easy yet eye-catching holiday beauty ideas to add some oomph to your everyday beauty routine or wear out to a special occasion. You can do so much with makeup and part of the fun is experimenting and trying out to new shades and techniques! Make your holiday season even brighter with these 7 festive and fabulous holiday beauty ideas.
 
@@ -42,18 +42,18 @@ There are many ways you can punch up your look this holiday season and I hope yo
 
 ## Related Posts
 
-- [7 Bad Beauty Habits That Could Cost You Your Job ....](https://beauty.allwomenstalk.com/bad-beauty-habits-that-could-cost-you-your-job/)
-- [8 Wicked Winter Beauty Tips ...](https://beauty.allwomenstalk.com/wicked-winter-beauty-tips/)
-- [7 Ways to Get More out of Beauty Products ...](https://beauty.allwomenstalk.com/ways-to-get-more-out-of-beauty-products/)
-- [Top 8 Twitter Beauty Tips ...](https://beauty.allwomenstalk.com/top-twitter-beauty-tips/)
-- [7 Best Beauty Books Worth Browsing through ...](https://beauty.allwomenstalk.com/best-beauty-books-worth-browsing-through/)
-- [what colors make emerald green](https://beauty.allwomenstalk.com/pretty-ways-to-wear-emerald-green-beauty-products/)
-- [9 Best Multi-tasking Beauty Products to Shorten Yo...](https://beauty.allwomenstalk.com/best-multi-tasking-beauty-products-to-shorten-your-beauty-routine/)
-- [loreal paris smoky shadow bronzed taupe](https://beauty.allwomenstalk.com/tips-on-choosing-a-beauty-box-subscription-thats-right-for-you/)
-- [8 Smart Date Night Beauty Tips ...](https://beauty.allwomenstalk.com/smart-date-night-beauty-tips/)
+- [7 Bad Beauty Habits That Could Cost You Your Job](https://beauty.allwomenstalk.com/bad-beauty-habits-that-could-cost-you-your-job/)
+- [9 Best Multi-tasking Beauty Products to Shorten Your Beauty Routine](https://beauty.allwomenstalk.com/best-multi-tasking-beauty-products-to-shorten-your-beauty-routine/)
+- [Top 8 Twitter Beauty Tips](https://beauty.allwomenstalk.com/top-twitter-beauty-tips/)
+- [7 Ways to Get More out of Beauty Products](https://beauty.allwomenstalk.com/ways-to-get-more-out-of-beauty-products/)
+- [7 Best Beauty Books Worth Browsing through](https://beauty.allwomenstalk.com/best-beauty-books-worth-browsing-through/)
 - [best beauty magazine](https://beauty.allwomenstalk.com/amazing-beauty-magazines-you-must-subscribe-to/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
-- [7 Fall Beauty Updates ...](https://allwomenstalk.com/7-fall-beauty-updates/)
+- [8 Wicked Winter Beauty Tips](https://beauty.allwomenstalk.com/wicked-winter-beauty-tips/)
+- [what colors make emerald green](https://beauty.allwomenstalk.com/pretty-ways-to-wear-emerald-green-beauty-products/)
+- [loreal paris smoky shadow bronzed taupe](https://beauty.allwomenstalk.com/tips-on-choosing-a-beauty-box-subscription-thats-right-for-you/)
+- [8 Smart Date Night Beauty Tips](https://beauty.allwomenstalk.com/smart-date-night-beauty-tips/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [7 Fall Beauty Updates](https://allwomenstalk.com/7-fall-beauty-updates/)
 
 ## Site Information
 

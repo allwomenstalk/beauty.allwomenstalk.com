@@ -1,12 +1,12 @@
 ---
-title: "Eyeopener! Beauty Standards around the World ..."
-description: "The Original Image; Mexico; Egypt; Colombia; Italy"
+title: "Eyeopener! Beauty Standards around the World"
+description: "In an interesting experiment, a number of designers around the world were contacted by Superdrug (a UK high street retailer like a combined…"
 url: "https://beauty.allwomenstalk.com/eyeopener-beauty-standards-around-the-world/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Eyeopener! Beauty Standards around the World ...
+# Eyeopener! Beauty Standards around the World
 
 In an interesting experiment, a number of designers around the world were contacted by Superdrug (a UK high street retailer like a combined drugstore/beauty shop) and asked to photoshop an image to represent the “ideal beautiful woman” as per the “standards” of their home country. Originally, only freelance women designers were chosen but then four men were included, on the proviso that they conducted research before getting down to the job of touching up the original image. Here are the results.
 
@@ -130,18 +130,18 @@ Over to you to have your say!
 
 ## Related Posts
 
-- [Beauty Hacks to Transition from Your Desk to a Dat...](https://beauty.allwomenstalk.com/beauty-hacks-to-transition-from-your-desk-to-a-date/)
-- [10 "100 Years of Beauty" ⌛️ Videos from around the...](https://beauty.allwomenstalk.com/100-years-of-beauty-videos-from-around-the-world/)
-- [The Nitty Gritty Truths on Face Water Increasing Y...](https://skincare.allwomenstalk.com/can-face-waters-make-you-more-beautiful/)
-- [How to Prep Your Perfect Beauty Bag ...](https://beauty.allwomenstalk.com/how-to-pack-the-perfect-beauty-bag/)
-- [Beauty Tips for Sick Days ...](https://beauty.allwomenstalk.com/beauty-tips-for-sick-days/)
-- [7 Tips for the Ultimate Night of Pampering ...](https://beauty.allwomenstalk.com/tips-for-the-ultimate-night-of-pampering/)
-- [Homemade Pumpkin Beauty Treatments You Can Create ...](https://beauty.allwomenstalk.com/homemade-pumpkin-beauty-treatments-you-can-create-today/)
+- [The Nitty Gritty Truths on Face Water Increasing Your Beauty](https://skincare.allwomenstalk.com/can-face-waters-make-you-more-beautiful/)
+- [Beauty Tips for Sick Days](https://beauty.allwomenstalk.com/beauty-tips-for-sick-days/)
+- [Praise Worthy Tips to Help Rehab All Your Beauty Crimes ‍‍‍‍](https://beauty.allwomenstalk.com/heres-how-to-rehab-all-your-beauty-crimes/)
+- [How to Use Beeswax to Make Your Own Beauty Products](https://beauty.allwomenstalk.com/how-to-use-beeswax-to-make-your-own-beauty-products/)
 - [Should You Be Drinking Beauty Tea?](https://beauty.allwomenstalk.com/should-you-be-drinking-beauty-tea/)
-- [How to Use Beeswax to Make Your Own Beauty Product...](https://beauty.allwomenstalk.com/how-to-use-beeswax-to-make-your-own-beauty-products/)
-- [Praise Worthy Tips to Help Rehab All Your Beauty C...](https://beauty.allwomenstalk.com/heres-how-to-rehab-all-your-beauty-crimes/)
-- [Beauty News ...](https://allwomenstalk.com/beauty-news/)
-- [WEBSITE FIND: Beauty Exclusive ...](https://allwomenstalk.com/website-find-beauty-exclusive/)
+- [How to Prep Your Perfect Beauty Bag](https://beauty.allwomenstalk.com/how-to-pack-the-perfect-beauty-bag/)
+- [10 "100 Years of Beauty" ⌛️ Videos from around the World](https://beauty.allwomenstalk.com/100-years-of-beauty-videos-from-around-the-world/)
+- [Homemade Pumpkin Beauty Treatments You Can Create Today](https://beauty.allwomenstalk.com/homemade-pumpkin-beauty-treatments-you-can-create-today/)
+- [7 Tips for the Ultimate Night of Pampering](https://beauty.allwomenstalk.com/tips-for-the-ultimate-night-of-pampering/)
+- [Beauty Hacks to Transition from Your Desk to a Date](https://beauty.allwomenstalk.com/beauty-hacks-to-transition-from-your-desk-to-a-date/)
+- [Beauty News](https://allwomenstalk.com/beauty-news/)
+- [WEBSITE FIND: Beauty Exclusive](https://allwomenstalk.com/website-find-beauty-exclusive/)
 
 ## Site Information
 

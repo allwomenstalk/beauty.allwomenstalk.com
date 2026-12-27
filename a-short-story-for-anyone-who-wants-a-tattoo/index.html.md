@@ -1,12 +1,12 @@
 ---
-title: "A Short Story for Anyone Who Wants a Tattoo ..."
-description: "The needle bit into my skin, heating up the space on my lower back. We had to visit three tattoo parlors before we could find one sketchy enough to deal with…"
+title: "A Short Story for Anyone Who Wants a Tattoo"
+description: "The needle bit into my skin, heating up the space on my lower back."
 url: "https://beauty.allwomenstalk.com/a-short-story-for-anyone-who-wants-a-tattoo/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2016-03-17"
 ---
 
-# A Short Story for Anyone Who Wants a Tattoo ...
+# A Short Story for Anyone Who Wants a Tattoo
 
 The needle bit into my skin, heating up the space on my lower back. We had to visit three tattoo parlors before we could find one sketchy enough to deal with our drunk asses, but it would be worth it. I'd wanted a tattoo since I was a kid, pushing stickers onto my skin to try to look more like my badass parents.
 
@@ -60,18 +60,18 @@ I nodded. Sat. And started throwing ideas around.
 
 ## Related Posts
 
+- [most addictive podcasts](https://lifestyle.allwomenstalk.com/extremely-addictive-podcasts-you-should-play-today/)
+- [downton abbey hair styles](https://movies.allwomenstalk.com/shows-that-downton-abbey-fans-will-flip-over/)
+- [amazon scary stories to tell in the dark](https://books.allwomenstalk.com/you-wont-be-able-to-sleep-after-hearing-these-ghost-stories/)
+- [gamer meme gif](https://funny.allwomenstalk.com/the-most-frustrating-gifs-every-gamer-has-experienced/)
+- [you stole my heart quotes](https://love.allwomenstalk.com/call-the-cops-the-guy-i-work-with-stole-my-heart/)
+- [examples of single stories in real life](https://lifestyle.allwomenstalk.com/one-line-stories-that-will-blow-you-away/)
 - [where to watch pramface](https://movies.allwomenstalk.com/shows-you-should-watch-if-youre-obsessed-with-british-boys/)
-- [menstrual period gif](https://health.allwomenstalk.com/these-gifs-sum-up-period-week-perfectly/)
 - [what emojis does the google pixel have](https://funny.allwomenstalk.com/android-emoji-vs-iphone-emoji-epic-showdown/)
 - [tv shows for young adults](https://movies.allwomenstalk.com/young-adults-will-love-these-tv-shows/)
-- [gamer meme gif](https://funny.allwomenstalk.com/the-most-frustrating-gifs-every-gamer-has-experienced/)
-- [examples of single stories in real life](https://lifestyle.allwomenstalk.com/one-line-stories-that-will-blow-you-away/)
-- [amazon scary stories to tell in the dark](https://books.allwomenstalk.com/you-wont-be-able-to-sleep-after-hearing-these-ghost-stories/)
-- [downton abbey hair styles](https://movies.allwomenstalk.com/shows-that-downton-abbey-fans-will-flip-over/)
-- [most addictive podcasts](https://lifestyle.allwomenstalk.com/extremely-addictive-podcasts-you-should-play-today/)
-- [you stole my heart quotes](https://love.allwomenstalk.com/call-the-cops-the-guy-i-work-with-stole-my-heart/)
-- [7 Best Tattoo Ideas for a Couple ...](https://skincare.allwomenstalk.com/7-best-tattoo-ideas-for-a-couple/)
-- [Awesome Invitations and a Little Inspiration ...](https://allwomenstalk.com/awesome-invitations-and-a-little-inspiration/)
+- [menstrual period gif](https://health.allwomenstalk.com/these-gifs-sum-up-period-week-perfectly/)
+- [7 Best Tattoo Ideas for a Couple](https://skincare.allwomenstalk.com/7-best-tattoo-ideas-for-a-couple/)
+- [Awesome Invitations and a Little Inspiration](https://allwomenstalk.com/awesome-invitations-and-a-little-inspiration/)
 
 ## Site Information
 

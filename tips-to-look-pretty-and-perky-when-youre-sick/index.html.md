@@ -1,12 +1,12 @@
 ---
-title: "9 Tips to Look Pretty and Perky when You're Sick ..."
-description: "Moisturize; Hydrate; Blush; Get the Red out; Eyes"
+title: "9 Tips to Look Pretty and Perky when You're Sick"
+description: "While I can’t really help you with how to look sick so you can avoid work, I can surely show you how to look pretty when sick!"
 url: "https://beauty.allwomenstalk.com/tips-to-look-pretty-and-perky-when-youre-sick/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Tips to Look Pretty and Perky when You're Sick ...
+# 9 Tips to Look Pretty and Perky when You're Sick
 
 While I can’t really help you with how to look sick so you can avoid work, I can surely show you how to look pretty when sick! The fall and winter are nice and all, but I’m not such a big fan of runny noses and sneezing till the cows come home. But, there are some tricks that can help you look much better than you feel. So break out your beauty products for a beauty remedy to cure your fall and winter woes!
 
@@ -48,22 +48,20 @@ The last thing you’re thinking about when you’re sick is probably styling yo
 
 How to look pretty when sick can be a bit challenging since you feel terrible but I’m a firm believer that when you look good, you feel better! Make sure you give yourself time to rest and don’t force yourself to go out when you’re contagious and feel like absolute crap! Do you have any tips on looking healthy when you’re sick?
 
-Top Image Source: [tumblr.com](https://www.tumblr.com/tagged/saskia-wilson)
-
 ## Related Posts
 
 - [facial balancing filler](https://beauty.allwomenstalk.com/easy-ways-to-enhance-cheekbones/)
 - [how to look more confident](https://lifestyle.allwomenstalk.com/winning-ways-to-look-more-confident/)
 - [around the waist](https://fashion.allwomenstalk.com/easy-ways-to-define-your-waist/)
-- [pink and lime green outfit](https://fashion.allwomenstalk.com/ways-to-brighten-up-your-look-for-spring/)
-- [cute spectacles for girl](https://beauty.allwomenstalk.com/tips-on-how-to-look-pretty-in-glasses/)
-- [how to look great in photos](https://lifestyle.allwomenstalk.com/super-suggestions-for-how-to-look-good-in-every-photo/)
 - [things to change in the new year](https://fashion.allwomenstalk.com/simple-ways-to-change-your-look-in-the-new-year/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/ways-to-be-lovely/)
+- [cute spectacles for girl](https://beauty.allwomenstalk.com/tips-on-how-to-look-pretty-in-glasses/)
 - [always wear your confidence](https://lifestyle.allwomenstalk.com/ways-to-wear-your-confidence/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/ways-to-be-lovely/)
+- [pink and lime green outfit](https://fashion.allwomenstalk.com/ways-to-brighten-up-your-look-for-spring/)
 - [pin up outfit](https://fashion.allwomenstalk.com/ways-to-get-pin-up-look-without-getting-costumey/)
-- [9 Natural Beauty Tips for Prettier You ...](https://beauty.allwomenstalk.com/natural-beauty-tips-for-prettier-you/)
-- [Beauty Tips: 9 Sure-Fire Ways to Wake up Ravishing...](https://beauty.allwomenstalk.com/beauty-tips-sure-fire-ways-to-wake-up-ravishingly-gorgeous/)
+- [how to look great in photos](https://lifestyle.allwomenstalk.com/super-suggestions-for-how-to-look-good-in-every-photo/)
+- [9 Natural Beauty Tips for Prettier You](https://beauty.allwomenstalk.com/natural-beauty-tips-for-prettier-you/)
+- [Beauty Tips: 9 Sure-Fire Ways to Wake up Ravishingly Gorgeous](https://beauty.allwomenstalk.com/beauty-tips-sure-fire-ways-to-wake-up-ravishingly-gorgeous/)
 
 ## Site Information
 

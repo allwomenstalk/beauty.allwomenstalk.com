@@ -1,12 +1,12 @@
 ---
-title: "Debunking Beauty: What the Last Generation Got Wrong about It All ..."
-description: "You Should Be Eating Lots of Cream; Redheads Can’t Wear Red Lipstick; Use Egg Whites to Hide Dark Circles; Mature Women Can’t Wear Shimmer"
+title: "Debunking Beauty: What the Last Generation Got Wrong about It All"
+description: "Your mom has given you loads of advice through the years, most of it good, but some of it not so great."
 url: "https://beauty.allwomenstalk.com/debunking-beauty-what-the-last-generation-got-wrong-about-it-all/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Debunking Beauty: What the Last Generation Got Wrong about It All ...
+# Debunking Beauty: What the Last Generation Got Wrong about It All
 
 Your mom has given you loads of advice through the years, most of it good, but some of it not so great. I find that my mom is generally right about things, even if it takes me some time to realize it. However, we can all disregard some of the beauty tricks and tips we’ve been taught by the previous generations. In fact, some of them aren’t a good idea at all. Here is some beauty advice you can completely ignore.
 
@@ -56,18 +56,18 @@ What past beauty advice have you gotten that you think is silly today?
 
 ## Related Posts
 
-- [turn shower into spa](https://beauty.allwomenstalk.com/how-to-turn-your-shower-into-a-diy-spa/)
+- [college beauty essentials](https://beauty.allwomenstalk.com/brilliant-beauty-tips-for-college-students-everywhere/)
+- [what beauty treatments should i get regularly](https://beauty.allwomenstalk.com/how-often-should-you-do-home-beauty-treatments/)
 - [morning pampering](https://beauty.allwomenstalk.com/morning-beauty-habits-that-will-make-you-more-beautiful/)
+- [weird skin care](https://skincare.allwomenstalk.com/weird-skincare-tips-that-actually-work/)
+- [turn shower into spa](https://beauty.allwomenstalk.com/how-to-turn-your-shower-into-a-diy-spa/)
+- [makeup secrets](https://makeup.allwomenstalk.com/how-to-look-pretty-without-wearing-makeup/)
+- [paris riche le stylo smoky eye spark](https://beauty.allwomenstalk.com/heres-how-you-can-get-longer-lashes-using-only-natural-remedies/)
+- [masking liner](https://skincare.allwomenstalk.com/why-multi-masking-is-the-new-beauty-buzz/)
 - [prettygirls](https://beauty.allwomenstalk.com/household-items-you-should-include-in-your-beauty-routine/)
 - [how to be more noticeable](https://beauty.allwomenstalk.com/beauty-tips-to-become-more-noticeable-by-boys/)
-- [makeup secrets](https://makeup.allwomenstalk.com/how-to-look-pretty-without-wearing-makeup/)
-- [masking liner](https://skincare.allwomenstalk.com/why-multi-masking-is-the-new-beauty-buzz/)
-- [weird skin care](https://skincare.allwomenstalk.com/weird-skincare-tips-that-actually-work/)
-- [college beauty essentials](https://beauty.allwomenstalk.com/brilliant-beauty-tips-for-college-students-everywhere/)
-- [paris riche le stylo smoky eye spark](https://beauty.allwomenstalk.com/heres-how-you-can-get-longer-lashes-using-only-natural-remedies/)
-- [what beauty treatments should i get regularly](https://beauty.allwomenstalk.com/how-often-should-you-do-home-beauty-treatments/)
-- [The Science of Beauty: What Influences Your Look ....](https://beauty.allwomenstalk.com/the-science-of-beauty-what-influences-your-look/)
-- [Don't Sabotage Your Own Skin: Little Known Beauty ...](https://skincare.allwomenstalk.com/dont-sabotage-your-own-skin-little-known-beauty-facts-you-must-read-now/)
+- [The Science of Beauty: What Influences Your Look](https://beauty.allwomenstalk.com/the-science-of-beauty-what-influences-your-look/)
+- [Don't Sabotage Your Own Skin: Little Known Beauty Facts You Must Read Now](https://skincare.allwomenstalk.com/dont-sabotage-your-own-skin-little-known-beauty-facts-you-must-read-now/)
 
 ## Site Information
 

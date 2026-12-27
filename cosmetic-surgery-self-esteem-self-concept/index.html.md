@@ -1,12 +1,12 @@
 ---
-title: "The Effects of Cosmetic Surgery on Self-Concept and Self-Esteem ..."
-description: "The Difference between Self-Esteem and Self-Concept; How We Can Look at This with Mental Health in Mind; Undeniable"
+title: "The Effects of Cosmetic Surgery on Self-Concept and Self-Esteem"
+description: "Cosmetic surgery in Perth is big business and attitudes have changed a great deal in recent years with regards to the taboo which once existed here…"
 url: "https://beauty.allwomenstalk.com/cosmetic-surgery-self-esteem-self-concept/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2022-09-07"
 ---
 
-# The Effects of Cosmetic Surgery on Self\-Concept and Self\-Esteem ...
+# The Effects of Cosmetic Surgery on Self\-Concept and Self\-Esteem
 
 [Cosmetic surgery in Perth](https://www.absolutemakeover.com.au/) is big business and attitudes have changed a great deal in recent years with regards to the taboo which once existed here regarding this industry. There are two types of patients who decide to have a cosmetic procedure performed on an area of their body. The first group is those who are seeking some change in order to boost confidence and self-concept, those who have long been bothered about a specific area of the body. The second group is those who fall under the category of having body image issues. In most cases, those in the second group are unaware of their true reasons for having treatments, and they often fool themselves into thinking that it is for another reason.
 
@@ -40,18 +40,18 @@ There is no denying the fact that any type of cosmetic procedure would boost the
 
 ## Related Posts
 
-- [3 Things about Your Appearance That Aren't as Big ...](https://beauty.allwomenstalk.com/things-about-your-appearance-that-arent-as-big-a-problem-as-you-think/)
-- [This is How Dental Implants Can Fix Your Smile Ins...](https://allwomenstalk.com/dental-implants-to-fix-your-teeth/)
-- [Step Into a More Confident You with These Proven T...](https://allwomenstalk.com/confidence-proven-tips/)
+- [3 Things about Your Appearance That Aren't as Big a Problem as You Think](https://beauty.allwomenstalk.com/things-about-your-appearance-that-arent-as-big-a-problem-as-you-think/)
+- [3 Simple Tips on How to Look Your Best in Your Christmas Card Photos](https://allwomenstalk.com/how-to-look-best-on-christmas-card-photos/)
+- [This is How Dental Implants Can Fix Your Smile Instantly](https://allwomenstalk.com/dental-implants-to-fix-your-teeth/)
+- [How to Be Confident and Beautiful](https://beauty.allwomenstalk.com/how-to-be-confident-and-beautiful/)
+- [Your Complete Guide to Non-Invasive Body Contouring](https://allwomenstalk.com/complete-guide-non-invasive-body-contouring/)
+- [Step Into a More Confident You with These Proven Tips](https://allwomenstalk.com/confidence-proven-tips/)
+- [20 Tips for Good Posture to Improve Your Looks Instantly](https://health.allwomenstalk.com/tips-for-good-posture-improve-looks/)
+- [5 Beautiful Reasons to Be Pretty in Pink](https://wedding.allwomenstalk.com/5-beautiful-reasons-to-be-pretty-in-pink/)
+- [8 Products to Make You Look Gorgeous Naked](https://skincare.allwomenstalk.com/products-to-make-you-look-gorgeous-naked/)
 - [where does a werewolf like to hide](https://twilight.allwomenstalk.com/5-ways-to-be-like-a-werewolf/)
-- [8 Products to Make You Look Gorgeous Naked ...](https://skincare.allwomenstalk.com/products-to-make-you-look-gorgeous-naked/)
-- [5 Beautiful Reasons to Be Pretty in Pink ...](https://wedding.allwomenstalk.com/5-beautiful-reasons-to-be-pretty-in-pink/)
-- [Your Complete Guide to Non-Invasive Body Contourin...](https://allwomenstalk.com/complete-guide-non-invasive-body-contouring/)
-- [3 Simple Tips on How to Look Your Best in Your Chr...](https://allwomenstalk.com/how-to-look-best-on-christmas-card-photos/)
-- [How to Be Confident and Beautiful ...](https://beauty.allwomenstalk.com/how-to-be-confident-and-beautiful/)
-- [20 Tips for Good Posture to Improve Your Looks Ins...](https://health.allwomenstalk.com/tips-for-good-posture-improve-looks/)
-- [7 Reasons to Feel Good about Yourself ...](https://health.allwomenstalk.com/reasons-to-feel-good-about-yourself/)
-- [9 Wonderfully Effective Ways to Boost Your Self-Es...](https://lifestyle.allwomenstalk.com/wonderfully-effective-ways-to-boost-your-self-esteem/)
+- [7 Reasons to Feel Good about Yourself](https://health.allwomenstalk.com/reasons-to-feel-good-about-yourself/)
+- [9 Wonderfully Effective Ways to Boost Your Self-Esteem](https://lifestyle.allwomenstalk.com/wonderfully-effective-ways-to-boost-your-self-esteem/)
 
 ## Site Information
 

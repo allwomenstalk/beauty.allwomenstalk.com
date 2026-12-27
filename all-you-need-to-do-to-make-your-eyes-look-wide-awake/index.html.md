@@ -1,12 +1,12 @@
 ---
-title: "All You Need to do to Make Your Eyes Look Wide Awake ..."
-description: "Swap Your Black Mascara for a Blue Tinted One Instead; Use a Peach Colored Concealer in the Inner Corners of Your Underyes; Exfoliate when You Wake up"
+title: "All You Need to do to Make Your Eyes Look Wide Awake"
+description: "Even if you didn’t get enough sleep last night (or for several nights in a row), there is no reason to think you have to be stuck looking worn out and…"
 url: "https://beauty.allwomenstalk.com/all-you-need-to-do-to-make-your-eyes-look-wide-awake/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2023-02-01"
 ---
 
-# All You Need to do to Make Your Eyes Look Wide Awake ...
+# All You Need to do to Make Your Eyes Look Wide Awake
 
 Even if you didn’t get enough sleep last night (or for several nights in a row), there is no reason to think you have to be stuck looking worn out and droopy. You can do lots of things that will make your eyes look wide awake so that no one knows that you burned the midnight oil far too long last night. When you need some help looking wide awake, try one of these easy tips to help you out.
 
@@ -44,16 +44,16 @@ How do you look wide awake after a late night? Think you’ll try any of these t
 
 - [riche stylo always pearly](https://makeup.allwomenstalk.com/secrets-girls-with-gorgeous-makeup-wont-tell-you/)
 - [nose lashes](https://beauty.allwomenstalk.com/things-you-need-to-do-for-long-lashes/)
-- [riche le stylo smoky shadow primped and previous](https://makeup.allwomenstalk.com/how-to-wear-smokey-eyes-as-told-by-celebs/)
-- [infographic about makeup](https://makeup.allwomenstalk.com/youll-be-blown-away-by-these-makeup-infographics/)
-- [loreal color riche le stylo eye shadow vegas](https://makeup.allwomenstalk.com/how-to-look-drop-dead-gorgeous-in-your-matte-makeup/)
 - [make up colorful](https://makeup.allwomenstalk.com/gorgeous-ways-to-add-some-color-to-your-face/)
-- [makeup for red dress black girl](https://makeup.allwomenstalk.com/makeup-looks-for-low-maintenance-girls/)
 - [how to use color oops](https://hair.allwomenstalk.com/dont-panic-heres-how-to-fix-that-bad-hair-color/)
-- [makeup techniques](https://makeup.allwomenstalk.com/how-to-practice-and-perfect-your-makeup-techniques/)
 - [learn how to do your makeup](https://makeup.allwomenstalk.com/a-video-for-women-who-have-never-learned-how-to-do-makeup/)
-- [8 Items You Need to Create Dramatic Eyes ...](https://makeup.allwomenstalk.com/8-items-you-need-to-create-dramatic-eyes/)
-- [7 Makeup Tricks for Larger Eyes ...](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)
+- [infographic about makeup](https://makeup.allwomenstalk.com/youll-be-blown-away-by-these-makeup-infographics/)
+- [riche le stylo smoky shadow primped and previous](https://makeup.allwomenstalk.com/how-to-wear-smokey-eyes-as-told-by-celebs/)
+- [makeup for red dress black girl](https://makeup.allwomenstalk.com/makeup-looks-for-low-maintenance-girls/)
+- [loreal color riche le stylo eye shadow vegas](https://makeup.allwomenstalk.com/how-to-look-drop-dead-gorgeous-in-your-matte-makeup/)
+- [makeup techniques](https://makeup.allwomenstalk.com/how-to-practice-and-perfect-your-makeup-techniques/)
+- [8 Items You Need to Create Dramatic Eyes](https://makeup.allwomenstalk.com/8-items-you-need-to-create-dramatic-eyes/)
+- [7 Makeup Tricks for Larger Eyes](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)
 
 ## Site Information
 

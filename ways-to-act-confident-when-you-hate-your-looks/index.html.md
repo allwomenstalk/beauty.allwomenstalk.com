@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Act Confident when You Hate Your Looks ..."
-description: "Redirect Focus Away from Flaws; Befriend Positive Buddies; Play Pretend; Conceal, Don't Feel; Celebrity Copycat"
+title: "7 Ways to Act Confident when You Hate Your Looks"
+description: "When you're trying to get your crush's attention, you're told to act confident. When you're trying to land your dream job, you're told to act confident."
 url: "https://beauty.allwomenstalk.com/ways-to-act-confident-when-you-hate-your-looks/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Act Confident when You Hate Your Looks ...
+# 7 Ways to Act Confident when You Hate Your Looks
 
 When you're trying to get your crush's attention, you're told to act confident. When you're trying to land your dream job, you're told to act confident. "Act confident" is the biggest tip that ladies are offered, but it's pretty difficult to do when you're not comfortable with your appearance. If you can't see your beauty when you look in the mirror, here are a few ways to act confident when you hate your looks:
 
@@ -42,18 +42,18 @@ Confidence is hard to fake, but even harder to actually possess. However, with a
 
 ## Related Posts
 
-- [If You Want to Nail the Classic Look, This is What...](https://fashion.allwomenstalk.com/if-you-want-to-nail-the-classic-look-this-is-what-you-should-see/)
 - [how to look good without makeup](https://skincare.allwomenstalk.com/yes-you-can-look-good-without-makeup-heres-how/)
-- [Stress Less to Improve Your Looks ...](https://beauty.allwomenstalk.com/stress-less-to-improve-your-looks/)
-- [7 Little Secrets That Will Make Others Lust for Yo...](https://makeup.allwomenstalk.com/little-secrets-that-will-make-others-lust-for-your-blush/)
-- [Ways You're Body-shaming Yourself without Even Rea...](https://inspiration.allwomenstalk.com/ways-youre-body-shaming-yourself-without-even-realizing-it/)
-- [Here's 13 Ways You Can Flaunt That Sexy Back This ...](https://fashion.allwomenstalk.com/heres-ways-you-can-flaunt-that-sexy-back-this-spring/)
-- [Follow These Inspirational Tips to Find Acceptance...](https://inspiration.allwomenstalk.com/follow-these-inspirational-tips-to-find-acceptance-with-your-figure/)
+- [7 Little Secrets That Will Make Others Lust for Your Blush](https://makeup.allwomenstalk.com/little-secrets-that-will-make-others-lust-for-your-blush/)
 - [is shyness unattractive](https://inspiration.allwomenstalk.com/stop-self-criticism-ugly-things-about-yourself-that-are-actually-beautiful/)
-- [Here's How to Alter Your Perception of Yourself .....](https://inspiration.allwomenstalk.com/stop-assuming-youre-not-good-enough-heres-how-to-alter-your-perception-of-yourself/)
-- [9 Really Simple Tips for Looking Thinner ...](https://fashion.allwomenstalk.com/really-simple-tips-for-looking-thinner/)
-- [7 Ways to Be More Confident ...](https://health.allwomenstalk.com/ways-to-be-more-confident/)
-- [7 Ways to Radiate Killer Confidence ...](https://lifestyle.allwomenstalk.com/ways-to-radiate-killer-confidence/)
+- [Here's 13 Ways You Can Flaunt That Sexy Back This Spring](https://fashion.allwomenstalk.com/heres-ways-you-can-flaunt-that-sexy-back-this-spring/)
+- [Here's How to Alter Your Perception of Yourself](https://inspiration.allwomenstalk.com/stop-assuming-youre-not-good-enough-heres-how-to-alter-your-perception-of-yourself/)
+- [Follow These Inspirational Tips to Find Acceptance with Your Figure](https://inspiration.allwomenstalk.com/follow-these-inspirational-tips-to-find-acceptance-with-your-figure/)
+- [Ways You're Body-shaming Yourself without Even Realizing It](https://inspiration.allwomenstalk.com/ways-youre-body-shaming-yourself-without-even-realizing-it/)
+- [If You Want to Nail the Classic Look, This is What You Should See](https://fashion.allwomenstalk.com/if-you-want-to-nail-the-classic-look-this-is-what-you-should-see/)
+- [9 Really Simple Tips for Looking Thinner](https://fashion.allwomenstalk.com/really-simple-tips-for-looking-thinner/)
+- [Stress Less to Improve Your Looks](https://beauty.allwomenstalk.com/stress-less-to-improve-your-looks/)
+- [7 Ways to Be More Confident](https://health.allwomenstalk.com/ways-to-be-more-confident/)
+- [7 Ways to Radiate Killer Confidence](https://lifestyle.allwomenstalk.com/ways-to-radiate-killer-confidence/)
 
 ## Site Information
 

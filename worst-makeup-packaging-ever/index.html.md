@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Makeup Packaging Ever ..."
-description: "Urban Decay Book of Shadows; The Balm Hot Mama Shadow/Blush; Dr. Jart+ Premium Beauty Balm SPF 45 PA+++; Stila Lip Glaze; Urban Decay Primer Potion"
+title: "7 Worst Makeup Packaging Ever"
+description: "Have you ever picked up a beauty product that you ended up loving only to discover that it has the worst makeup packaging ever?!"
 url: "https://beauty.allwomenstalk.com/worst-makeup-packaging-ever/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Worst Makeup Packaging Ever ...
+# 7 Worst Makeup Packaging Ever
 
 Have you ever picked up a beauty product that you ended up loving only to discover that it has the [worst makeup](https://makeup.allwomenstalk.com/worst-makeup-brands-out-there/) packaging ever?! I can think of quite a few products that I have where I just could not figure out how the brand came up with its crazy containers! There are lots of beauty brands out there who try to think outside the box with innovative packaging only for it to be a big fat fail! Check out my list of the worst beauty packaging and see if you agree.
 
@@ -54,22 +54,20 @@ Yikes, loose powders and pigment usually make for a mess but this diamond powder
 
 Have you had any run-ins with beauty products that had the worst makeup packaging? I know makeup brands want to make their products stand out by creating new and unique packaging but I really don’t want to give up convenience and ease of use for a wildly different package! What do you think, if you loved the makeup would you mind awkward or bad packaging? What beauty product do you think has bad packaging?
 
-Top Image Source: [nataliavodianovafan.wordpress.com](https://nataliavodianovafan.wordpress.com/2011/12/16/ad-campaigns-guerlain-ss-2012-noir-g-mascara/)
-
 ## Related Posts
 
-- [independent makeup](https://makeup.allwomenstalk.com/independent-makeup-brands-you-must-try/)
 - [functioning beauty](https://beauty.allwomenstalk.com/incredibly-multi-functioning-beauty-products/)
 - [pink eyeshadow on brown eyes](https://makeup.allwomenstalk.com/beautiful-eyeshadows-for-dark-brown-eyes/)
+- [le smoky endless](https://makeup.allwomenstalk.com/great-eyeshadow-palettes/)
+- [paris riche smoky eye shadow twist](https://makeup.allwomenstalk.com/incredible-eyeshadow-must-haves-for-fall/)
+- [best mascara for short lashes sephora](https://makeup.allwomenstalk.com/amazing-mascaras-for-short-eyelashes/)
 - [color le shadow avant azure](https://beauty.allwomenstalk.com/chic-cobalt-blue-beauty-buys/)
 - [cosmetixclub](https://makeup.allwomenstalk.com/worst-makeup-brands-out-there/)
-- [le smoky endless](https://makeup.allwomenstalk.com/great-eyeshadow-palettes/)
+- [independent makeup](https://makeup.allwomenstalk.com/independent-makeup-brands-you-must-try/)
 - [best all in one makeup palettes](https://makeup.allwomenstalk.com/pretty-multipurpose-makeup-palettes-to-try/)
 - [is silicone primer good for oily skin](https://makeup.allwomenstalk.com/makeup-primers-without-silicone/)
-- [best mascara for short lashes sephora](https://makeup.allwomenstalk.com/amazing-mascaras-for-short-eyelashes/)
-- [paris riche smoky eye shadow twist](https://makeup.allwomenstalk.com/incredible-eyeshadow-must-haves-for-fall/)
-- [8 Quirky Cosmetics Cases ...](https://makeup.allwomenstalk.com/quirky-cosmetics-cases/)
-- [8 Essential Makeup Accessories ...](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
+- [8 Quirky Cosmetics Cases](https://makeup.allwomenstalk.com/quirky-cosmetics-cases/)
+- [8 Essential Makeup Accessories](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
 
 ## Site Information
 

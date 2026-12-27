@@ -1,12 +1,12 @@
 ---
-title: "9 Luxurious Bath Salts on Etsy That Will Have Your Body Thank You ..."
-description: "Andaloo Home + Bath + Body; Barefoot Apothecary; Wild Botanicals; Little Flower Soap Co; Herbolution"
+title: "9 Luxurious Bath Salts on Etsy That Will Have Your Body Thank You"
+description: "My latest addiction has been buying some very unique, handmade botanical bath salts on Etsy."
 url: "https://beauty.allwomenstalk.com/luxurious-bath-salts-on-etsy-that-will-have-your-body-thank-you/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 9 Luxurious Bath Salts on Etsy That Will Have Your Body Thank You ...
+# 9 Luxurious Bath Salts on Etsy That Will Have Your Body Thank You
 
 My latest addiction has been buying some very unique, handmade botanical bath salts on Etsy. I don’t know about you, but I just love, love, love to run a nice bubble bath and add some amazing scents to it like lavender, rose, or vanilla. But I recently discovered these botanical bath salts which also contain dried botanicals like rose petals and lavender buds, as well as some skin loving oils like vitamin A and jojoba oil. Ah, so dreamy! And so I thought I would share some of my findings with you so next time you feel inspired to buy something truly worthy of your Friday night "me time" you will consider some of these amazing bath salts on Etsy.
 
@@ -59,18 +59,18 @@ Pretty amazing, aren’t they? I love my alone time and if I have a Friday night
 
 ## Related Posts
 
-- [glamglow reviews dermatologist](https://skincare.allwomenstalk.com/amazing-mud-masks-for-radiant-looking-skin/)
-- [alpha hydroxy acid skin benefits](https://skincare.allwomenstalk.com/fantastic-benefits-of-alpha-hydroxy-acid-for-my-skin/)
-- [what you need for a relaxing bath](https://beauty.allwomenstalk.com/essentials-for-a-perfect-and-relaxing-bath/)
-- [dermascope magazine](https://skincare.allwomenstalk.com/informative-skincare-publications-youre-sure-to-learn-something-from/)
 - [cheap acne treatments that work](https://skincare.allwomenstalk.com/best-bargain-acne-treatments/)
-- [does one size fit all](https://skincare.allwomenstalk.com/reasons-why-skincare-isnt-one-size-fits-all/)
-- [homemade oil cleanser](https://beauty.allwomenstalk.com/homemade-beauty-products-for-top-to-toe-tlc/)
+- [glamglow reviews dermatologist](https://skincare.allwomenstalk.com/amazing-mud-masks-for-radiant-looking-skin/)
 - [the body shop about](https://beauty.allwomenstalk.com/reasons-to-shop-at-the-body-shop/)
 - [why handmade soap is best](https://health.allwomenstalk.com/reasons-to-use-handmade-soap/)
+- [alpha hydroxy acid skin benefits](https://skincare.allwomenstalk.com/fantastic-benefits-of-alpha-hydroxy-acid-for-my-skin/)
+- [dermascope magazine](https://skincare.allwomenstalk.com/informative-skincare-publications-youre-sure-to-learn-something-from/)
 - [emmenice](https://skincare.allwomenstalk.com/things-to-know-about-probiotics-in-skincare/)
-- [10 Amazing LUSH Products for Your Bath ...](https://skincare.allwomenstalk.com/10-amazing-lush-products-for-your-bath/)
-- [8 Luxurious Body Lotions ...](https://skincare.allwomenstalk.com/8-luxurious-body-lotions/)
+- [homemade oil cleanser](https://beauty.allwomenstalk.com/homemade-beauty-products-for-top-to-toe-tlc/)
+- [does one size fit all](https://skincare.allwomenstalk.com/reasons-why-skincare-isnt-one-size-fits-all/)
+- [what you need for a relaxing bath](https://beauty.allwomenstalk.com/essentials-for-a-perfect-and-relaxing-bath/)
+- [10 Amazing LUSH Products for Your Bath](https://skincare.allwomenstalk.com/10-amazing-lush-products-for-your-bath/)
+- [8 Luxurious Body Lotions](https://skincare.allwomenstalk.com/8-luxurious-body-lotions/)
 
 ## Site Information
 

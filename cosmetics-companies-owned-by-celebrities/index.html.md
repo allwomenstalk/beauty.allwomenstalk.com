@@ -1,12 +1,12 @@
 ---
-title: "7 Cosmetics Companies Owned by Celebrities ..."
-description: "Iman; Drew Barrymore; Salma Hayek; Mary-kate and Ashley; Cindy Crawford"
+title: "7 Cosmetics Companies Owned by Celebrities"
+description: "So just when you thought you'd been jealous enough of some famous celebrities (come on - riches, fashion, childhood dreams come true), I come up with 7…"
 url: "https://beauty.allwomenstalk.com/cosmetics-companies-owned-by-celebrities/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Cosmetics Companies Owned by Celebrities ...
+# 7 Cosmetics Companies Owned by Celebrities
 
 So just when you thought you'd been jealous enough of some famous celebrities (come on - riches, fashion, childhood dreams come true), I come up with 7 cosmetics companies owned by celebrities to make you even more green with envy. Okay, maybe it’s just me, but who wouldn’t want their own beauty company? The chance to create your dream products? Well, here are 7 cosmetics companies owned by celebrities to pique your interest, or make you jealous.
 
@@ -57,17 +57,17 @@ So there you have it, a list to make many beauty junkies jealous (come on I can�
 ## Related Posts
 
 - [color riche stylo shadow hollywood](https://makeup.allwomenstalk.com/incredible-makeup-items-you-will-fall-in-love-with/)
-- [7 Minty Beauty Products That Are Awesome ...](https://beauty.allwomenstalk.com/minty-beauty-products-that-are-awesome/)
-- [7 Trial Sized Beauty Products to Always Have aroun...](https://beauty.allwomenstalk.com/trial-sized-beauty-products-to-always-have-around/)
-- [this cool guy my gardener met yesterday configures...](https://makeup.allwomenstalk.com/prime-products-for-your-lashes/)
-- [7 Best Products for Your Eyebrows ...](https://makeup.allwomenstalk.com/best-products-for-your-eyebrows/)
+- [7 Minty Beauty Products That Are Awesome](https://beauty.allwomenstalk.com/minty-beauty-products-that-are-awesome/)
+- [7 Trial Sized Beauty Products to Always Have around](https://beauty.allwomenstalk.com/trial-sized-beauty-products-to-always-have-around/)
+- [this cool guy my gardener met yesterday configures the cat-woman to be able to make toast explode.](https://makeup.allwomenstalk.com/prime-products-for-your-lashes/)
+- [7 Purple Beauty Products You Must Try](https://beauty.allwomenstalk.com/purple-beauty-products-you-must-try/)
 - [beauty in the pot hacks](https://makeup.allwomenstalk.com/clever-beauty-product-container-hacks-you-must-try/)
-- [7 Stunning Eyeliners for Summer That You Need Now!](https://makeup.allwomenstalk.com/stunning-eyeliners-for-summer-that-you-need-now/)
 - [loreal le stylo shadow emerald](https://makeup.allwomenstalk.com/green-beauty-products-that-will-totally-make-you-smile/)
-- [7 Purple Beauty Products You Must Try ...](https://beauty.allwomenstalk.com/purple-beauty-products-you-must-try/)
+- [7 Best Products for Your Eyebrows](https://makeup.allwomenstalk.com/best-products-for-your-eyebrows/)
+- [7 Stunning Eyeliners for Summer That You Need Now!](https://makeup.allwomenstalk.com/stunning-eyeliners-for-summer-that-you-need-now/)
 - [mangapanda-blog.com highlighting your beauty](https://makeup.allwomenstalk.com/new-drugstore-beauty-buys-to-pick-up-for-the-summer/)
-- [7 Hot New Makeup Products to Try ...](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
-- [7 New Makeup Products of This Season ...](https://makeup.allwomenstalk.com/new-makeup-products-of-this-season/)
+- [7 Hot New Makeup Products to Try](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [7 New Makeup Products of This Season](https://makeup.allwomenstalk.com/new-makeup-products-of-this-season/)
 
 ## Site Information
 

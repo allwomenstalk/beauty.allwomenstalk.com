@@ -1,12 +1,12 @@
 ---
-title: "8 Color Tips for Different Complexions ..."
-description: "Wearing the Right Colors Affect Beauty Perception; Neutral is Easiest; Cool is Common; Warm is Nice; Cool Wears Jewel Tones"
+title: "8 Color Tips for Different Complexions"
+description: "Before we examine our color tips for different complexions, it is important to remember that rules are meant to be broken."
 url: "https://beauty.allwomenstalk.com/color-tips-for-different-complexions/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 8 Color Tips for Different Complexions ...
+# 8 Color Tips for Different Complexions
 
 Before we examine our color tips for different complexions, it is important to remember that rules are meant to be broken. Just because the "rules" say that a color doesn't look good on you, doesn't mean that you can't look great in it. For some reason, we all have an "unruly" out-of-character color that we can pull off. It's fun to know you have a rule you can always break, isn't it? That being said, if you are curious as to what would compliment your complexion best, here are some color tips for different complexions that you can look at!
 
@@ -46,18 +46,18 @@ No matter your complexion, no matter your color, you are beautiful the way you w
 
 ## Related Posts
 
-- [7 Contouring and Highlighting Tips to Bring out Yo...](https://makeup.allwomenstalk.com/contouring-and-highlighting-tips-to-bring-out-your-best-features/)
-- [riche le stylo eye shadow eternal sunshine](https://makeup.allwomenstalk.com/promising-eye-makeup-commandments-to-follow-to-the-tee/)
-- [7 Makeup Tricks That Models Use ...](https://beauty.allwomenstalk.com/makeup-tricks-that-models-use/)
-- [10 Tutorials for the Most Iconic Makeup Looks ...](https://makeup.allwomenstalk.com/tutorials-for-the-most-iconic-makeup-looks/)
-- [makeup tips to make you look older](https://makeup.allwomenstalk.com/age-defying-makeup-tricks-that-anyone-can-master/)
+- [10 Tutorials for the Most Iconic Makeup Looks](https://makeup.allwomenstalk.com/tutorials-for-the-most-iconic-makeup-looks/)
+- [7 Makeup Tricks That Models Use](https://beauty.allwomenstalk.com/makeup-tricks-that-models-use/)
 - [paris riche stylo eye unforgettable](https://makeup.allwomenstalk.com/ways-to-make-your-makeup-last-longer/)
-- [7 Ways to Keep Your Makeup Fresh for as Long as Po...](https://makeup.allwomenstalk.com/ways-to-keep-your-makeup-fresh-for-as-long-as-possible/)
-- [7 Important Things You Should Know about Permanent...](https://beauty.allwomenstalk.com/important-things-you-should-know-about-permanent-makeup/)
-- [7 Note-Worthy Makeup Trends That Still Haven't Die...](https://makeup.allwomenstalk.com/note-worthy-makeup-trends-that-still-havent-died/)
-- [7 Ways to Make Your Makeup Last Longer ...](https://makeup.allwomenstalk.com/ways-to-make-your-makeup-last-longer-2/)
-- [8 Summer Beauty Tips ...](https://skincare.allwomenstalk.com/summer-beauty-tips/)
-- [8 Tips for Fabulous Evening Makeup ...](https://makeup.allwomenstalk.com/tips-for-fabulous-evening-makeup/)
+- [7 Ways to Make Your Makeup Last Longer](https://makeup.allwomenstalk.com/ways-to-make-your-makeup-last-longer-2/)
+- [7 Note-Worthy Makeup Trends That Still Haven't Died](https://makeup.allwomenstalk.com/note-worthy-makeup-trends-that-still-havent-died/)
+- [7 Ways to Keep Your Makeup Fresh for as Long as Possible](https://makeup.allwomenstalk.com/ways-to-keep-your-makeup-fresh-for-as-long-as-possible/)
+- [7 Important Things You Should Know about Permanent Makeup](https://beauty.allwomenstalk.com/important-things-you-should-know-about-permanent-makeup/)
+- [riche le stylo eye shadow eternal sunshine](https://makeup.allwomenstalk.com/promising-eye-makeup-commandments-to-follow-to-the-tee/)
+- [7 Contouring and Highlighting Tips to Bring out Your Best Features](https://makeup.allwomenstalk.com/contouring-and-highlighting-tips-to-bring-out-your-best-features/)
+- [makeup tips to make you look older](https://makeup.allwomenstalk.com/age-defying-makeup-tricks-that-anyone-can-master/)
+- [8 Summer Beauty Tips](https://skincare.allwomenstalk.com/summer-beauty-tips/)
+- [8 Tips for Fabulous Evening Makeup](https://makeup.allwomenstalk.com/tips-for-fabulous-evening-makeup/)
 
 ## Site Information
 

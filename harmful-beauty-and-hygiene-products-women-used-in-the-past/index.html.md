@@ -1,12 +1,12 @@
 ---
-title: "7 Harmful Beauty and Hygiene Products Women Used in the past ..."
-description: "Lysol as Intimate Hygiene Product; Rely Tampons; Lash Lure; Stillman’s Freckle/Bleaching Cream; Anti-Mole"
+title: "7 Harmful Beauty and Hygiene Products Women Used in the past"
+description: "Harmful beauty and hygiene products were pretty much a standard occurrence in a pre-FDA world."
 url: "https://beauty.allwomenstalk.com/harmful-beauty-and-hygiene-products-women-used-in-the-past/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Harmful Beauty and Hygiene Products Women Used in the past ...
+# 7 Harmful Beauty and Hygiene Products Women Used in the past
 
 Harmful beauty and hygiene products were pretty much a standard occurrence in a pre-FDA world. The lack of control, standards and testing made it easy for any money-grubbing quack to mix up a dangerous concoction, get his ads published in the most prominent of magazines, grab the money and run as soon as the complaints started rolling in. A lot of people believe products had been much safer before all these new age fancy chemicals when, in fact, many people had to suffer so rules could be made. Think we have it bad? Take a look at all of these super harmful beauty and hygiene products our grandmas had to deal with:
 
@@ -44,18 +44,18 @@ Pretty shocking, isn’t it, ladies? Who could have thought so many harmful cosm
 
 ## Related Posts
 
-- [Beauty Tricks That Will Keep You Ahead of the Game...](https://beauty.allwomenstalk.com/beauty-tricks-to-keep-you-ahead-of-the-game/)
-- [7 Great Beauty Tips You Can't Live without ...](https://beauty.allwomenstalk.com/great-beauty-tips-you-cant-live-without/)
-- [7 Glorious anti-Aging Secrets for Your Most Beauti...](https://beauty.allwomenstalk.com/glorious-anti-aging-secrets-for-your-most-beautiful-self/)
-- [Important Things to Incorporate in to Your Spring ...](https://beauty.allwomenstalk.com/important-things-to-incorporate-in-to-your-spring-beauty-regime/)
 - [riche le smoky bottomless](https://beauty.allwomenstalk.com/tricks-to-simplifying-your-beauty-routine-this-year/)
-- [Beauty Tips You Need to Know to Put Your Best Face...](https://beauty.allwomenstalk.com/beauty-tips-you-need-to-know/)
-- [7 Simple and Smart Beauty Uses of Baking Soda ...](https://beauty.allwomenstalk.com/simple-and-smart-beauty-uses-of-baking-soda/)
-- [7 French Beauty Tips You Should Absolutely Copy .....](https://beauty.allwomenstalk.com/french-beauty-tips-you-should-absolutely-copy/)
-- [7 Beauty Oils You Need to Know about ...](https://beauty.allwomenstalk.com/beauty-oils-you-need-to-know-about/)
-- [7 Bridal Beauty Blunders to Be Sure to Avoid ...](https://wedding.allwomenstalk.com/bridal-beauty-blunders-to-be-sure-to-avoid/)
-- [7 Best Skin Care Products for Young Women ...](https://allwomenstalk.com/7-best-skin-care-products-for-young-women/)
-- [9 Harmful Ingredients in Cosmetic and Personal Car...](https://allwomenstalk.com/9-harmful-ingredients-in-cosmetic-and-personal-care-products/)
+- [7 Great Beauty Tips You Can't Live without](https://beauty.allwomenstalk.com/great-beauty-tips-you-cant-live-without/)
+- [7 Glorious anti-Aging Secrets for Your Most Beautiful Self](https://beauty.allwomenstalk.com/glorious-anti-aging-secrets-for-your-most-beautiful-self/)
+- [Beauty Tricks That Will Keep You Ahead of the Game](https://beauty.allwomenstalk.com/beauty-tricks-to-keep-you-ahead-of-the-game/)
+- [Important Things to Incorporate in to Your Spring Beauty Regime](https://beauty.allwomenstalk.com/important-things-to-incorporate-in-to-your-spring-beauty-regime/)
+- [Beauty Tips You Need to Know to Put Your Best Face Forward](https://beauty.allwomenstalk.com/beauty-tips-you-need-to-know/)
+- [7 Beauty Oils You Need to Know about](https://beauty.allwomenstalk.com/beauty-oils-you-need-to-know-about/)
+- [7 Bridal Beauty Blunders to Be Sure to Avoid](https://wedding.allwomenstalk.com/bridal-beauty-blunders-to-be-sure-to-avoid/)
+- [7 French Beauty Tips You Should Absolutely Copy](https://beauty.allwomenstalk.com/french-beauty-tips-you-should-absolutely-copy/)
+- [7 Simple and Smart Beauty Uses of Baking Soda](https://beauty.allwomenstalk.com/simple-and-smart-beauty-uses-of-baking-soda/)
+- [7 Best Skin Care Products for Young Women](https://allwomenstalk.com/7-best-skin-care-products-for-young-women/)
+- [9 Harmful Ingredients in Cosmetic and Personal Care Products](https://allwomenstalk.com/9-harmful-ingredients-in-cosmetic-and-personal-care-products/)
 
 ## Site Information
 

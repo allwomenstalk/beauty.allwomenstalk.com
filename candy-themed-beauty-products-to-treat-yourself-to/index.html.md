@@ -1,12 +1,12 @@
 ---
-title: "9 Candy Themed Beauty Products to Treat Yourself to ..."
-description: "Philosophy I Love Candy Corn Shampoo, Shower Gel & Bubble Bath; Cotton Candy Body Spray by Body Fantasies"
+title: "9 Candy Themed Beauty Products to Treat Yourself to"
+description: "Candy themed beauty products are a fun and guilt-free way to enjoy all the girly colors and scents of our favorite sweets!"
 url: "https://beauty.allwomenstalk.com/candy-themed-beauty-products-to-treat-yourself-to/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Candy Themed Beauty Products to Treat Yourself to ...
+# 9 Candy Themed Beauty Products to Treat Yourself to
 
 Candy themed beauty products are a fun and guilt-free way to enjoy all the girly colors and scents of our favorite sweets! With Halloween candy still in the house, I thought this would be a great way for us to enjoy some of the sweetest and most tempting treats minus the cavities and calories. Check out this list of 9 candy themed beauty products to treat yourself to ASAP!
 
@@ -66,22 +66,20 @@ Nerds are a classic American candy and now you can enjoy these candy themed beau
 
 Candy themed beauty products can offer us all the things we love about candy minus all the calories, tooth aches and sugar lows! Spoil yourself rotten with one or some of these cosmetic confections whenever you want to sweeten your look or just indulge your senses! Do you like candy themed beauty products? What product is your favorite?
 
-Top Image Source: [tumblr.com](https://martas-wonderland.tumblr.com/)
-
 ## Related Posts
 
-- [chanel makeup review](https://makeup.allwomenstalk.com/top-chanel-makeup-products-i-love/)
-- [affordable eyeshadow](https://makeup.allwomenstalk.com/affordable-eyeshadow-palettes-youve-got-to-have/)
-- [best drugstore brand eyeliner](https://makeup.allwomenstalk.com/cheaper-drugstore-makeup-alternatives/)
-- [eyebrow guide tool](https://beauty.allwomenstalk.com/best-eyebrow-grooming-tools/)
-- [luxury eyeshadow](https://makeup.allwomenstalk.com/best-luxury-eye-shadows/)
-- [tarina tarantino sparklicity shimmer dust](https://makeup.allwomenstalk.com/glittery-makeup-products/)
-- [celebrities makeup looks](https://makeup.allwomenstalk.com/new-celebrity-makeup-looks-to-steal-this-season/)
-- [beauty books](https://beauty.allwomenstalk.com/best-beauty-books-to-buy-right-now/)
-- [paris stylo eye shadow bottomless](https://makeup.allwomenstalk.com/colored-eyeliners-to-wear-this-fall/)
 - [loreal paris eyeshadow mega palette neon skirt](https://makeup.allwomenstalk.com/best-gifts-for-makeup-lover/)
-- [7 New Beauty Products to Treat Yourself to ...](https://allwomenstalk.com/7-new-beauty-products-to-treat-yourself-to/)
-- [9 High-end Beauty Products That Are Actually Worth...](https://beauty.allwomenstalk.com/high-end-beauty-products-that-are-actually-worth-the-price/)
+- [tarina tarantino sparklicity shimmer dust](https://makeup.allwomenstalk.com/glittery-makeup-products/)
+- [affordable eyeshadow](https://makeup.allwomenstalk.com/affordable-eyeshadow-palettes-youve-got-to-have/)
+- [celebrities makeup looks](https://makeup.allwomenstalk.com/new-celebrity-makeup-looks-to-steal-this-season/)
+- [chanel makeup review](https://makeup.allwomenstalk.com/top-chanel-makeup-products-i-love/)
+- [luxury eyeshadow](https://makeup.allwomenstalk.com/best-luxury-eye-shadows/)
+- [paris stylo eye shadow bottomless](https://makeup.allwomenstalk.com/colored-eyeliners-to-wear-this-fall/)
+- [eyebrow guide tool](https://beauty.allwomenstalk.com/best-eyebrow-grooming-tools/)
+- [best drugstore brand eyeliner](https://makeup.allwomenstalk.com/cheaper-drugstore-makeup-alternatives/)
+- [beauty books](https://beauty.allwomenstalk.com/best-beauty-books-to-buy-right-now/)
+- [7 New Beauty Products to Treat Yourself to](https://allwomenstalk.com/7-new-beauty-products-to-treat-yourself-to/)
+- [9 High-end Beauty Products That Are Actually Worth the Price](https://beauty.allwomenstalk.com/high-end-beauty-products-that-are-actually-worth-the-price/)
 
 ## Site Information
 

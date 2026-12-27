@@ -1,12 +1,12 @@
 ---
-title: "Marilyn Monroe Still Inspires with Her Timeless Beauty Advice ..."
-description: "Make Your Face Shine; Be Imperfect; Embrace What You Have; Wear Moisturizer; Wear Red Lipstick"
+title: "Marilyn Monroe Still Inspires with Her Timeless Beauty Advice"
+description: "There are so many nuggets of beauty advice from Marilyn Monroe! She may have died young, but she left her legacy behind."
 url: "https://beauty.allwomenstalk.com/inspiring-bits-of-beauty-advice-from-marilyn-monroe/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Marilyn Monroe Still Inspires with Her Timeless Beauty Advice ...
+# Marilyn Monroe Still Inspires with Her Timeless Beauty Advice
 
 There are so many nuggets of beauty advice from Marilyn Monroe! She may have died young, but she left her legacy behind. There are loads and loads of her quotes all over the place and most of them show just how smart and fantastic she was. She might not have been the current standard of beauty, which is often a size 0, but I think her curves are lovely and I wish that times hadn’t changed so much. Check out these little bits of beauty advice from Marilyn Monroe and you’ll start seeing beauty in a whole new light.
 
@@ -43,17 +43,17 @@ Don’t you think Marilyn Monroe was one of the most beautiful people of her tim
 ## Related Posts
 
 - [model with thick eyebrows cara](https://beauty.allwomenstalk.com/timeless-beauty-looks-thatll-always-be-in-style/)
-- [skincare infographics](https://beauty.allwomenstalk.com/helpful-beauty-infographics-to-pore-over/)
 - [eco friendly beauty tips](https://beauty.allwomenstalk.com/amazing-eco-friendly-beauty-tips/)
-- [setting powder as dry shampoo](https://beauty.allwomenstalk.com/uses-for-baby-powder-in-your-beauty-routine/)
-- [women with beautiful hair](https://beauty.allwomenstalk.com/beauty-tips-for-women-with-dark-hair/)
 - [splendid beauty salon](https://beauty.allwomenstalk.com/splendid-beauty-tips-for-redheads/)
+- [skincare infographics](https://beauty.allwomenstalk.com/helpful-beauty-infographics-to-pore-over/)
 - [uses of wax](https://beauty.allwomenstalk.com/uses-for-wax-in-the-beauty-industry/)
-- [books about cosmetology](https://books.allwomenstalk.com/must-read-books-for-a-career-in-the-beauty-industry/)
-- [melissa mccarthy ginger](https://beauty.allwomenstalk.com/beauty-lessons-we-can-learn-from-melissa-mccarthy/)
+- [women with beautiful hair](https://beauty.allwomenstalk.com/beauty-tips-for-women-with-dark-hair/)
 - [aerosmith fashion](https://beauty.allwomenstalk.com/beauty-secrets-from-aerosmiths-steven-tyler/)
-- [Beauty Tips from the Pros ...](https://allwomenstalk.com/beauty-tips-from-the-pros/)
-- [8 Makeup Tips from Celebrity Icons ...](https://makeup.allwomenstalk.com/makeup-tips-from-celebrity-icons/)
+- [melissa mccarthy ginger](https://beauty.allwomenstalk.com/beauty-lessons-we-can-learn-from-melissa-mccarthy/)
+- [setting powder as dry shampoo](https://beauty.allwomenstalk.com/uses-for-baby-powder-in-your-beauty-routine/)
+- [books about cosmetology](https://books.allwomenstalk.com/must-read-books-for-a-career-in-the-beauty-industry/)
+- [Beauty Tips from the Pros](https://allwomenstalk.com/beauty-tips-from-the-pros/)
+- [8 Makeup Tips from Celebrity Icons](https://makeup.allwomenstalk.com/makeup-tips-from-celebrity-icons/)
 
 ## Site Information
 

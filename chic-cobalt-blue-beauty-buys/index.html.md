@@ -1,12 +1,12 @@
 ---
-title: "8 Chic Cobalt Blue Beauty Buys ..."
-description: "Stila Smudge Pots; Makeup Forever Aqua Cream; Dior Diorshow Mascara; Nails Inc. Nail Polish; NARS Duo Eyeshadow"
+title: "8 Chic Cobalt Blue Beauty Buys"
+description: "Cobalt blue beauty products might have you conjuring up images of tragic 80s makeup , but if done right they can have you channeling the best runway…"
 url: "https://beauty.allwomenstalk.com/chic-cobalt-blue-beauty-buys/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Chic Cobalt Blue Beauty Buys ...
+# 8 Chic Cobalt Blue Beauty Buys
 
 Cobalt blue beauty products might have you conjuring up images of tragic [80s makeup](https://allwomenstalk.com/5-tips-to-mastering-the-80s-make-up-revival/), but if done right they can have you channeling the best runway looks of the season. This bold and daring shade of blue is not for the faint-hearted, so proceed with caution! A little bit of this blue beauty look goes a long way. Have a look at the following products to see if there’s a cobalt blue beauty product for you.
 
@@ -60,22 +60,20 @@ Liquid liners and gels can all get a bit tricky. A pencil liner is perfect if yo
 
 If you’re going to give cobalt blue beauty products a shot, stick to the mantra of less is more. An application of blue liner or coat of blue mascara is enough to add serious impact to your look. Would you be willing to give a cobalt blue beauty product a go? If so, which one of these cobalt blue beauty products would you choose?
 
-Top Image Source: [blogspot.in](http://amandaandadrianne.blogspot.com/2012/09/fall-2012-makeup-trends.html)
-
 ## Related Posts
 
-- [is silicone primer good for oily skin](https://makeup.allwomenstalk.com/makeup-primers-without-silicone/)
 - [cosmetixclub](https://makeup.allwomenstalk.com/worst-makeup-brands-out-there/)
-- [chanel makeup review](https://makeup.allwomenstalk.com/top-chanel-makeup-products-i-love/)
-- [candy beauty shampoo](https://beauty.allwomenstalk.com/candy-themed-beauty-products-to-treat-yourself-to/)
 - [independent makeup](https://makeup.allwomenstalk.com/independent-makeup-brands-you-must-try/)
-- [loreal paris eyeshadow mega palette neon skirt](https://makeup.allwomenstalk.com/best-gifts-for-makeup-lover/)
 - [best all in one makeup palettes](https://makeup.allwomenstalk.com/pretty-multipurpose-makeup-palettes-to-try/)
+- [is silicone primer good for oily skin](https://makeup.allwomenstalk.com/makeup-primers-without-silicone/)
+- [candy beauty shampoo](https://beauty.allwomenstalk.com/candy-themed-beauty-products-to-treat-yourself-to/)
+- [loreal paris eyeshadow mega palette neon skirt](https://makeup.allwomenstalk.com/best-gifts-for-makeup-lover/)
 - [tarina tarantino sparklicity shimmer dust](https://makeup.allwomenstalk.com/glittery-makeup-products/)
-- [celebrities makeup looks](https://makeup.allwomenstalk.com/new-celebrity-makeup-looks-to-steal-this-season/)
 - [affordable eyeshadow](https://makeup.allwomenstalk.com/affordable-eyeshadow-palettes-youve-got-to-have/)
-- [8 Stylish Compacts ...](https://makeup.allwomenstalk.com/stylish-compacts/)
-- [8 Best Drugstore Beauty Products ...](https://makeup.allwomenstalk.com/best-drugstore-beauty-products-3/)
+- [celebrities makeup looks](https://makeup.allwomenstalk.com/new-celebrity-makeup-looks-to-steal-this-season/)
+- [chanel makeup review](https://makeup.allwomenstalk.com/top-chanel-makeup-products-i-love/)
+- [8 Stylish Compacts](https://makeup.allwomenstalk.com/stylish-compacts/)
+- [8 Best Drugstore Beauty Products](https://makeup.allwomenstalk.com/best-drugstore-beauty-products-3/)
 
 ## Site Information
 

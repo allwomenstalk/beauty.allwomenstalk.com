@@ -1,12 +1,12 @@
 ---
-title: "7 Stores That Sell Holiday Themed Beauty Products ..."
-description: "Bath and Body Works; Claire’s; Sephora; Ulta Beauty; Walgreens"
+title: "7 Stores That Sell Holiday Themed Beauty Products"
+description: "Holiday themed beauty products are super fun this time of year."
 url: "https://beauty.allwomenstalk.com/stores-that-sell-holiday-themed-beauty-products/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2023-12-14"
 ---
 
-# 7 Stores That Sell Holiday Themed Beauty Products ...
+# 7 Stores That Sell Holiday Themed Beauty Products
 
 Holiday themed beauty products are super fun this time of year. Whether you want something that smells like sugar cookies or candy canes, there are lots of stores that cater to that by stocking their shelves with limited time only products that you can only find during the holidays. These items make great gifts for friends, your kids’ teachers and the people you work with. Of course, holiday themed beauty products are great for adding to your own collection as well. Head to the following stores to indulge yourself.
 
@@ -42,18 +42,18 @@ Do you shop at these stores? I love them all and have purchased items at each of
 
 ## Related Posts
 
-- [7 Reasons to Spend Time in a Beauty Product Store ...](https://beauty.allwomenstalk.com/reasons-to-spend-time-in-a-beauty-product-store/)
-- [7 Hot Beauty Products You'll Want for 2015 ...](https://beauty.allwomenstalk.com/hot-beauty-products-youll-want-for/)
-- [7 Beauty Products You Absolutely Need on Your Nigh...](https://beauty.allwomenstalk.com/beauty-products-you-absolutely-need-on-your-night-stand/)
+- [The Unbelievable Evolution of Beauty Products](https://beauty.allwomenstalk.com/ways-beauty-products-have-improved-over-the-years/)
+- [7 Safe Uses for Expired Cosmetics](https://makeup.allwomenstalk.com/safe-uses-for-expired-cosmetics/)
+- [7 Hot Beauty Products You'll Want for 2015](https://beauty.allwomenstalk.com/hot-beauty-products-youll-want-for/)
+- [7 Things to Know before Ordering Beauty Products Online](https://beauty.allwomenstalk.com/things-to-know-before-ordering-beauty-products-online/)
 - [cosmetic pen](https://beauty.allwomenstalk.com/beauty-products-in-pen-form/)
+- [7 Beauty Products You Absolutely Need on Your Night Stand](https://beauty.allwomenstalk.com/beauty-products-you-absolutely-need-on-your-night-stand/)
 - [origins mascara](https://makeup.allwomenstalk.com/drugstore-mascaras-to-skip/)
-- [7 Safe Uses for Expired Cosmetics ...](https://makeup.allwomenstalk.com/safe-uses-for-expired-cosmetics/)
-- [The Unbelievable Evolution of Beauty Products ...](https://beauty.allwomenstalk.com/ways-beauty-products-have-improved-over-the-years/)
-- [It's Time to Branch out! New Makeup Products to Tr...](https://makeup.allwomenstalk.com/its-time-to-branch-out-new-makeup-products-to-try-this-spring/)
-- [7 Things to Know before Ordering Beauty Products O...](https://beauty.allwomenstalk.com/things-to-know-before-ordering-beauty-products-online/)
-- [Apps That Every Beauty Addict Must Have ...](https://apps.allwomenstalk.com/apps-that-every-beauty-addict-must-have/)
-- [7 New Beauty Products to Treat Yourself to ...](https://allwomenstalk.com/7-new-beauty-products-to-treat-yourself-to/)
-- [7 Best Beauty Buys ...](https://allwomenstalk.com/7-best-beauty-buys/)
+- [7 Reasons to Spend Time in a Beauty Product Store](https://beauty.allwomenstalk.com/reasons-to-spend-time-in-a-beauty-product-store/)
+- [It's Time to Branch out! New Makeup Products to Try This Spring](https://makeup.allwomenstalk.com/its-time-to-branch-out-new-makeup-products-to-try-this-spring/)
+- [Apps That Every Beauty Addict Must Have](https://apps.allwomenstalk.com/apps-that-every-beauty-addict-must-have/)
+- [7 New Beauty Products to Treat Yourself to](https://allwomenstalk.com/7-new-beauty-products-to-treat-yourself-to/)
+- [7 Best Beauty Buys](https://allwomenstalk.com/7-best-beauty-buys/)
 
 ## Site Information
 

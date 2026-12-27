@@ -1,12 +1,12 @@
 ---
-title: "10 CBD Beauty Products Worth Your Attention ..."
-description: "Kiehl’s Cannabis Sativa Seed Oil Herbal Concentrate; Josie Maran Skin Dope CBD Argan Oil; Cannuka CBD Cleansing Body Bar"
+title: "10 CBD Beauty Products Worth Your Attention"
+description: "The popularity of CBD infused and based products has grown from strength to strength in the last few years, and 2019 is set to continue in the same way."
 url: "https://beauty.allwomenstalk.com/cbd-beauty-products-worth-your-attention/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 10 CBD Beauty Products Worth Your Attention ...
+# 10 CBD Beauty Products Worth Your Attention
 
 The popularity of CBD infused and based products has grown from strength to strength in the last few years, and 2019 is set to continue in the same way. Here are ten of the **best CBD beauty products** that are worth your attention!
 
@@ -62,18 +62,18 @@ If you are the kind of person who likes to get beauty benefits as you sleep, the
 
 ## Related Posts
 
-- [Makeup for Darker Skins, Catwalk Catastrophe, Matt...](https://allwomenstalk.com/makeup-for-darker-skins-catwalk-catastrophe-matthew-williamson-perfumes/)
-- [Beauty Beat:  Mascara Madness!](https://allwomenstalk.com/beauty-beat-mascara-madness/)
-- [sephora sun kit](https://allwomenstalk.com/sephoras-sun-safety-kit/)
-- [Barbie Beauty ...](https://allwomenstalk.com/barbie-beauty/)
-- [Pure Pressed Minerals](https://allwomenstalk.com/pure-pressed-minerals/)
-- [mn eyeshadow palette](https://makeup.allwomenstalk.com/iconic-luxury-eyeshadow-palettes/)
-- [dominique mandonnaud](https://allwomenstalk.com/sephora-business-model-before-and-after-transformation/)
-- [everyday look makeup](https://makeup.allwomenstalk.com/must-have-makeup-items-for-that-everyday-look/)
-- [Coming Soon:  Prime Time Primer from Bare Escentua...](https://allwomenstalk.com/coming-soon-prime-time-primer-from-bare-escentuals/)
 - [fresh beauty headquarters](https://lifestyle.allwomenstalk.com/beauty-brand-headquarters-with-exquisite-interior-designs/)
-- [10 Classic Beauty Buys for 2010 ...](https://allwomenstalk.com/classic-beauty-buys-for/)
-- [8 Beauty Items It's Worth Spending More on ...](https://allwomenstalk.com/8-beauty-items-its-worth-spending-more-on/)
+- [everyday look makeup](https://makeup.allwomenstalk.com/must-have-makeup-items-for-that-everyday-look/)
+- [dominique mandonnaud](https://allwomenstalk.com/sephora-business-model-before-and-after-transformation/)
+- [mn eyeshadow palette](https://makeup.allwomenstalk.com/iconic-luxury-eyeshadow-palettes/)
+- [Makeup for Darker Skins, Catwalk Catastrophe, Matthew Williamson Perfumes](https://allwomenstalk.com/makeup-for-darker-skins-catwalk-catastrophe-matthew-williamson-perfumes/)
+- [Beauty Beat:  Mascara Madness!](https://allwomenstalk.com/beauty-beat-mascara-madness/)
+- [Pure Pressed Minerals](https://allwomenstalk.com/pure-pressed-minerals/)
+- [Barbie Beauty](https://allwomenstalk.com/barbie-beauty/)
+- [Coming Soon:  Prime Time Primer from Bare Escentuals](https://allwomenstalk.com/coming-soon-prime-time-primer-from-bare-escentuals/)
+- [sephora sun kit](https://allwomenstalk.com/sephoras-sun-safety-kit/)
+- [10 Classic Beauty Buys for 2010](https://allwomenstalk.com/classic-beauty-buys-for/)
+- [8 Beauty Items It's Worth Spending More on](https://allwomenstalk.com/8-beauty-items-its-worth-spending-more-on/)
 
 ## Site Information
 

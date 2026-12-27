@@ -1,12 +1,12 @@
 ---
-title: "20 Words to Update Your Beauty Vocab ..."
-description: "Babylights; Baking; Balayage; Beach Hair; Berry"
+title: "20 Words to Update Your Beauty Vocab"
+description: "Do you know your balayage from your undercut, your babylights from your lob?"
 url: "https://beauty.allwomenstalk.com/words-to-update-your-beauty-vocab/"
 category: "beauty"
-last_updated: "2026-12-21"
+last_updated: "2022-02-08"
 ---
 
-# 20 Words to Update Your Beauty Vocab ...
+# 20 Words to Update Your Beauty Vocab
 
 Do you know your balayage from your undercut, your babylights from your lob? It seems like all the latest beauty trends need their own little glossary, so we know exactly we're asking for at the salon and Sephora. Here's a handy primer... how many of these hashtag-worthy beauty words do you know?
 
@@ -133,18 +133,18 @@ Braids are still in, of course, and one of the prettiest is the waterfall.
 
 ## Related Posts
 
-- [Beauty Tips That Don't Require Any Products ...](https://beauty.allwomenstalk.com/beauty-tips-that-dont-require-any-products/)
-- [10 Ways to Use Coconut Oil to Feel Prettier ...](https://beauty.allwomenstalk.com/ways-to-use-coconut-oil-to-feel-prettier/)
-- [Life-changing Beauty Hacks You Never Knew You Need...](https://beauty.allwomenstalk.com/lifechanging-beauty-hacks-you-never-knew-you-needed/)
-- [The Best Beauty Tutorials from 2015 You'll Still L...](https://beauty.allwomenstalk.com/the-best-beauty-tutorials-from-youll-still-love-in/)
-- [How to Use Champagne for Beautiful Hair and Skin ....](https://skincare.allwomenstalk.com/how-to-use-champagne-for-beautiful-hair-and-skin/)
-- [How to Make Your Beauty Routine More Eco-Friendly ...](https://beauty.allwomenstalk.com/how-to-make-your-beauty-routine-more-eco-friendly/)
-- [How do You Use Epsom Salts in Your Beauty Routine?](https://beauty.allwomenstalk.com/how-do-you-use-epsom-salts-in-your-beauty-routine/)
-- [These Beauty Tips Will Make You Look Lovely in Les...](https://beauty.allwomenstalk.com/these-beauty-tips-will-make-you-look-lovely-in-less-time/)
+- [Beauty Tips That Don't Require Any Products](https://beauty.allwomenstalk.com/beauty-tips-that-dont-require-any-products/)
+- [How to Use Champagne for Beautiful Hair and Skin](https://skincare.allwomenstalk.com/how-to-use-champagne-for-beautiful-hair-and-skin/)
+- [These Beauty Tips Will Make You Look Lovely in Less Time ⏱](https://beauty.allwomenstalk.com/these-beauty-tips-will-make-you-look-lovely-in-less-time/)
 - [green tea hacks](https://beauty.allwomenstalk.com/everyday-beauty-hacks-using-green-tea/)
-- [The Truth about Beauty ...](https://beauty.allwomenstalk.com/the-truth-about-beauty/)
-- [10 Random Beauty Tricks You Didn't Know about ...](https://beauty.allwomenstalk.com/random-beauty-tricks-you-didnt-know-about/)
-- [10 Fabulous 5-Minute Beauty Tips ...](https://beauty.allwomenstalk.com/fabulous-minute-beauty-tips/)
+- [How do You Use Epsom Salts in Your Beauty Routine?](https://beauty.allwomenstalk.com/how-do-you-use-epsom-salts-in-your-beauty-routine/)
+- [10 Ways to Use Coconut Oil to Feel Prettier](https://beauty.allwomenstalk.com/ways-to-use-coconut-oil-to-feel-prettier/)
+- [The Truth about Beauty](https://beauty.allwomenstalk.com/the-truth-about-beauty/)
+- [How to Make Your Beauty Routine More Eco-Friendly](https://beauty.allwomenstalk.com/how-to-make-your-beauty-routine-more-eco-friendly/)
+- [Life-changing Beauty Hacks You Never Knew You Needed](https://beauty.allwomenstalk.com/lifechanging-beauty-hacks-you-never-knew-you-needed/)
+- [The Best Beauty Tutorials from 2015 You'll Still Love in 2016](https://beauty.allwomenstalk.com/the-best-beauty-tutorials-from-youll-still-love-in/)
+- [10 Random Beauty Tricks You Didn't Know about](https://beauty.allwomenstalk.com/random-beauty-tricks-you-didnt-know-about/)
+- [10 Fabulous 5-Minute Beauty Tips](https://beauty.allwomenstalk.com/fabulous-minute-beauty-tips/)
 
 ## Site Information
 
