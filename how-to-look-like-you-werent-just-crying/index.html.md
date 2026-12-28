@@ -3,7 +3,7 @@ title: "How to Look like You Weren't Just Crying"
 description: "If you've been hiding in the bathroom crying over something silly, but you need to leave soon to interact with other people, there are a few things you…"
 url: "https://beauty.allwomenstalk.com/how-to-look-like-you-werent-just-crying/"
 category: "beauty"
-last_updated: "2023-10-12"
+last_updated: "2026-12-28"
 ---
 
 # How to Look like You Weren't Just Crying
@@ -30,7 +30,8 @@ If you're in your own home, you can run to the freezer to grab some ice cubes. P
 
 ## 4. Reapply Your Makeup to Get Rid of Smudges
 
-[https://media.giphy.com/media/5xtDarvHpaVVybgcXEA/giphy.gif](https://media.giphy.com/media/5xtDarvHpaVVybgcXEA/giphy.gif)
+![Reapply Your Makeup to Get Rid of Smudges](https://media.giphy.com/media/5xtDarvHpaVVybgcXEA/giphy.gif)
+
 If your mascara ended up running from all of your tears, make sure you fix any smudges. Once you're finished cleaning up your face, you should reapply the makeup you had on earlier, so that no one notices a change in your appearance. It might also help to apply some extra concealer to cover up the redness of your face.
 
 ## 5. Take an Advil to Reduce Swelling
@@ -41,7 +42,8 @@ You don't want to pop pills whenever you get a little upset. However, Advil will
 
 ## 6. Wear Sunglasses to Hide Your Eyes
 
-[https://media.giphy.com/media/yk64CaweMrauI/giphy.gif](https://media.giphy.com/media/yk64CaweMrauI/giphy.gif)
+![Wear Sunglasses to Hide Your Eyes](https://media.giphy.com/media/yk64CaweMrauI/giphy.gif)
+
 Others will question you if you wear sunglasses indoors. However, if you're going to be outside, you can put on sunglasses or even a floppy hat. It'll help shield your eyes from nosy strangers.
 
 ## 7. Put a Teabag over Your Eyes to Reduce the Puffiness
