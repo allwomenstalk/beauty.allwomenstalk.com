@@ -3,7 +3,7 @@ title: "7 Selfie Mistakes That Are Ruining Your Pictures"
 description: "You're beautiful. Your selfies will prove that, as long as you take them the right way."
 url: "https://beauty.allwomenstalk.com/selfie-mistakes-that-are-ruining-your-pictures/"
 category: "beauty"
-last_updated: "2023-12-28"
+last_updated: "2026-12-28"
 ---
 
 # 7 Selfie Mistakes That Are Ruining Your Pictures
@@ -38,7 +38,8 @@ You'll look your best in natural light. However, if you're stuck in a dark room,
 
 ![,](https://img.allw.mn/content/br/yo/dv5e64o6588ba04d61f21994481158_660x339.gif)
 
-[https://media.giphy.com/media/iVsxfemLqMRa0/giphy.gif](https://media.giphy.com/media/iVsxfemLqMRa0/giphy.gif)
+![You're Not Using a Timer](https://media.giphy.com/media/iVsxfemLqMRa0/giphy.gif)
+
 It's hard to get a good picture of yourself while holding your phone in the air. That's why you should place your phone down, set a timer, and run in front of the camera.
 
 ## 6. You're Not Using a Filter
