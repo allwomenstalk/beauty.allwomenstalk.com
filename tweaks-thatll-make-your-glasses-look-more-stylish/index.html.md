@@ -3,7 +3,7 @@ title: "7 Tweaks That'll Make Your Glasses Look More Stylish"
 description: "There's nothing wrong with wearing glasses. No one thinks that they're nerdy anymore."
 url: "https://beauty.allwomenstalk.com/tweaks-thatll-make-your-glasses-look-more-stylish/"
 category: "beauty"
-last_updated: "2022-07-20"
+last_updated: "2026-12-28"
 ---
 
 # 7 Tweaks That'll Make Your Glasses Look More Stylish
@@ -24,7 +24,8 @@ You bought your particular pair of glasses for a reason. If you love the designs
 
 ## 3. Wear Them on the Right Spot
 
-[https://media.giphy.com/media/11TeETJZcrAAzC/giphy.gif](https://media.giphy.com/media/11TeETJZcrAAzC/giphy.gif)
+![Wear Them on the Right Spot](https://media.giphy.com/media/11TeETJZcrAAzC/giphy.gif)
+
 Boys think glasses are sexy. If you look up at him over your frames, you'll drive him crazy. However, that doesn't mean that you should keep your glasses low on your face. You don't want them at the bottom, or even on the middle, or your nose. Keep them up where they belong, and if they always slide, get them fitted.
 
 ## 4. Keep Them Clean
