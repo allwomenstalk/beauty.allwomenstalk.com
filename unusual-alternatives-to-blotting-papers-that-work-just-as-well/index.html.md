@@ -12,6 +12,8 @@ There are some great alternatives to blotting paper that are much cheaper than t
 
 _We asked [Rachel Nazarian, MD, FAAD](https://www.instagram.com/drrachelnazarian/), a board-certified dermatologist and medical director at Nazarian Dermatology, which blotting paper substitutes she’d recommend and which might irritate your skin. You’ll find her comments below the first three tips._
 
+![Dr. Rachel Nazarian wearing a blue blouse in a television studio](https://img.allw.mn/uploads/rachel-nazarian-1798671334111_1344x788.png)
+
 ## 1. Toilet Seat Covers
 
 This is definitely one of the weirdest alternatives to blotting paper. Most of us wouldn't want to put something sitting next to a public toilet on our face, but you can always discard the first toilet seat cover that you pull out. It's the one that's been the most exposed to all those toilet water particles getting sprayed in the air. You could also stuff a few seat covers in your purse to bring home with you, but there are a few better alternatives that don't have the same ick factor. Toilet seat covers are probably best to use only when you experience an oil slick emergency.
