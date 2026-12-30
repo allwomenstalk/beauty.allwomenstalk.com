@@ -16,7 +16,7 @@ _We asked [Rachel Nazarian, MD, FAAD](https://www.instagram.com/drrachelnazarian
 
 This is definitely one of the weirdest alternatives to blotting paper. Most of us wouldn't want to put something sitting next to a public toilet on our face, but you can always discard the first toilet seat cover that you pull out. It's the one that's been the most exposed to all those toilet water particles getting sprayed in the air. You could also stuff a few seat covers in your purse to bring home with you, but there are a few better alternatives that don't have the same ick factor. Toilet seat covers are probably best to use only when you experience an oil slick emergency.
 
-“I don't disagree- toilet seat covers would work well... but I just can't personally get behind it. The ick factor is too strong, even with using one that wasn't exposed to the air and flushing sprays.”
+I don't disagree- toilet seat covers would work well... but I just can't personally get behind it. The ick factor is too strong, even with using one that wasn't exposed to the air and flushing sprays.
 
 — Dr. Rachel Nazarian
 
@@ -24,7 +24,7 @@ This is definitely one of the weirdest alternatives to blotting paper. Most of u
 
 Some women swear by these brown bits of recycled paper. Starbucks coffee is so expensive that you definitely deserve to get a few free beauty supplies with every purchase. You might also want to grab a few of those stir sticks for your next arts and crafts project. You can try to stash the Starbucks napkins in your purse to use later, but I wouldn't recommend this unless you have a clean container like a plastic baggie to put them in. If you leave them loose, they'll just soak up all the gross stuff that's lurking on your phone, the outside of your makeup containers, and the surfaces of those filthy pennies.
 
-“I know the article disagrees, but I actually like the Starbucks napkins- use a fresh one from the dispenser. They have a fibrous, uncoated texture, and are sebum-absorbing. The key is to press lightly on the skin- not rub- to avoid any irritation. This works best for super oily skin-types. The fibrous material is a little coarser than coffee filters, so sensitive skin needs to be super cautious when using.”
+I know the article disagrees, but I actually like the Starbucks napkins- use a fresh one from the dispenser. They have a fibrous, uncoated texture, and are sebum-absorbing. The key is to press lightly on the skin- not rub- to avoid any irritation. This works best for super oily skin-types. The fibrous material is a little coarser than coffee filters, so sensitive skin needs to be super cautious when using.
 
 — Dr. Rachel Nazarian
 
@@ -32,7 +32,7 @@ Some women swear by these brown bits of recycled paper. Starbucks coffee is so e
 
 If you're ever bored at work, you might consider crafting your own oil blotting sheets using a few coffee filters. Just use your office scissors to cut them into rectangular shapes and place them inside of envelope to place in your purse. You can later transfer them to a better container like a rinsed-out Altoids tin or a clean coin purse. Coffee filters and blotting papers are made out of a similar material, so they work just as well. The sheets can also be used to wipe off the lenses of your glasses or sunglasses.
 
-“I'm a big fan of coffee filters. They're uncoated and have a material that comes from plants called cellulose, the same material that's found in cotton and wood- it's my prime recommendation because it's safe for all skin types, even those with sensitive skin. The microfibers of cellulose are super absorbent, and are prime for attracting oil like a sponge- but do so in a way that doesn't overly strip skin or aggressively disrupt the skin [barrier].”
+I'm a big fan of coffee filters. They're uncoated and have a material that comes from plants called cellulose, the same material that's found in cotton and wood- it's my prime recommendation because it's safe for all skin types, even those with sensitive skin. The microfibers of cellulose are super absorbent, and are prime for attracting oil like a sponge- but do so in a way that doesn't overly strip skin or aggressively disrupt the skin [barrier].
 
 — Dr. Rachel Nazarian
 
